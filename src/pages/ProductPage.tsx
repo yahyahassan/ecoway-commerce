@@ -6,6 +6,7 @@ import productsData from '../data/products.json';
 import { companyInfo } from '../types';
 import { FaWhatsapp, FaGlobe, FaArrowRight, FaCheckCircle, FaLeaf, FaShieldAlt, FaTruck } from 'react-icons/fa';
 import ProductCard from '../components/ProductCard';
+import { getCatalogGroup, getCatalogGroupLabel } from '../utils/catalog';
 
 export default function ProductPage() {
   const { t } = useLanguage();
@@ -16,7 +17,7 @@ export default function ProductPage() {
   const [showModal, setShowModal] = useState(false);
 
   useEffect(() => {
-    const found = productsData.products.find(p => p.sku === sku);
+    const found = productsData.products.find(p => p.sku === sku && (p as any).isActive !== false);
     if (found) {
       setProduct(found);
       setCurrentImage(0);
@@ -27,7 +28,8 @@ export default function ProductPage() {
 
   if (!product) return null;
 
-  const images = product.images && product.images.length > 0 ? product.images : [{ url: 'https://via.placeholder.com/600x600?text=No+Image', alt: product.name_en }];
+  const visibleImages = (product.images || []).filter((image: any) => image.enabled !== false);
+  const images = visibleImages.length > 0 ? visibleImages : [{ url: 'https://via.placeholder.com/600x600?text=No+Image', alt: product.name_en }];
 
   const formatPrice = (price: string) => {
     if (!price || price === 'N/A') return t('at contact', 'Contact Us');
@@ -139,7 +141,7 @@ export default function ProductPage() {
         <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }}>
           <div className="mb-4 md:mb-6">
             <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-eco-pale text-eco-main text-sm font-medium">
-              {product.category}
+              {getCatalogGroupLabel(getCatalogGroup(product), 'ar')}
             </span>
           </div>
 
@@ -272,7 +274,7 @@ export default function ProductPage() {
           <FaLeaf size={24} /> {t('منتجات مشابهة', 'Similar Products')}
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-          {productsData.products.filter(p => p.category === product.category && p.sku !== product.sku).slice(0, 4).map((p, i) => (
+          {productsData.products.filter(p => p.category === product.category && p.sku !== product.sku && (p as any).isActive !== false).slice(0, 4).map((p, i) => (
             <ProductCard key={p.sku} product={p} index={i} />
           ))}
         </div>

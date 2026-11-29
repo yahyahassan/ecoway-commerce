@@ -132,7 +132,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {productsData.products.slice(0, 10).map((product, i) => (
+            {productsData.products.filter(product => (product as any).isActive !== false).slice(0, 10).map((product, i) => (
               <ProductCard key={product.sku} product={product} index={i} />
             ))}
           </div>

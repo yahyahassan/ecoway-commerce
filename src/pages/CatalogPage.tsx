@@ -5,6 +5,7 @@ import productsData from '../data/products.json';
 import ProductCard from '../components/ProductCard';
 import { companyInfo } from '../types';
 import { Link } from 'react-router-dom';
+import { getCatalogGroup } from '../utils/catalog';
 
 export default function CatalogPage() {
   const { t } = useLanguage();
@@ -12,13 +13,14 @@ export default function CatalogPage() {
   const [selectedCategory, setSelectedCategory] = useState('all');
 
   const categories = useMemo(() => {
-    const cats = new Set(productsData.products.map(p => p.category || 'other'));
-    return ['all', ...cats].sort();
+    return ['all', 'general-cleaning', 'personal-care', 'gifts'];
   }, []);
 
   const filteredProducts = useMemo(() => {
     return productsData.products.filter(p => {
-      const matchesCategory = selectedCategory === 'all' || p.category === selectedCategory;
+      if ((p as any).isActive === false) return false;
+      const inferredGroup = getCatalogGroup(p as any);
+      const matchesCategory = selectedCategory === 'all' || inferredGroup === selectedCategory;
       const searchLower = search.toLowerCase();
       const matchesSearch = !search || 
         (p.name_ar && p.name_ar.toLowerCase().includes(searchLower)) ||
@@ -31,6 +33,9 @@ export default function CatalogPage() {
   const formatCategory = (cat: string) => {
     const names: Record<string, string> = {
       all: t('الكل', 'All'),
+      'general-cleaning': t('النظافة العامة', 'General Cleaning'),
+      'personal-care': t('العناية الشخصية', 'Personal Care'),
+      gifts: t('الهدايا', 'Gifts'),
       towel: t('الفوطة', 'Towels'),
       soap: t('صابون', 'Soaps'),
       sponge: t('الإسفنجة', 'Sponges'),
