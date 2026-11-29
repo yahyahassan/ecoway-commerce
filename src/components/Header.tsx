@@ -1,46 +1,29 @@
 import { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { FaWhatsapp, FaGlobe, FaBars, FaTimes } from 'react-icons/fa';
-import { Link } from 'react-router-dom';
+import { FaWhatsapp, FaGlobe, FaBars, FaTimes, FaLeaf, FaArrowLeft } from 'react-icons/fa';
+import { Link, NavLink } from 'react-router-dom';
 import { companyInfo } from '../types';
 
 export default function Header() {
-  const { t } = useLanguage();
+  const { t, language, setLanguage } = useLanguage();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
+  const closeMenu = () => setMobileMenuOpen(false);
   return (
-    <header className="bg-gradient-to-br from-eco-main to-eco-dark text-white py-3 px-4 shadow-lg fixed w-full top-0 z-50">
-      <div className="flex justify-between items-center gap-4">
-        <Link to="/" className="flex items-center gap-2 text-white no-underline flex-shrink-0">
-          <span className="text-xl font-bold tracking-wide hidden sm:inline">Ecoway</span>
-          <span className="text-lg">🌿</span>
-        </Link>
-        <div className="hidden md:flex items-center gap-3">
-          <a href={companyInfo.website} target="_blank" rel="noopener noreferrer" className="text-sm text-green-200 hover:text-white transition-colors flex items-center gap-1 px-2 py-1 rounded-md hover:bg-white/10">
-            <FaGlobe size={14} /> <span>{t('الموقع الرسمي', 'Official')}</span>
-          </a>
-          <a href={companyInfo.whatsappGroup} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-sm px-2 py-1.5 rounded-lg bg-green-600/20 hover:bg-green-600/40 transition-colors" title="مجموعة واتساب">
-            <FaWhatsapp size={14} />
-          </a>
-        </div>
-        <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="md:hidden p-2 rounded-lg hover:bg-white/10 transition-colors text-green-100" aria-label={mobileMenuOpen ? t('إغلاق القائمة', 'Close menu') : t('فتح القائمة', 'Open menu')}>
-          {mobileMenuOpen ? <FaTimes size={24} /> : <FaBars size={24} />}
-        </button>
-        <div className="hidden md:block">
-          <a href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent('مرحبا أود الطلب من كتالوج Ecawy')}`} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-eco-dark font-semibold px-3 py-1.5 rounded-lg hover:bg-[#1DB954] transition-colors flex items-center gap-1.5">
-            <FaWhatsapp size={14} /> <span>{t('اطلب الآن', 'Order')}</span>
-          </a>
+    <header className="site-header">
+      <div className="page-shell header-inner">
+        <Link to="/" className="brand-lockup" onClick={closeMenu}><span className="brand-symbol"><FaLeaf /></span><span className="brand-name">Ecoway<small>{t('اختيارات تليق بكِ', 'A lovely way to care')}</small></span></Link>
+        <nav className="desktop-nav" aria-label={t('التنقل الرئيسي', 'Main navigation')}>
+          <NavLink to="/" end className={({isActive}) => isActive ? 'nav-link active' : 'nav-link'}>{t('الرئيسية', 'Home')}</NavLink>
+          <NavLink to="/catalog" className={({isActive}) => isActive ? 'nav-link active' : 'nav-link'}>{t('الكتالوج', 'Catalog')}</NavLink>
+          <a href={companyInfo.website} target="_blank" rel="noopener noreferrer" className="nav-link">{t('موقع Ecoway', 'Ecoway website')} <FaGlobe /></a>
+        </nav>
+        <div className="header-actions">
+          <button type="button" className="language-toggle" onClick={() => setLanguage(language === 'ar' ? 'en' : 'ar')} aria-label={t('Switch language', 'تغيير اللغة')}>{language === 'ar' ? 'EN' : 'عربي'}</button>
+          <a className="header-order" href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent(t('مرحبًا، أريد الاستفسار عن منتجات Ecoway','Hello, I would like to ask about Ecoway products'))}`} target="_blank" rel="noopener noreferrer"><FaWhatsapp /><span>{t('اطلبي الآن', 'Order now')}</span></a>
+          <button type="button" className="mobile-menu-toggle" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label={mobileMenuOpen ? t('إغلاق القائمة', 'Close menu') : t('فتح القائمة', 'Open menu')}>{mobileMenuOpen ? <FaTimes /> : <FaBars />}</button>
         </div>
       </div>
-      {mobileMenuOpen && (
-        <div className="md:hidden mt-4 pt-4 border-t border-white/10 animate-slide-down">
-          <div className="flex flex-col gap-3">
-            <a href={companyInfo.website} target="_blank" rel="noopener noreferrer" className="text-green-200 hover:text-white transition-colors flex items-center gap-2 px-2 py-2 rounded-md bg-white/5"><FaGlobe size={16} /> {t('الموقع الرسمي', 'Official Site')}</a>
-            <a href={companyInfo.whatsappGroup} target="_blank" rel="noopener noreferrer" className="bg-green-600/20 hover:bg-green-600/40 transition-colors flex items-center gap-2 px-2 py-2 rounded-lg"><FaWhatsapp size={16} /> {t('مجموعة واتساب', 'WhatsApp Group')}</a>
-            <a href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent('مرحبا أود الطلب من كتالوج Ecawy')}`} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-eco-dark font-semibold px-4 py-2.5 rounded-lg hover:bg-[#1DB954] transition-colors flex items-center justify-center gap-2"><FaWhatsapp size={18} /> {t('اطلب الآن عبر واتساب', 'Order Now via WhatsApp')}</a>
-          </div>
-        </div>
-      )}
+      {mobileMenuOpen && <div className="mobile-nav"><NavLink to="/" end onClick={closeMenu}>{t('الرئيسية', 'Home')}</NavLink><NavLink to="/catalog" onClick={closeMenu}>{t('تصفحي الكتالوج', 'Browse catalog')}</NavLink><a href={companyInfo.whatsappGroup} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>{t('انضمي إلى مجموعة واتساب', 'Join WhatsApp group')}</a><a href={companyInfo.website} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>{t('موقع Ecoway الرسمي', 'Official Ecoway website')}</a></div>}
     </header>
   );
 }

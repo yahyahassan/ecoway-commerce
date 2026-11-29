@@ -1,78 +1,20 @@
 import { useLanguage } from '../context/LanguageContext';
 import { companyInfo } from '../types';
+import { FaWhatsapp, FaLeaf, FaHeart, FaGlobe } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 export default function Footer() {
   const { t } = useLanguage();
   const year = new Date().getFullYear();
-
   return (
-    <footer style={{
-      background: '#0E2A23',
-      color: 'white',
-      padding: '3rem 2rem 1.5rem',
-    }}>
-      <div className="max-w-6xl mx-auto">
-        <div className="flex flex-wrap justify-between gap-8">
-          <div style={{ maxWidth: 300 }}>
-            <h3 style={{ fontWeight: 800, letterSpacing: '1px', marginBottom: '0.8rem' }}>
-              Ecoway 🌿
-            </h3>
-            <p style={{ opacity: 0.7, fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '1rem' }}>
-              {t(
-                'الوجهة الأولى للمنتجات البيئية الصديقة للبيئة. ابحث عن منتجاتنا العالية الجودة.',
-                'The premier destination for eco-friendly products. Discover our high-quality range.'
-              )}
-            </p>
-            <a
-              href={companyInfo.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ color: '#52B788', textDecoration: 'none', fontSize: '0.9rem' }}
-            >
-              {companyInfo.website} ↗
-            </a>
-          </div>
-
-          <div>
-            <h4 style={{ fontWeight: 700, marginBottom: '0.8rem' }}>
-              {t('تواصل معنا', 'Contact Us')}
-            </h4>
-            <p style={{ opacity: 0.7, fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-              📞 {companyInfo.whatsappPhone}
-            </p>
-            <a
-              href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent('مرحبا أنا مهتم بمنتجات Ecawy')}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ color: '#52B788', textDecoration: 'none', fontSize: '0.9rem' }}
-            >
-              WhatsApp: {companyInfo.whatsappPhone}
-            </a>
-          </div>
-
-          <div>
-            <h4 style={{ fontWeight: 700, marginBottom: '0.8rem' }}>
-              {t('المعلومات', 'Information')}
-            </h4>
-            <p style={{ opacity: 0.7, fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-              {t('مدير التسويق والمبيعات', 'Marketing & Sales Manager')}: {companyInfo.managerName}
-            </p>
-            <p style={{ opacity: 0.7, fontSize: '0.9rem' }}>
-              {t('الموقع الرسمي', 'Official Website')}: {companyInfo.website}
-            </p>
-          </div>
+    <footer className="site-footer">
+      <div className="page-shell">
+        <div className="footer-main">
+          <div className="footer-brand"><Link to="/" className="brand-lockup footer-brand-lockup"><span className="brand-symbol"><FaLeaf /></span><span className="brand-name">Ecoway<small>{t('اختيارات تليق بكِ', 'A lovely way to care')}</small></span></Link><p>{t('منتجات مختارة لتفاصيل أجمل في منزلك ويومك. اكتشفي مجموعتنا وتواصلي معنا لاختيار ما يناسبك.', 'Thoughtful products for a lovelier home and everyday routine. Explore our collection and get in touch.')}</p></div>
+          <div className="footer-links"><h4>{t('روابط سريعة', 'Quick links')}</h4><Link to="/">{t('الرئيسية', 'Home')}</Link><Link to="/catalog">{t('تصفحي المنتجات', 'Browse products')}</Link><a href={companyInfo.website} target="_blank" rel="noopener noreferrer"><FaGlobe /> {t('موقع Ecoway الرسمي', 'Official Ecoway website')}</a></div>
+          <div className="footer-contact"><h4>{t('يسعدنا تواصلك', 'Let’s connect')}</h4><p>{t('للطلب والاستفسار، راسلينا مباشرة عبر واتساب.', 'For orders and questions, message us directly on WhatsApp.')}</p><a href={`https://wa.me/${companyInfo.whatsappPhone}`} target="_blank" rel="noopener noreferrer" className="footer-whatsapp"><FaWhatsapp /> {companyInfo.whatsappPhone}</a><small>{t('أسماء · مسؤولة البيع والتسويق', 'Asmaa · Sales & Marketing')}</small></div>
         </div>
-
-        <div style={{
-          marginTop: '2rem',
-          paddingTop: '1.5rem',
-          borderTop: '1px solid rgba(255,255,255,0.1)',
-          textAlign: 'center',
-        }}>
-          <p style={{ opacity: 0.5, fontSize: '0.8rem', margin: 0 }}>
-            © {year} Ecoway. {t('جميع الحقوق محفوظة. صُمم بـ ❤️ لأسما', 'All rights reserved. Designed with ❤️ for Asmaa')}
-          </p>
-        </div>
+        <div className="footer-bottom"><span>© {year} Ecoway. {t('جميع الحقوق محفوظة.', 'All rights reserved.')}</span><span>{t('صُمم بعناية', 'Made with care')} <FaHeart /></span></div>
       </div>
     </footer>
   );

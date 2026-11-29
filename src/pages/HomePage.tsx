@@ -1,174 +1,102 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { FaArrowLeft, FaArrowRight, FaGift, FaHeart, FaLeaf, FaWhatsapp, FaStar } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
 import productsData from '../data/products.json';
 import ProductCard from '../components/ProductCard';
 import { companyInfo } from '../types';
+import { getCatalogGroup } from '../utils/catalog';
 
 export default function HomePage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const isArabic = language === 'ar';
+  const activeProducts = productsData.products.filter(product => (product as any).isActive !== false);
+  const featuredProducts = activeProducts.slice(0, 8);
+  const heroProduct = activeProducts.find(product => (product as any).images?.some((image: any) => image.enabled !== false && image.url));
+  const heroImage = (heroProduct as any)?.images?.find((image: any) => image.enabled !== false && image.url);
+  const groups = [
+    { id: 'general-cleaning', title: t('النظافة العامة', 'Home & Cleaning'), description: t('لمسة انتعاش ونظافة لكل ركن في منزلك', 'Freshness and care for every corner of your home'), icon: <FaLeaf />, tint: 'rose' },
+    { id: 'personal-care', title: t('العناية الشخصية', 'Personal Care'), description: t('اختيارات تمنحك عناية واهتمامًا كل يوم', 'Feel-good essentials for your daily routine'), icon: <FaHeart />, tint: 'lilac' },
+    { id: 'gifts', title: t('الهدايا', 'Gifts'), description: t('أفكار لطيفة لتفاصيل ومناسبات أجمل', 'Thoughtful picks for lovely moments'), icon: <FaGift />, tint: 'peach' },
+  ];
+  const groupCounts = groups.map(group => ({ ...group, count: activeProducts.filter(product => getCatalogGroup(product as any) === group.id).length }));
+  const Arrow = isArabic ? FaArrowLeft : FaArrowRight;
 
   return (
-    <section style={{ minHeight: 'calc(100vh - 160px)' }}>
-      {/* Hero Section */}
-      <section
-        style={{
-          position: 'relative',
-          minHeight: '55vh',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          background: 'linear-gradient(135deg, rgba(14,42,35,0.9) 0%, rgba(27,67,50,0.9) 100%), url("https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1600&q=80")',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          color: 'white',
-        }}
-      >
-        <div className="max-w-6xl mx-auto px-4">
-          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '1.5rem', position: 'relative', zIndex: 2 }}>
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-100 text-green-900 text-sm font-semibold uppercase tracking-wider"
-            >
-              <span>{t('تصنيف: منتجات طبيعية', 'Category: Natural Products')}</span>
-            </motion.div>
+    <div className="ec-home">
+      <section className="home-hero">
+        <div className="hero-glow hero-glow-one" />
+        <div className="hero-glow hero-glow-two" />
+        <div className="page-shell hero-layout">
+          <motion.div className="hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .65 }}>
+            <span className="eyebrow"><FaStar /> {t('اختيارات بعناية… لتفاصيل أجمل', 'Thoughtfully chosen for a lovelier everyday')}</span>
+            <h1>{t('جمالك وراحة بيتك،', 'A little more beauty,')}<br /><span>{t('في تفاصيل تستحقينها', 'in every detail.')}</span></h1>
+            <p className="hero-description">{t('اكتشفي عالم Ecoway من منتجات النظافة والعناية الشخصية والهدايا، واختاري ما يناسبك بكل سهولة.', 'Explore Ecoway essentials for home care, personal care and gifting — and find the little things that make a difference.')}</p>
+            <div className="hero-actions">
+              <Link to="/catalog" className="button-primary">{t('تصفحي الكتالوج', 'Explore the collection')} <Arrow /></Link>
+              <a className="button-soft" href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent(t('مرحبًا أسماء، أريد الاستفسار عن منتجات Ecoway','Hello Asmaa, I would like to ask about Ecoway products'))}`} target="_blank" rel="noopener noreferrer"><FaWhatsapp /> {t('تواصلي معنا', 'Talk to us')}</a>
+            </div>
+            <div className="hero-signature"><span className="signature-mark">A</span><span><strong>{t('بإشراف أسماء', 'Curated by Asmaa')}</strong><small>{t('مسؤولة البيع والتسويق لمنتجات Ecoway', 'Sales & Marketing Representative · Ecoway')}</small></span></div>
+          </motion.div>
+          <motion.div className="hero-visual" initial={{ opacity: 0, scale: .94, y: 18 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: .8, delay: .12 }}>
+            <div className="hero-photo-frame">
+              <div className="hero-photo-halo" />
+              {heroImage?.url ? <img className="hero-product-image" src={heroImage.url} alt={heroProduct?.name_ar || heroProduct?.name_en || 'Ecoway'} /> : <div className="hero-fallback"><FaLeaf /></div>}
+              <div className="hero-photo-caption"><span>{t('اختيارات Ecoway', 'The Ecoway edit')}</span><strong>{t('اهتمام بكل تفصيلة', 'Care in every detail')}</strong></div>
+            </div>
+            <div className="floating-note note-top"><FaHeart /><span>{t('لأنك تستحقين الأفضل', 'A little something for you')}</span></div>
+            <div className="floating-note note-bottom"><FaLeaf /><span>{t('منزلك • عنايتك • هداياك', 'Home • Care • Gifts')}</span></div>
+            <span className="hero-sparkle sparkle-one">✦</span><span className="hero-sparkle sparkle-two">✧</span>
+          </motion.div>
+        </div>
+        <div className="hero-bottom-curve" />
+      </section>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight tracking-tight"
-            >
-              <span className="text-green-400">{t('كتالوج', 'Catalog')}</span>
-              <br />
-              Ecoway
-            </motion.h1>
+      <section className="trust-strip">
+        <div className="page-shell trust-grid">
+          <div><span className="trust-icon"><FaHeart /></span><span><strong>{t('اختيارات متنوعة', 'A thoughtful range')}</strong><small>{t('لبيتك وعنايتك وهداياك', 'For home, care and gifting')}</small></span></div>
+          <div><span className="trust-icon"><FaWhatsapp /></span><span><strong>{t('طلب سهل ومباشر', 'Easy ordering')}</strong><small>{t('نتواصل معك عبر واتساب', 'Order directly via WhatsApp')}</small></span></div>
+          <div><span className="trust-icon"><FaGift /></span><span><strong>{t('تفاصيل تسعدك', 'Little things you love')}</strong><small>{t('اكتشفي مجموعتنا باستمرار', 'Discover the collection')}</small></span></div>
+        </div>
+      </section>
 
-            <motion.p
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="text-xl text-green-200/90 max-w-xl mb-8 px-4 md:px-0"
-            >
-              {t('افضل المنتجات الصديقة للبيئة مع الضمان والجودة العالية', 'Best eco-friendly products with guarantee and high quality')}
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="flex flex-wrap justify-center gap-3 md:gap-4"
-            >
-              <Link
-                to="/catalog"
-                className="bg-[#25D366] text-white px-6 py-3 rounded-xl font-bold text-lg shadow-lg hover:bg-[#1DB954] transition-all transform hover:-translate-y-1 hover:scale-105 flex items-center gap-2"
-              >
-                <span>{t('تصفح المنتجات', 'Browse Products')}</span>
+      <section className="section-block category-section">
+        <div className="page-shell">
+          <div className="section-heading">
+            <div><span className="section-kicker">{t('تسوقي حسب اهتمامك', 'FIND YOUR FAVORITES')}</span><h2>{t('عالمك… على ذوقك', 'A collection for every you')}</h2><p>{t('ثلاث مجموعات، والكثير من التفاصيل الجميلة لتكتشفيها.', 'Three curated collections, each with lovely details to discover.')}</p></div>
+            <Link to="/catalog" className="text-link">{t('كل المنتجات', 'All products')} <Arrow /></Link>
+          </div>
+          <div className="category-cards">
+            {groupCounts.map((group, index) => <motion.div key={group.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .08 }}>
+              <Link to="/catalog" className={`category-card category-${group.tint}`}>
+                <span className="category-icon">{group.icon}</span><span className="category-count">{group.count} {t('منتج', 'items')}</span>
+                <strong>{group.title}</strong><p>{group.description}</p><span className="category-link">{t('اكتشفي المجموعة', 'Explore collection')} <Arrow /></span>
+                <span className="category-decoration">✿</span>
               </Link>
-              <a
-                href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent('مرحبا أود الطلب من كتالوج Ecawy')}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="border border-white text-white px-6 py-3 rounded-xl font-bold text-lg hover:bg-white hover:text-eco-main transition-all transform hover:-translate-y-1"
-              >
-                <span>{t('اطلب عبر واتساب', 'Order via WhatsApp')}</span>
-              </a>
-            </motion.div>
-
-            {/* Signature */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-              className="mt-8 pt-6 border-t border-white/10 flex items-center justify-center gap-2"
-            >
-              <span className="text-green-400 text-xs font-medium">Managed by</span>
-              <span className="text-white font-bold italic text-lg">Asmaa</span>
-              <span className="text-green-300 text-xs font-medium">
-                {t('مديرة التسويق والمبيعات - شركة Ecoway', 'Marketing & Sales Manager - Ecoway')}
-              </span>
-            </motion.div>
+            </motion.div>)}
           </div>
         </div>
       </section>
 
-      {/* Stats / Trust Bar */}
-      <section className="bg-white py-8 border-b border-gray-100">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            {[
-              { num: '85+', label: t('منتج', 'Products') },
-              { num: '5+', label: t('فئات', 'Categories') },
-              { num: '24/7', label: t('دعم واتساب', 'WhatsApp Support') },
-              { num: '全国', label: t('توصيل لجميع المناطق', 'Nationwide Delivery') },
-            ].map((item, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: i * 0.1 }}
-              >
-                <div className="text-3xl font-bold text-eco-main mb-2">{item.num}</div>
-                <div className="text-gray-600 text-sm font-medium">{item.label}</div>
-              </motion.div>
-            ))}
+      <section className="section-block featured-section">
+        <div className="page-shell">
+          <div className="section-heading">
+            <div><span className="section-kicker">{t('مختارة لكِ', 'JUST FOR YOU')}</span><h2>{t('منتجات تستحق التجربة', 'Lovely finds to explore')}</h2><p>{t('تصفحي مجموعة من منتجاتنا واختاري ما يناسب احتياجاتك.', 'Browse a selection from our collection and find what suits you.')}</p></div>
+            <Link to="/catalog" className="text-link">{t('عرض الكتالوج كاملًا', 'View full catalog')} <Arrow /></Link>
           </div>
+          <div className="featured-grid">{featuredProducts.map((product, index) => <ProductCard key={product.sku} product={product} index={index} />)}</div>
         </div>
       </section>
 
-      {/* Featured Products */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-10">
-            <div>
-              <h2 className="text-3xl font-bold text-eco-dark mb-2">{t('أحدث المنتجات', 'Featured Products')}</h2>
-              <p className="text-gray-600">{t('اكتشف افضل منتجات Ecawy من كتالوج أسما', 'Discover the best Ecawy products from Asmaa catalog')}</p>
-            </div>
-            <Link
-              to="/catalog"
-              className="bg-eco-main text-white px-6 py-2 rounded-lg font-medium hover:bg-eco-light transition-colors"
-            >
-              {t('عرض الكل', 'View All')}
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {productsData.products.filter(product => (product as any).isActive !== false).slice(0, 10).map((product, i) => (
-              <ProductCard key={product.sku} product={product} index={i} />
-            ))}
+      <section className="section-block asmaa-section">
+        <div className="page-shell">
+          <div className="asmaa-card">
+            <div className="asmaa-flower">✿</div>
+            <div className="asmaa-copy"><span className="section-kicker">{t('يسعدني تواصلك', 'A NOTE FROM ASMAA')}</span><h2>{t('اختيارك يبدأ من هنا', 'Your next favorite starts here')}</h2><p>{t('أنا أسماء، مسؤولة البيع والتسويق لمنتجات Ecoway. يسعدني مساعدتك في التعرف على المنتجات واختيار الأنسب لكِ.', 'I’m Asmaa, responsible for sales and marketing of Ecoway products. I’d be happy to help you explore the collection and choose what suits you.')}</p><a href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent(t('مرحبًا أسماء، أريد معرفة المزيد عن منتجات Ecoway','Hello Asmaa, I would like to know more about Ecoway products'))}`} target="_blank" rel="noopener noreferrer" className="button-primary">{t('تواصلي مع أسماء', 'Message Asmaa')} <FaWhatsapp /></a></div>
+            <div className="asmaa-monogram">A<span>Ecoway</span></div>
           </div>
         </div>
       </section>
-
-      {/* CTA */}
-      <section className="py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <div
-            className="bg-linear-gradient from-eco-main to-eco-dark rounded-3xl p-8 text-white text-center shadow-2xl"
-            style={{ backgroundImage: 'linear-gradient(135deg, #1B4332 0%, #0E2A23 100%)' }}
-          >
-            <h2 className="text-3xl font-bold mb-4">{t('هل تحتاج مساعدة؟', 'Need help?')}</h2>
-            <p className="text-green-100 text-lg mb-8">{t('راسلنا عبر واتساب وسنرد عليك في أقرب وقت', 'Message us on WhatsApp and we will respond as soon as possible')}</p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href={`https://wa.me/${companyInfo.whatsappPhone}?text=${encodeURIComponent('مرحبا أود الاستفسار عن منتجات Ecawy')}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-[#25D366] text-white px-8 py-4 rounded-2xl font-bold text-lg shadow-xl hover:bg-[#1DB954] transition-all transform hover:-translate-y-1 flex items-center gap-2 justify-center"
-              >
-                <span>{t('راسلنا الآن', 'Message Now')}</span>
-              </a>
-              <a
-                href={companyInfo.whatsappGroup}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="border border-green-400 text-green-400 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-green-400 hover:text-white transition-all transform hover:-translate-y-1 flex items-center gap-2 justify-center"
-              >
-                <span>{t('انضم للمجموعة', 'Join Group')}</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </section>
+    </div>
   );
 }
