@@ -12,13 +12,14 @@ export default function CatalogPage() {
   const [selectedCategory, setSelectedCategory] = useState('all');
 
   const categories = useMemo(() => {
-    const cats = new Set(productsData.products.map(p => p.category || 'other'));
-    return ['all', ...cats].sort();
+    return ['all', 'general-cleaning', 'personal-care', 'gifts'];
   }, []);
 
   const filteredProducts = useMemo(() => {
     return productsData.products.filter(p => {
-      const matchesCategory = selectedCategory === 'all' || p.category === selectedCategory;
+      if ((p as any).isActive === false) return false;
+      const inferredGroup = (p as any).catalogGroup || (['perfume', 'acupressure', 'device'].includes(p.category) ? 'personal-care' : p.category === 'bag' ? 'gifts' : 'general-cleaning');
+      const matchesCategory = selectedCategory === 'all' || inferredGroup === selectedCategory;
       const searchLower = search.toLowerCase();
       const matchesSearch = !search || 
         (p.name_ar && p.name_ar.toLowerCase().includes(searchLower)) ||
@@ -31,6 +32,9 @@ export default function CatalogPage() {
   const formatCategory = (cat: string) => {
     const names: Record<string, string> = {
       all: t('الكل', 'All'),
+      'general-cleaning': t('النظافة العامة', 'General Cleaning'),
+      'personal-care': t('العناية الشخصية', 'Personal Care'),
+      gifts: t('الهدايا', 'Gifts'),
       towel: t('الفوطة', 'Towels'),
       soap: t('صابون', 'Soaps'),
       sponge: t('الإسفنجة', 'Sponges'),

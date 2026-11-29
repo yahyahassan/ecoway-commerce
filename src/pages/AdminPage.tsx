@@ -1,333 +1,325 @@
-import { useState, useMemo } from 'react';
-import { useLanguage } from '../context/LanguageContext';
+import { useMemo, useState } from 'react';
 import productsData from '../data/products.json';
-import { companyInfo } from '../types';
+
+const OWNER = 'yahyahassan';
+const REPO = 'ecoway-commerce';
+const BRANCH = 'main';
+const API = 'https://api.github.com';
+const GROUPS = [
+  { value: 'general-cleaning', label: 'النظافة العامة' },
+  { value: 'personal-care', label: 'العناية الشخصية' },
+  { value: 'gifts', label: 'الهدايا' },
+];
+
+function decodeBase64(value: string) {
+  const binary = atob(value.replace(/\n/g, ''));
+  const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+function encodeBase64(value: string) {
+  const bytes = new TextEncoder().encode(value);
+  let binary = '';
+  bytes.forEach(byte => { binary += String.fromCharCode(byte); });
+  return btoa(binary);
+}
+async function fileToBase64(file: File) {
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  let binary = '';
+  bytes.forEach(byte => { binary += String.fromCharCode(byte); });
+  return btoa(binary);
+}
 
 export default function AdminPage() {
-  const { t } = useLanguage();
-  const [password, setPassword] = useState('');
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
-  const [editingProduct, setEditingProduct] = useState<any>(null);
-  const [editData, setEditData] = useState<any>(null);
-  const [message, setMessage] = useState({ text: '', type: 'success' });
+  const [token, setToken] = useState('');
+  const [connected, setConnected] = useState(false);
+  const [products, setProducts] = useState<any[]>(productsData.products.map((p: any) => ({
+    ...p,
+    catalogGroup: (p.catalogGroup || (['perfume', 'acupressure', 'device'].includes(p.category) ? 'personal-care' : p.category === 'bag' ? 'gifts' : 'general-cleaning')),
+    images: (p.images || []).map((image: any) => ({ enabled: true, ...image })),
+  })));
+  const [selectedSku, setSelectedSku] = useState(productsData.products[0]?.sku || '');
+  const [search, setSearch] = useState('');
+  const [status, setStatus] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [newImageUrl, setNewImageUrl] = useState('');
 
-  const allProducts = productsData.products || [];
-  const filteredProducts = useMemo(() => {
-    if (isAuthenticated) return productsData.products || [];
-    return [];
-  }, [isAuthenticated]);
+  const selected = products.find(p => p.sku === selectedSku);
+  const filtered = useMemo(() => products.filter(p =>
+    (p.name_ar || '').includes(search) ||
+    (p.name_en || '').toLowerCase().includes(search.toLowerCase()) ||
+    String(p.sku).includes(search)
+  ), [products, search]);
 
-  const handleLogin = () => {
-    if (password === 'Ecoway2024') {
-      setIsAuthenticated(true);
-      setPassword('');
-    } else {
-      setMessage({ text: t('كلمة مرور غير صحيحة', 'Incorrect password'), type: 'error' });
-      setTimeout(() => setMessage({ text: '', type: 'success' }), 3000);
+  const api = async (path: string, options: RequestInit = {}) => {
+    const response = await fetch(`${API}${path}`, {
+      ...options,
+      headers: {
+        Accept: 'application/vnd.github+json',
+        Authorization: `Bearer ${token.trim()}`,
+        'X-GitHub-Api-Version': '2022-11-28',
+        ...(options.body ? { 'Content-Type': 'application/json' } : {}),
+        ...options.headers,
+      },
+    });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.message || `GitHub API error: ${response.status}`);
+    return data;
+  };
+
+  const connect = async (event: React.FormEvent) => {
+    event.preventDefault();
+    setBusy(true);
+    setStatus('جارٍ التحقق من صلاحية الاتصال بالمستودع...');
+    try {
+      await api('/user');
+      const data = await api(`/repos/${OWNER}/${REPO}/contents/src/data/products.json?ref=${BRANCH}`);
+      const parsed = JSON.parse(decodeBase64(data.content));
+      setProducts(parsed.products.map((p: any) => ({
+        ...p,
+        catalogGroup: (p.catalogGroup || (['perfume', 'acupressure', 'device'].includes(p.category) ? 'personal-care' : p.category === 'bag' ? 'gifts' : 'general-cleaning')),
+        images: (p.images || []).map((image: any) => ({ enabled: true, ...image })),
+      })));
+      setConnected(true);
+      setStatus('تم الاتصال بالمستودع وتحميل أحدث بيانات المنتجات.');
+    } catch (error: any) {
+      setStatus(`تعذر الاتصال: ${error.message}. تأكد من صلاحية Contents: Read and write.`);
+    } finally {
+      setBusy(false);
     }
   };
 
-  const handleLogout = () => {
-    setIsAuthenticated(false);
-    setEditingProduct(null);
-    setEditData(null);
+  const updateSelected = (patch: Record<string, any>) => {
+    setProducts(current => current.map(p => p.sku === selectedSku ? { ...p, ...patch } : p));
   };
 
-  const startEdit = (product: any) => {
-    setEditingProduct(product.sku);
-    setEditData({ ...product });
+  const updateImage = (index: number, patch: Record<string, any>) => {
+    if (!selected) return;
+    updateSelected({ images: selected.images.map((image: any, i: number) => i === index ? { ...image, ...patch } : image) });
   };
 
-  const cancelEdit = () => {
-    setEditingProduct(null);
-    setEditData(null);
+  const addImageByUrl = () => {
+    if (!selected || !newImageUrl.trim()) return;
+    updateSelected({ images: [...selected.images, { url: newImageUrl.trim(), alt: selected.name_en || selected.name_ar, enabled: true }] });
+    setNewImageUrl('');
   };
 
-  const saveChanges = () => {
-    if (!editData) return;
-    // In a real app this would save to a backend
-    setMessage({
-      text: t('تم حفظ التغييرات بنجاح', 'Changes saved successfully'),
-      type: 'success',
-    });
-    setTimeout(() => setMessage({ text: '', type: 'success' }), 3000);
-    cancelEdit();
+  const uploadImage = async (file?: File) => {
+    if (!selected || !file) return;
+    if (!file.type.startsWith('image/')) {
+      setStatus('الملف المحدد ليس صورة.');
+      return;
+    }
+    setBusy(true);
+    try {
+      const extension = (file.name.split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '');
+      const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, '_').replace(/\.[^.]+$/, '');
+      const filename = `admin_${Date.now()}_${safeName}.${extension}`;
+      const relativePath = `assets/products/${selected.folder}/images/${filename}`;
+      const content = await fileToBase64(file);
+      await api(`/repos/${OWNER}/${REPO}/contents/public/${relativePath}`, {
+        method: 'PUT',
+        body: JSON.stringify({
+          message: `content: add image for product ${selected.sku}`,
+          branch: BRANCH,
+          content,
+        }),
+      });
+      updateSelected({ images: [...selected.images, { url: relativePath, alt: selected.name_en || selected.name_ar, enabled: true }] });
+      setStatus('تم رفع الصورة إلى مجلد المنتج داخل المستودع. اضغط «حفظ ونشر» لتحديث بيانات المعرض.');
+    } catch (error: any) {
+      setStatus(`فشل رفع الصورة: ${error.message}`);
+    } finally {
+      setBusy(false);
+    }
   };
 
-  const formatPrice = (price: string) => {
-    if (!price || price === 'N/A') return t('اتصل بنا', 'Contact Us');
-    return `${price} ${t('جنيه', 'EGP')}`;
+  const saveAll = async () => {
+    if (!connected) return;
+    setBusy(true);
+    setStatus('جارٍ حفظ بيانات المنتجات في GitHub...');
+    try {
+      const latest = await api(`/repos/${OWNER}/${REPO}/contents/src/data/products.json?ref=${BRANCH}`);
+      const payload = {
+        ...productsData,
+        total: products.length,
+        products: products.map(p => ({
+          ...p,
+          images: p.images.map(({ url, alt, enabled }: any) => ({ url, alt, enabled: enabled !== false })),
+        })),
+      };
+      await api(`/repos/${OWNER}/${REPO}/contents/src/data/products.json`, {
+        method: 'PUT',
+        body: JSON.stringify({
+          message: 'content: update Ecoway catalog from admin panel',
+          branch: BRANCH,
+          sha: latest.sha,
+          content: encodeBase64(JSON.stringify(payload, null, 2)),
+        }),
+      });
+      setStatus('تم حفظ بيانات المنتجات والصور بنجاح في المستودع. سيبدأ GitHub Actions بناء الموقع ونشره تلقائيًا.');
+    } catch (error: any) {
+      setStatus(`لم يتم الحفظ: ${error.message}. لم يتم حذف بياناتك من الشاشة؛ أعد المحاولة.`);
+    } finally {
+      setBusy(false);
+    }
   };
 
-  if (!isAuthenticated) {
+  const activeCount = products.filter(p => p.isActive !== false).length;
+  const imageCount = products.reduce((sum, p) => sum + p.images.filter((image: any) => image.enabled !== false).length, 0);
+
+  if (!connected) {
     return (
-      <div className="min-h-screen bg-eco-main flex items-center justify-center px-4">
-        <div className="bg-white rounded-2xl p-8 md:p-12 shadow-2xl w-full max-w-md">
-          <div className="text-center mb-8">
-            <div className="w-16 h-16 bg-eco-light rounded-full flex items-center justify-center mx-auto mb-4">
-              <span className="text-2xl">🔐</span>
-            </div>
-            <h2 className="text-2xl font-bold text-eco-dark mb-2">
-              {t('لوحة تحكم أسما', 'Asmaa Control Panel')}
-            </h2>
-            <p className="text-gray-600">{t('إدارة منتجات Ecawy', 'Ecawy Products Management')}</p>
+      <div className="min-h-screen bg-gradient-to-br from-eco-dark via-eco-main to-emerald-800 px-4 py-12 flex items-center justify-center">
+        <div className="w-full max-w-xl rounded-3xl bg-white p-7 md:p-10 shadow-2xl">
+          <div className="text-center mb-7">
+            <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-50 text-3xl">🌿</div>
+            <p className="text-sm font-semibold text-eco-main">ECOWAY • CONTENT STUDIO</p>
+            <h1 className="mt-2 text-2xl md:text-3xl font-extrabold text-gray-900">لوحة إدارة منتجات أسماء</h1>
+            <p className="mt-3 text-gray-600 leading-7">إدارة بيانات المنتجات والصور وظهورها في الكتالوج، مع حفظ التغييرات مباشرة في مستودع GitHub.</p>
           </div>
-
-          <form onSubmit={(e) => { e.preventDefault(); handleLogin(); }} className="space-y-4">
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">
-                {t('كلمة المرور', 'Password')}
-              </label>
-              <input
-                type="password"
-                value={password}
-                onChange={e => setPassword(e.target.value)}
-                placeholder={t('أدخل كلمة المرور', 'Enter password')}
-                className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent text-base"
-              />
-            </div>
-            {message.text && (
-              <div className={`p-3 rounded-lg text-sm font-medium ${message.type === 'error' ? 'bg-red-50 text-red-700 border border-red-200' : 'bg-green-50 text-green-700 border border-green-200'}`}>
-                {message.text}
-              </div>
-            )}
-            <button
-              type="submit"
-              className="w-full bg-eco-main text-white py-3 rounded-xl font-bold hover:bg-eco-light transition-colors"
-            >
-              {t('تسجيل الدخول', 'Sign in')}
+          <form onSubmit={connect} className="space-y-4">
+            <label className="block text-sm font-bold text-gray-700">GitHub Fine-grained Personal Access Token</label>
+            <input
+              type="password"
+              value={token}
+              onChange={e => setToken(e.target.value)}
+              placeholder="أدخل رمز GitHub الخاص بك"
+              autoComplete="off"
+              className="w-full rounded-xl border border-gray-300 px-4 py-3 text-left"
+              dir="ltr"
+              required
+            />
+            <p className="text-xs leading-6 text-gray-500">يلزم منح الرمز صلاحية Contents: Read and write لهذا المستودع فقط. يُستخدم داخل جلسة الصفحة الحالية ولا يُحفظ في الملفات أو Local Storage.</p>
+            <button disabled={busy || !token.trim()} className="w-full rounded-xl bg-eco-main px-5 py-3 font-bold text-white disabled:opacity-50">
+              {busy ? 'جارٍ الاتصال...' : 'الاتصال بالمستودع'}
             </button>
-            <p className="text-xs text-gray-400 text-center mt-4">
-              {t(' للوصول للمدير: Ecoway2024', 'Admin access code: Ecoway2024')}
-            </p>
           </form>
+          {status && <p className="mt-4 rounded-xl bg-gray-50 p-3 text-sm text-gray-700" role="status">{status}</p>}
+          <p className="mt-6 text-center text-xs text-gray-400">Ecoway • Asmaa — مسؤولة البيع والتسويق</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white shadow-sm border-b border-gray-100 py-4 px-6">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-eco-main rounded-lg flex items-center justify-center text-white">
-              <span>🌿</span>
-            </div>
-            <h1 className="text-xl font-bold text-eco-dark">
-              {t('لوحة التحكم', 'Admin Panel')}
-            </h1>
+    <div className="min-h-screen bg-slate-50 px-3 py-5 md:px-6 md:py-8" dir="rtl">
+      <div className="mx-auto max-w-7xl">
+        <header className="mb-6 flex flex-col gap-4 rounded-2xl bg-white p-5 shadow-sm md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="text-xs font-bold tracking-widest text-emerald-700">ECOWAY • ADMIN WORKSPACE</p>
+            <h1 className="mt-1 text-2xl font-extrabold text-slate-900">إدارة الكتالوج والصور</h1>
+            <p className="mt-1 text-sm text-slate-500">أسماء — مسؤولة البيع والتسويق لمنتجات Ecoway</p>
           </div>
-          <div className="flex items-center gap-3">
-            <span className="text-gray-600 text-sm">
-              {t('مرحباً', 'Hello')} {companyInfo.managerName}
-            </span>
-            <button
-              onClick={handleLogout}
-              className="text-eco-main font-medium hover:underline text-sm"
-            >
-              {t('تسجيل الخروج', 'Logout')}
-            </button>
+          <div className="flex flex-wrap gap-2">
+            <button onClick={saveAll} disabled={busy} className="rounded-xl bg-emerald-700 px-5 py-3 font-bold text-white disabled:opacity-50">{busy ? 'جارٍ التنفيذ...' : 'حفظ ونشر التغييرات'}</button>
+            <button onClick={() => { setConnected(false); setToken(''); }} className="rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600">إنهاء الجلسة</button>
           </div>
-        </div>
-      </header>
+        </header>
 
-      <div className="max-w-7xl mx-auto px-6 py-8">
-        {/* Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
-          {[422, filteredProducts.length, '3+', '100%'].map((stat, i) => (
-            <div key={i} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-              <div className="text-3xl font-bold text-eco-main mb-1">{stat}</div>
-              <div className="text-xs text-gray-500 uppercase tracking-wide">
-                {i === 0 ? t('صورة', 'Images') : i === 1 ? t('منتج', 'Products') : i === 2 ? t('فئات', 'Categories') : t('ضمان جودة', 'Quality')}
-              </div>
+        <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+          {[['إجمالي المنتجات', products.length], ['المنتجات الظاهرة', activeCount], ['الصور المفعلة', imageCount], ['الفئات الرئيسية', 3]].map(([label, value]) => (
+            <div key={String(label)} className="rounded-2xl bg-white p-4 shadow-sm">
+              <div className="text-2xl font-extrabold text-emerald-800">{value}</div>
+              <div className="mt-1 text-xs text-slate-500">{label}</div>
             </div>
           ))}
         </div>
 
-        {/* Products List */}
-        <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
-          <div className="p-6 border-b border-gray-100 flex justify-between items-center">
-            <h2 className="text-lg font-bold text-eco-dark">{t('إدارة المنتجات', 'Manage Products')}</h2>
-            <div className="flex gap-2">
-              <select className="px-4 py-2 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter text-sm bg-gray-50">
-                <option>{t('الكل', 'All')}</option>
-                <option>الفوطة</option>
-                <option>صابون</option>
-                <option>الإسفنجة</option>
-                <option>العطور</option>
-              </select>
-            </div>
-          </div>
+        {status && <div className="mb-5 rounded-xl border border-emerald-100 bg-emerald-50 p-4 text-sm leading-6 text-emerald-900" role="status">{status}</div>}
 
-          <div className="overflow-x-auto">
-            <table className="w-full text-left">
-              <thead className="bg-gray-50">
-                <tr>
-                  <th className="px-6 py-3 text-sm font-medium text-gray-600">{t('صورة', 'Image')}</th>
-                  <th className="px-6 py-3 text-sm font-medium text-gray-600">{t('الاسم', 'Name')}</th>
-                  <th className="px-6 py-3 text-sm font-medium text-gray-600">{t('الكود', 'SKU')}</th>
-                  <th className="px-6 py-3 text-sm font-medium text-gray-600">{t('السعر', 'Price')}</th>
-                  <th className="px-6 py-3 text-sm font-medium text-gray-600">{t('الفئة', 'Category')}</th>
-                  <th className="px-6 py-3 text-sm font-medium text-gray-600">{t('إجراءات', 'Actions')}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100">
-                {filteredProducts.map((product) => (
-                  <tr key={product.sku} className="hover:bg-gray-50 transition-colors">
-                    <td className="px-6 py-4">
-                      <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden">
-                        {product.images && product.images.length > 0 ? (
-                          <img src={product.images[0].url} className="w-full h-full object-cover" alt="" />
-                        ) : (
-                          <span className="text-gray-400 text-xs">📦</span>
-                        )}
-                      </div>
-                    </td>
-                    <td className="px-6 py-4">
-                      <div className="font-medium text-gray-900">{product.name_ar || product.name_en}</div>
-                      <div className="text-xs text-gray-500">{product.name_en || product.name_ar}</div>
-                    </td>
-                    <td className="px-6 py-4 text-sm font-mono text-gray-700">{product.sku}</td>
-                    <td className="px-6 py-4 text-sm">{formatPrice(product.price)}</td>
-                    <td className="px-6 py-4 text-sm">
-                      <span className="px-2 py-1 bg-eco-pale text-eco-main rounded-full text-xs font-medium">
-                        {product.category}
-                      </span>
-                    </td>
-                    <td className="px-6 py-4">
-                      <div className="flex gap-2">
-                        <button
-                          onClick={() => startEdit(product)}
-                          className="px-3 py-1.5 bg-blue-50 text-blue-600 text-xs font-medium rounded-lg hover:bg-blue-100 transition-colors"
-                        >
-                          {t('تعديل', 'Edit')}
-                        </button>
-                      </div>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        {/* Edit Modal */}
-        {editingProduct && editData && (
-          <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4" onClick={cancelEdit}>
-            <div className="bg-white rounded-2xl p-8 max-w-lg w-full shadow-2xl border border-gray-100" onClick={e => e.stopPropagation()}>
-              <div className="flex justify-between items-center mb-6">
-                <h3 className="text-xl font-bold text-eco-dark">{t('تعديل منتج', 'Edit Product')}</h3>
-                <button onClick={cancelEdit} className="text-gray-500 hover:text-gray-900">
-                  <span className="text-2xl">✕</span>
+        <div className="grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
+          <aside className="h-fit rounded-2xl bg-white p-4 shadow-sm">
+            <h2 className="mb-3 font-bold text-slate-800">قائمة المنتجات</h2>
+            <input value={search} onChange={e => setSearch(e.target.value)} placeholder="ابحث بالاسم أو الكود..." className="mb-3 w-full rounded-xl border border-slate-200 px-3 py-2.5" />
+            <div className="max-h-[65vh] space-y-2 overflow-y-auto">
+              {filtered.map(p => (
+                <button key={p.sku} onClick={() => setSelectedSku(p.sku)} className={`flex w-full items-center gap-3 rounded-xl border p-2 text-right ${selectedSku === p.sku ? 'border-emerald-600 bg-emerald-50' : 'border-slate-100 hover:bg-slate-50'}`}>
+                  <img src={p.images.find((image: any) => image.enabled !== false)?.url || ''} alt="" className="h-12 w-12 rounded-lg bg-slate-100 object-contain" />
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-sm font-bold text-slate-800">{p.name_ar || p.name_en}</span>
+                    <span className="block text-xs text-slate-500">SKU: {p.sku} • {p.price}</span>
+                  </span>
+                  <span className={`h-2.5 w-2.5 rounded-full ${p.isActive === false ? 'bg-slate-300' : 'bg-emerald-500'}`} />
                 </button>
+              ))}
+            </div>
+          </aside>
+
+          {selected && (
+            <section className="space-y-5">
+              <div className="rounded-2xl bg-white p-5 shadow-sm">
+                <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                  <div><h2 className="text-xl font-extrabold text-slate-900">{selected.name_ar || selected.name_en}</h2><p className="text-xs text-slate-500">SKU: {selected.sku}</p></div>
+                  <label className="flex items-center gap-2 rounded-xl bg-slate-50 px-3 py-2 text-sm font-semibold">
+                    <input type="checkbox" checked={selected.isActive !== false} onChange={e => updateSelected({ isActive: e.target.checked })} />
+                    إظهار المنتج في المتجر
+                  </label>
+                </div>
+                <div className="grid gap-3 md:grid-cols-2">
+                  {[
+                    ['name_ar', 'اسم المنتج بالعربية'], ['name_en', 'اسم المنتج بالإنجليزية'],
+                    ['price', 'السعر'], ['sku', 'كود المنتج (SKU)'], ['pv', 'PV'], ['cu', 'CU'], ['gft', 'GFT'],
+                  ].map(([key, label]) => (
+                    <label key={key} className="block text-sm font-semibold text-slate-700">{label}
+                      <input value={selected[key] || ''} onChange={e => updateSelected({ [key]: e.target.value })} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2.5 font-normal" />
+                    </label>
+                  ))}
+                  <label className="block text-sm font-semibold text-slate-700">التصنيف الرئيسي
+                    <select value={selected.catalogGroup} onChange={e => updateSelected({ catalogGroup: e.target.value })} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2.5">
+                      {GROUPS.map(group => <option key={group.value} value={group.value}>{group.label}</option>)}
+                    </select>
+                  </label>
+                  <label className="block text-sm font-semibold text-slate-700">التصنيف التفصيلي
+                    <input value={selected.category || ''} onChange={e => updateSelected({ category: e.target.value })} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2.5 font-normal" />
+                  </label>
+                </div>
+                <div className="mt-4 grid gap-3 md:grid-cols-2">
+                  {[
+                    ['description_ar', 'الوصف بالعربية'], ['description_en', 'الوصف بالإنجليزية'],
+                    ['areas_ar', 'مناطق الاستخدام بالعربية'], ['areas_en', 'مناطق الاستخدام بالإنجليزية'],
+                    ['details_ar', 'التفاصيل والمكونات بالعربية'], ['details_en', 'التفاصيل والمكونات بالإنجليزية'],
+                    ['care_ar', 'تعليمات الاستخدام والعناية بالعربية'], ['care_en', 'تعليمات الاستخدام والعناية بالإنجليزية'],
+                  ].map(([key, label]) => (
+                    <label key={key} className="block text-sm font-semibold text-slate-700">{label}
+                      <textarea rows={4} value={selected[key] || ''} onChange={e => updateSelected({ [key]: e.target.value })} className="mt-1 w-full rounded-xl border border-slate-200 p-3 font-normal leading-6" />
+                    </label>
+                  ))}
+                </div>
               </div>
 
-              <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); saveChanges(); }}>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('الاسم العربي', 'Arabic Name')}</label>
-                  <input
-                    type="text"
-                    value={editData.name_ar}
-                    onChange={e => setEditData({ ...editData, name_ar: e.target.value })}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                  />
+              <div className="rounded-2xl bg-white p-5 shadow-sm">
+                <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                  <div><h2 className="text-lg font-extrabold text-slate-900">معرض صور المنتج</h2><p className="text-sm text-slate-500">فعّل أو عطّل أي صورة، وأضف صورًا جديدة إلى مجلد المنتج في GitHub.</p></div>
+                  <label className="cursor-pointer rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-bold text-white">
+                    رفع صورة إلى GitHub
+                    <input type="file" accept="image/*" className="hidden" disabled={busy} onChange={e => uploadImage(e.target.files?.[0])} />
+                  </label>
                 </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('الاسم الإنجليزي', 'English Name')}</label>
-                  <input
-                    type="text"
-                    value={editData.name_en}
-                    onChange={e => setEditData({ ...editData, name_en: e.target.value })}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                  />
+                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
+                  {selected.images.map((image: any, index: number) => (
+                    <div key={image.url + index} className={`overflow-hidden rounded-xl border ${image.enabled === false ? 'border-slate-200 opacity-50' : 'border-emerald-100'}`}>
+                      <div className="aspect-square bg-slate-50"><img src={image.url} alt={image.alt || ''} className="h-full w-full object-contain p-2" /></div>
+                      <div className="space-y-2 p-2">
+                        <p className="truncate text-[11px] text-slate-500" title={image.url}>{image.url.split('/').pop()}</p>
+                        <label className="flex items-center gap-2 text-xs font-semibold text-slate-700">
+                          <input type="checkbox" checked={image.enabled !== false} onChange={e => updateImage(index, { enabled: e.target.checked })} />
+                          عرض الصورة في المتجر
+                        </label>
+                        <button onClick={() => updateImage(index, { enabled: false })} className="text-xs font-semibold text-rose-600">تعطيل الصورة</button>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-                <div className="grid grid-cols-2 gap-4">
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">{t('السعر', 'Price')}</label>
-                    <input
-                      type="text"
-                      value={editData.price}
-                      onChange={e => setEditData({ ...editData, price: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">{t('الكود', 'SKU')}</label>
-                    <input
-                      type="text"
-                      value={editData.sku}
-                      onChange={e => setEditData({ ...editData, sku: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                    />
-                  </div>
+                <div className="mt-5 flex flex-col gap-2 sm:flex-row">
+                  <input value={newImageUrl} onChange={e => setNewImageUrl(e.target.value)} placeholder="أضف رابط صورة موجودة..." dir="ltr" className="min-w-0 flex-1 rounded-xl border border-slate-200 px-3 py-2.5 text-left" />
+                  <button onClick={addImageByUrl} className="rounded-xl border border-emerald-700 px-4 py-2.5 text-sm font-bold text-emerald-800">إضافة الرابط للمعرض</button>
                 </div>
-                <div className="grid grid-cols-2 gap-4">
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">{t('PV', 'PV')}</label>
-                    <input
-                      type="text"
-                      value={editData.pv}
-                      onChange={e => setEditData({ ...editData, pv: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">{t('CU', 'CU')}</label>
-                    <input
-                      type="text"
-                      value={editData.cu}
-                      onChange={e => setEditData({ ...editData, cu: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                    />
-                  </div>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('الفئة', 'Category')}</label>
-                  <select
-                    value={editData.category || ''}
-                    onChange={e => setEditData({ ...editData, category: e.target.value })}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-eco-lighter focus:border-transparent"
-                  >
-                    <option value="">{t('اختر فئة', 'Select Category')}</option>
-                    <option value="towel">الفوطة</option>
-                    <option value="soap">صابون</option>
-                    <option value="sponge">الإسفنجة</option>
-                    <option value="perfume">العطور</option>
-                    <option value="bag">الحقائب</option>
-                    <option value="laundry">غسيل</option>
-                    <option value="acupressure">الاكو بريشر</option>
-                    <option value="device">الأجهزة</option>
-                    <option value="other">أخرى</option>
-                  </select>
-                </div>
-                <div className="mt-6 flex gap-3">
-                  <button
-                    type="button"
-                    onClick={cancelEdit}
-                    className="flex-1 py-3 rounded-lg border border-gray-200 text-gray-700 font-medium hover:bg-gray-50 transition-colors"
-                  >
-                    {t('إلغاء', 'Cancel')}
-                  </button>
-                  <button
-                    type="submit"
-                    className="flex-1 py-3 rounded-lg bg-eco-main text-white font-bold hover:bg-eco-light transition-colors"
-                  >
-                    {t('حفظ التغييرات', 'Save Changes')}
-                  </button>
-                </div>
-              </form>
-            </div>
-          </div>
-        )}
-
-        {/* Info */}
-        <div className="mt-8 bg-green-50 border border-green-200 rounded-xl p-6">
-          <h4 className="font-bold text-green-800 mb-2">{t('معلومات', 'Info')}</h4>
-          <p className="text-green-700 text-sm">
-            {t('هذه لوحة تحكم خاصة بأسما (مديرة التسويق والمبيعات في شركة Ecawy). يمكنك تعديل معلومات المنتجات، الأسعار، الوصف، والفئات.', 'This is Asmaa control panel (Marketing & Sales Manager at Ecawy Company). You can edit product information, prices, descriptions, and categories.')}
-          </p>
+              </div>
+              <div className="flex justify-end">
+                <button onClick={saveAll} disabled={busy} className="rounded-xl bg-emerald-700 px-7 py-3 font-bold text-white disabled:opacity-50">{busy ? 'جارٍ الحفظ...' : 'حفظ جميع التعديلات في GitHub'}</button>
+              </div>
+            </section>
+          )}
         </div>
       </div>
     </div>
