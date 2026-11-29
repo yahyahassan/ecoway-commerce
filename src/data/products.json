@@ -109,22 +109,22 @@
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_05.png",
           "alt": "Absorbent Towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_06.png",
           "alt": "Absorbent Towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_07.png",
           "alt": "Absorbent Towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_08.png",
           "alt": "Absorbent Towel",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Absorbent_Towel_1105",
