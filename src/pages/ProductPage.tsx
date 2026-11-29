@@ -27,7 +27,8 @@ export default function ProductPage() {
 
   if (!product) return null;
 
-  const visibleImages = (product.images || []).filter((image: any) => image.enabled !== false);\n  const images = visibleImages.length > 0 ? visibleImages : [{ url: 'https://via.placeholder.com/600x600?text=No+Image', alt: product.name_en }];
+  const visibleImages = (product.images || []).filter((image: any) => image.enabled !== false);
+  const images = visibleImages.length > 0 ? visibleImages : [{ url: 'https://via.placeholder.com/600x600?text=No+Image', alt: product.name_en }];
 
   const formatPrice = (price: string) => {
     if (!price || price === 'N/A') return t('at contact', 'Contact Us');

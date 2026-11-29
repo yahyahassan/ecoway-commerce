@@ -71,7 +71,6 @@ export default function AdminPage() {
     setBusy(true);
     setStatus('جارٍ التحقق من صلاحية الاتصال بالمستودع...');
     try {
-      await api('/user');
       const data = await api(`/repos/${OWNER}/${REPO}/contents/src/data/products.json?ref=${BRANCH}`);
       const parsed = JSON.parse(decodeBase64(data.content));
       setProducts(parsed.products.map((p: any) => ({
