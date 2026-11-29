@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { FaArrowLeft, FaArrowRight, FaGift, FaHeart, FaLeaf, FaWhatsapp, FaSparkles } from 'react-icons/fa';
+import { FaArrowLeft, FaArrowRight, FaGift, FaHeart, FaLeaf, FaWhatsapp, FaStar } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
 import productsData from '../data/products.json';
 import ProductCard from '../components/ProductCard';
@@ -12,7 +12,8 @@ export default function HomePage() {
   const isArabic = language === 'ar';
   const activeProducts = productsData.products.filter(product => (product as any).isActive !== false);
   const featuredProducts = activeProducts.slice(0, 8);
-  const heroProduct = activeProducts.find(product => product.images?.some(image => image.enabled !== false && image.url));
+  const heroProduct = activeProducts.find(product => (product as any).images?.some((image: any) => image.enabled !== false && image.url));
+  const heroImage = (heroProduct as any)?.images?.find((image: any) => image.enabled !== false && image.url);
   const groups = [
     { id: 'general-cleaning', title: t('النظافة العامة', 'Home & Cleaning'), description: t('لمسة انتعاش ونظافة لكل ركن في منزلك', 'Freshness and care for every corner of your home'), icon: <FaLeaf />, tint: 'rose' },
     { id: 'personal-care', title: t('العناية الشخصية', 'Personal Care'), description: t('اختيارات تمنحك عناية واهتمامًا كل يوم', 'Feel-good essentials for your daily routine'), icon: <FaHeart />, tint: 'lilac' },
@@ -28,7 +29,7 @@ export default function HomePage() {
         <div className="hero-glow hero-glow-two" />
         <div className="page-shell hero-layout">
           <motion.div className="hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .65 }}>
-            <span className="eyebrow"><FaSparkles /> {t('اختيارات بعناية… لتفاصيل أجمل', 'Thoughtfully chosen for a lovelier everyday')}</span>
+            <span className="eyebrow"><FaStar /> {t('اختيارات بعناية… لتفاصيل أجمل', 'Thoughtfully chosen for a lovelier everyday')}</span>
             <h1>{t('جمالك وراحة بيتك،', 'A little more beauty,')}<br /><span>{t('في تفاصيل تستحقينها', 'in every detail.')}</span></h1>
             <p className="hero-description">{t('اكتشفي عالم Ecoway من منتجات النظافة والعناية الشخصية والهدايا، واختاري ما يناسبك بكل سهولة.', 'Explore Ecoway essentials for home care, personal care and gifting — and find the little things that make a difference.')}</p>
             <div className="hero-actions">
@@ -40,7 +41,7 @@ export default function HomePage() {
           <motion.div className="hero-visual" initial={{ opacity: 0, scale: .94, y: 18 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: .8, delay: .12 }}>
             <div className="hero-photo-frame">
               <div className="hero-photo-halo" />
-              {heroProduct?.images?.find(image => image.enabled !== false)?.url ? <img className="hero-product-image" src={heroProduct.images.find(image => image.enabled !== false)!.url} alt={heroProduct.name_ar || heroProduct.name_en} /> : <div className="hero-fallback"><FaLeaf /></div>}
+              {heroImage?.url ? <img className="hero-product-image" src={heroImage.url} alt={heroProduct?.name_ar || heroProduct?.name_en || 'Ecoway'} /> : <div className="hero-fallback"><FaLeaf /></div>}
               <div className="hero-photo-caption"><span>{t('اختيارات Ecoway', 'The Ecoway edit')}</span><strong>{t('اهتمام بكل تفصيلة', 'Care in every detail')}</strong></div>
             </div>
             <div className="floating-note note-top"><FaHeart /><span>{t('لأنك تستحقين الأفضل', 'A little something for you')}</span></div>
