@@ -26,39 +26,48 @@
       "images": [
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_01.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_02.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_03.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_04.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_05.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": false
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_06.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": false
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_07.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": false
         },
         {
           "url": "assets/products/Kitchen_Dotty_Sponge_1104/images/image_08.png",
-          "alt": "Kitchen Dotty Sponge"
+          "alt": "Kitchen Dotty Sponge",
+          "enabled": false
         }
       ],
       "folder": "Kitchen_Dotty_Sponge_1104",
-      "category": "sponge"
+      "category": "sponge",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Absorbent Towel",
@@ -79,39 +88,48 @@
       "images": [
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_01.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_02.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_03.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_04.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_05.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_06.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_07.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Absorbent_Towel_1105/images/image_08.png",
-          "alt": "Absorbent Towel"
+          "alt": "Absorbent Towel",
+          "enabled": true
         }
       ],
       "folder": "Absorbent_Towel_1105",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Kitchen Helper Set",
@@ -132,35 +150,43 @@
       "images": [
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_01.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_02.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_03.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_04.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_05.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_06.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_07.png",
-          "alt": "Kitchen Helper Set"
+          "alt": "Kitchen Helper Set",
+          "enabled": true
         }
       ],
       "folder": "Kitchen_Helper_Set_1112B",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Nano Fiber-Double face towel",
@@ -181,31 +207,38 @@
       "images": [
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_01.png",
-          "alt": "Nano Fiber-Double face towel"
+          "alt": "Nano Fiber-Double face towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_02.png",
-          "alt": "Nano Fiber-Double face towel"
+          "alt": "Nano Fiber-Double face towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_03.png",
-          "alt": "Nano Fiber-Double face towel"
+          "alt": "Nano Fiber-Double face towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_04.png",
-          "alt": "Nano Fiber-Double face towel"
+          "alt": "Nano Fiber-Double face towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_05.png",
-          "alt": "Nano Fiber-Double face towel"
+          "alt": "Nano Fiber-Double face towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_06.png",
-          "alt": "Nano Fiber-Double face towel"
+          "alt": "Nano Fiber-Double face towel",
+          "enabled": true
         }
       ],
       "folder": "Nano_Fiber-Double_face_towel_1121",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Nano Fiber-Triple Side Sponge",
@@ -226,35 +259,43 @@
       "images": [
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_01.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_02.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_03.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_04.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_05.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_06.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Triple_Side_Sponge_1122/images/image_07.png",
-          "alt": "Nano Fiber-Triple Side Sponge"
+          "alt": "Nano Fiber-Triple Side Sponge",
+          "enabled": true
         }
       ],
       "folder": "Nano_Fiber-Triple_Side_Sponge_1122",
-      "category": "sponge"
+      "category": "sponge",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Nano Fiber-Glove",
@@ -275,39 +316,48 @@
       "images": [
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_01.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_02.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_03.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_04.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_05.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_06.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_07.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Glove_1123/images/image_08.png",
-          "alt": "Nano Fiber-Glove"
+          "alt": "Nano Fiber-Glove",
+          "enabled": true
         }
       ],
       "folder": "Nano_Fiber-Glove_1123",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Nano Fiber-Wool Sponge",
@@ -328,39 +378,48 @@
       "images": [
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_01.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_02.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_03.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_04.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_05.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_06.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_07.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_08.png",
-          "alt": "Nano Fiber-Wool Sponge"
+          "alt": "Nano Fiber-Wool Sponge",
+          "enabled": true
         }
       ],
       "folder": "Nano_Fiber-Wool_Sponge_1124",
-      "category": "sponge"
+      "category": "sponge",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Microfiber Nano Turban",
@@ -381,27 +440,33 @@
       "images": [
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_01.png",
-          "alt": "Microfiber Nano Turban"
+          "alt": "Microfiber Nano Turban",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
-          "alt": "Microfiber Nano Turban"
+          "alt": "Microfiber Nano Turban",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
-          "alt": "Microfiber Nano Turban"
+          "alt": "Microfiber Nano Turban",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_04.png",
-          "alt": "Microfiber Nano Turban"
+          "alt": "Microfiber Nano Turban",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_05.png",
-          "alt": "Microfiber Nano Turban"
+          "alt": "Microfiber Nano Turban",
+          "enabled": true
         }
       ],
       "folder": "Microfiber_Nano_Turban_1137GR",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Scrub Glove - Double face Plus",
@@ -422,23 +487,28 @@
       "images": [
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_01.png",
-          "alt": "Scrub Glove - Double face Plus"
+          "alt": "Scrub Glove - Double face Plus",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_02.png",
-          "alt": "Scrub Glove - Double face Plus"
+          "alt": "Scrub Glove - Double face Plus",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_03.png",
-          "alt": "Scrub Glove - Double face Plus"
+          "alt": "Scrub Glove - Double face Plus",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_04.png",
-          "alt": "Scrub Glove - Double face Plus"
+          "alt": "Scrub Glove - Double face Plus",
+          "enabled": true
         }
       ],
       "folder": "Scrub_Glove_-_Double_face_Plus_1132MT",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Velvet Towel",
@@ -459,23 +529,28 @@
       "images": [
         {
           "url": "assets/products/Velvet_Towel_1130B/images/image_01.png",
-          "alt": "Velvet Towel"
+          "alt": "Velvet Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Velvet_Towel_1130B/images/image_02.png",
-          "alt": "Velvet Towel"
+          "alt": "Velvet Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Velvet_Towel_1130B/images/image_03.png",
-          "alt": "Velvet Towel"
+          "alt": "Velvet Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Velvet_Towel_1130B/images/image_04.png",
-          "alt": "Velvet Towel"
+          "alt": "Velvet Towel",
+          "enabled": true
         }
       ],
       "folder": "Velvet_Towel_1130B",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Microfiber wool pad",
@@ -496,39 +571,48 @@
       "images": [
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_01.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_02.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_03.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_04.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_05.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_06.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_07.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         },
         {
           "url": "assets/products/Microfiber_wool_pad_1131/images/image_08.png",
-          "alt": "Microfiber wool pad"
+          "alt": "Microfiber wool pad",
+          "enabled": true
         }
       ],
       "folder": "Microfiber_wool_pad_1131",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Scrub Glove - Double face",
@@ -549,31 +633,38 @@
       "images": [
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_01.png",
-          "alt": "Scrub Glove - Double face"
+          "alt": "Scrub Glove - Double face",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_02.png",
-          "alt": "Scrub Glove - Double face"
+          "alt": "Scrub Glove - Double face",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_03.png",
-          "alt": "Scrub Glove - Double face"
+          "alt": "Scrub Glove - Double face",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_04.png",
-          "alt": "Scrub Glove - Double face"
+          "alt": "Scrub Glove - Double face",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_05.png",
-          "alt": "Scrub Glove - Double face"
+          "alt": "Scrub Glove - Double face",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_06.png",
-          "alt": "Scrub Glove - Double face"
+          "alt": "Scrub Glove - Double face",
+          "enabled": true
         }
       ],
       "folder": "Scrub_Glove_-_Double_face_1132V",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Beauty Glove",
@@ -594,31 +685,38 @@
       "images": [
         {
           "url": "assets/products/Beauty_Glove_1133/images/image_01.png",
-          "alt": "Beauty Glove"
+          "alt": "Beauty Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Beauty_Glove_1133/images/image_02.png",
-          "alt": "Beauty Glove"
+          "alt": "Beauty Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Beauty_Glove_1133/images/image_03.png",
-          "alt": "Beauty Glove"
+          "alt": "Beauty Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Beauty_Glove_1133/images/image_04.png",
-          "alt": "Beauty Glove"
+          "alt": "Beauty Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Beauty_Glove_1133/images/image_05.png",
-          "alt": "Beauty Glove"
+          "alt": "Beauty Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Beauty_Glove_1133/images/image_06.png",
-          "alt": "Beauty Glove"
+          "alt": "Beauty Glove",
+          "enabled": true
         }
       ],
       "folder": "Beauty_Glove_1133",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Soft Face Napkin",
@@ -639,27 +737,33 @@
       "images": [
         {
           "url": "assets/products/Soft_Face_Napkin_1134L/images/image_01.png",
-          "alt": "Soft Face Napkin"
+          "alt": "Soft Face Napkin",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Face_Napkin_1134L/images/image_02.png",
-          "alt": "Soft Face Napkin"
+          "alt": "Soft Face Napkin",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Face_Napkin_1134L/images/image_03.png",
-          "alt": "Soft Face Napkin"
+          "alt": "Soft Face Napkin",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Face_Napkin_1134L/images/image_04.png",
-          "alt": "Soft Face Napkin"
+          "alt": "Soft Face Napkin",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Face_Napkin_1134L/images/image_05.png",
-          "alt": "Soft Face Napkin"
+          "alt": "Soft Face Napkin",
+          "enabled": true
         }
       ],
       "folder": "Soft_Face_Napkin_1134L",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Baby Glove",
@@ -680,35 +784,43 @@
       "images": [
         {
           "url": "assets/products/Baby_Glove_1136/images/image_01.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_02.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_03.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_04.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_05.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_06.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_07.png",
-          "alt": "Baby Glove"
+          "alt": "Baby Glove",
+          "enabled": true
         }
       ],
       "folder": "Baby_Glove_1136",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Scrutch Towel",
@@ -729,35 +841,43 @@
       "images": [
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_01.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_02.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_03.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_04.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_05.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_06.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Towel_1140B/images/image_07.png",
-          "alt": "Scrutch Towel"
+          "alt": "Scrutch Towel",
+          "enabled": true
         }
       ],
       "folder": "Scrutch_Towel_1140B",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Scrutch Glove",
@@ -778,39 +898,48 @@
       "images": [
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_01.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_02.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_03.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_04.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_05.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_06.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_07.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_08.png",
-          "alt": "Scrutch Glove"
+          "alt": "Scrutch Glove",
+          "enabled": true
         }
       ],
       "folder": "Scrutch_Glove_1141B",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Power Static Mop",
@@ -831,35 +960,43 @@
       "images": [
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_01.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_02.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_03.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_04.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_05.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_06.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_07.png",
-          "alt": "Power Static Mop"
+          "alt": "Power Static Mop",
+          "enabled": true
         }
       ],
       "folder": "Power_Static_Mop_1152",
-      "category": "device"
+      "category": "device",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Soft Car Towel",
@@ -880,39 +1017,48 @@
       "images": [
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_01.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_02.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_03.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_04.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_05.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_06.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_07.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Soft_Car_Towel_1161/images/image_08.png",
-          "alt": "Soft Car Towel"
+          "alt": "Soft Car Towel",
+          "enabled": true
         }
       ],
       "folder": "Soft_Car_Towel_1161",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Extra Car Towel",
@@ -933,27 +1079,33 @@
       "images": [
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_01.png",
-          "alt": "Extra Car Towel"
+          "alt": "Extra Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_02.png",
-          "alt": "Extra Car Towel"
+          "alt": "Extra Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_03.png",
-          "alt": "Extra Car Towel"
+          "alt": "Extra Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_04.png",
-          "alt": "Extra Car Towel"
+          "alt": "Extra Car Towel",
+          "enabled": true
         },
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_05.png",
-          "alt": "Extra Car Towel"
+          "alt": "Extra Car Towel",
+          "enabled": true
         }
       ],
       "folder": "Extra_Car_Towel_1162G",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Mobile Pro",
@@ -974,35 +1126,43 @@
       "images": [
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_01.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_02.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_03.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_04.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_05.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_06.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_07.png",
-          "alt": "Mobile Pro"
+          "alt": "Mobile Pro",
+          "enabled": true
         }
       ],
       "folder": "Mobile_Pro_1176",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Device Pro",
@@ -1023,31 +1183,38 @@
       "images": [
         {
           "url": "assets/products/Device_Pro_1177/images/image_01.png",
-          "alt": "Device Pro"
+          "alt": "Device Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_02.png",
-          "alt": "Device Pro"
+          "alt": "Device Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_03.png",
-          "alt": "Device Pro"
+          "alt": "Device Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_04.png",
-          "alt": "Device Pro"
+          "alt": "Device Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_05.png",
-          "alt": "Device Pro"
+          "alt": "Device Pro",
+          "enabled": true
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_06.png",
-          "alt": "Device Pro"
+          "alt": "Device Pro",
+          "enabled": true
         }
       ],
       "folder": "Device_Pro_1177",
-      "category": "device"
+      "category": "device",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Silicone Micro Brush",
@@ -1068,35 +1235,43 @@
       "images": [
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_01.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_02.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_03.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_04.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_05.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_06.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_07.png",
-          "alt": "Silicone Micro Brush"
+          "alt": "Silicone Micro Brush",
+          "enabled": true
         }
       ],
       "folder": "Silicone_Micro_Brush_1180P",
-      "category": "device"
+      "category": "device",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Kraft Bag",
@@ -1117,11 +1292,13 @@
       "images": [
         {
           "url": "assets/products/Kraft_Bag_1200/images/image_01.png",
-          "alt": "Kraft Bag"
+          "alt": "Kraft Bag",
+          "enabled": true
         }
       ],
       "folder": "Kraft_Bag_1200",
-      "category": "bag"
+      "category": "bag",
+      "catalogGroup": "gifts"
     },
     {
       "name_en": "Eco Tote Bag",
@@ -1142,11 +1319,13 @@
       "images": [
         {
           "url": "assets/products/Eco_Tote_Bag_1201/images/image_01.png",
-          "alt": "Eco Tote Bag"
+          "alt": "Eco Tote Bag",
+          "enabled": true
         }
       ],
       "folder": "Eco_Tote_Bag_1201",
-      "category": "bag"
+      "category": "bag",
+      "catalogGroup": "gifts"
     },
     {
       "name_en": "Eco Tote Bag.",
@@ -1167,11 +1346,13 @@
       "images": [
         {
           "url": "assets/products/Eco_Tote_Bag_1202/images/image_01.png",
-          "alt": "Eco Tote Bag."
+          "alt": "Eco Tote Bag.",
+          "enabled": true
         }
       ],
       "folder": "Eco_Tote_Bag_1202",
-      "category": "bag"
+      "category": "bag",
+      "catalogGroup": "gifts"
     },
     {
       "name_en": "Viva Bag",
@@ -1192,31 +1373,38 @@
       "images": [
         {
           "url": "assets/products/Viva_Bag_1203/images/image_01.png",
-          "alt": "Viva Bag"
+          "alt": "Viva Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Viva_Bag_1203/images/image_02.png",
-          "alt": "Viva Bag"
+          "alt": "Viva Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Viva_Bag_1203/images/image_03.png",
-          "alt": "Viva Bag"
+          "alt": "Viva Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Viva_Bag_1203/images/image_04.png",
-          "alt": "Viva Bag"
+          "alt": "Viva Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Viva_Bag_1203/images/image_05.png",
-          "alt": "Viva Bag"
+          "alt": "Viva Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Viva_Bag_1203/images/image_06.png",
-          "alt": "Viva Bag"
+          "alt": "Viva Bag",
+          "enabled": true
         }
       ],
       "folder": "Viva_Bag_1203",
-      "category": "bag"
+      "category": "bag",
+      "catalogGroup": "gifts"
     },
     {
       "name_en": "Candy Bag",
@@ -1237,39 +1425,48 @@
       "images": [
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_01.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_02.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_03.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_04.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_05.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_06.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_07.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_08.png",
-          "alt": "Candy Bag"
+          "alt": "Candy Bag",
+          "enabled": true
         }
       ],
       "folder": "Candy_Bag_1204L",
-      "category": "bag"
+      "category": "bag",
+      "catalogGroup": "gifts"
     },
     {
       "name_en": "Magic Paste",
@@ -1290,27 +1487,33 @@
       "images": [
         {
           "url": "assets/products/Magic_Paste_1302/images/image_01.png",
-          "alt": "Magic Paste"
+          "alt": "Magic Paste",
+          "enabled": true
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_02.png",
-          "alt": "Magic Paste"
+          "alt": "Magic Paste",
+          "enabled": true
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_03.png",
-          "alt": "Magic Paste"
+          "alt": "Magic Paste",
+          "enabled": true
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_04.png",
-          "alt": "Magic Paste"
+          "alt": "Magic Paste",
+          "enabled": true
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_05.png",
-          "alt": "Magic Paste"
+          "alt": "Magic Paste",
+          "enabled": true
         }
       ],
       "folder": "Magic_Paste_1302",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "ECO TOUCH - Tester",
@@ -1331,27 +1534,33 @@
       "images": [
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_01.png",
-          "alt": "ECO TOUCH - Tester"
+          "alt": "ECO TOUCH - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_02.png",
-          "alt": "ECO TOUCH - Tester"
+          "alt": "ECO TOUCH - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_03.png",
-          "alt": "ECO TOUCH - Tester"
+          "alt": "ECO TOUCH - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_04.png",
-          "alt": "ECO TOUCH - Tester"
+          "alt": "ECO TOUCH - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_05.png",
-          "alt": "ECO TOUCH - Tester"
+          "alt": "ECO TOUCH - Tester",
+          "enabled": true
         }
       ],
       "folder": "ECO_TOUCH_-_Tester_1304T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "ECO TOUCH WHITENING",
@@ -1372,39 +1581,48 @@
       "images": [
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_01.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_02.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_03.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_04.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_05.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_06.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_07.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_08.png",
-          "alt": "ECO TOUCH WHITENING"
+          "alt": "ECO TOUCH WHITENING",
+          "enabled": true
         }
       ],
       "folder": "ECO_TOUCH_WHITENING_1304",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "ECO TOUCH LAUNDRY SOAP",
@@ -1425,35 +1643,43 @@
       "images": [
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_01.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_02.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_03.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_04.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_05.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_06.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_07.png",
-          "alt": "ECO TOUCH LAUNDRY SOAP"
+          "alt": "ECO TOUCH LAUNDRY SOAP",
+          "enabled": true
         }
       ],
       "folder": "ECO_TOUCH_LAUNDRY_SOAP_1305",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Laundry sheets - 60",
@@ -1474,35 +1700,43 @@
       "images": [
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_01.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_02.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_03.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_04.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_05.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_06.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_07.png",
-          "alt": "Laundry sheets - 60"
+          "alt": "Laundry sheets - 60",
+          "enabled": true
         }
       ],
       "folder": "Laundry_sheets_-_60_1308",
-      "category": "laundry"
+      "category": "laundry",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Laundry sheets tester",
@@ -1523,27 +1757,33 @@
       "images": [
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_01.png",
-          "alt": "Laundry sheets tester"
+          "alt": "Laundry sheets tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_02.png",
-          "alt": "Laundry sheets tester"
+          "alt": "Laundry sheets tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_03.png",
-          "alt": "Laundry sheets tester"
+          "alt": "Laundry sheets tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_04.png",
-          "alt": "Laundry sheets tester"
+          "alt": "Laundry sheets tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_05.png",
-          "alt": "Laundry sheets tester"
+          "alt": "Laundry sheets tester",
+          "enabled": true
         }
       ],
       "folder": "Laundry_sheets_tester_1308T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Organic Oxi Powder - S",
@@ -1564,39 +1804,48 @@
       "images": [
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_01.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_02.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_03.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_04.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_05.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_06.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_07.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_S_1309/images/image_08.png",
-          "alt": "Organic Oxi Powder - S"
+          "alt": "Organic Oxi Powder - S",
+          "enabled": true
         }
       ],
       "folder": "Organic_Oxi_Powder_-_S_1309",
-      "category": "laundry"
+      "category": "laundry",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Organic Oxi Powder - L",
@@ -1617,35 +1866,43 @@
       "images": [
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_01.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_02.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_03.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_04.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_05.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_06.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_07.png",
-          "alt": "Organic Oxi Powder - L"
+          "alt": "Organic Oxi Powder - L",
+          "enabled": true
         }
       ],
       "folder": "Organic_Oxi_Powder_-_L_1310",
-      "category": "laundry"
+      "category": "laundry",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Dishwasher Powder",
@@ -1666,27 +1923,33 @@
       "images": [
         {
           "url": "assets/products/Dishwasher_Powder_1312/images/image_01.png",
-          "alt": "Dishwasher Powder"
+          "alt": "Dishwasher Powder",
+          "enabled": true
         },
         {
           "url": "assets/products/Dishwasher_Powder_1312/images/image_02.png",
-          "alt": "Dishwasher Powder"
+          "alt": "Dishwasher Powder",
+          "enabled": true
         },
         {
           "url": "assets/products/Dishwasher_Powder_1312/images/image_03.png",
-          "alt": "Dishwasher Powder"
+          "alt": "Dishwasher Powder",
+          "enabled": true
         },
         {
           "url": "assets/products/Dishwasher_Powder_1312/images/image_04.png",
-          "alt": "Dishwasher Powder"
+          "alt": "Dishwasher Powder",
+          "enabled": true
         },
         {
           "url": "assets/products/Dishwasher_Powder_1312/images/image_05.png",
-          "alt": "Dishwasher Powder"
+          "alt": "Dishwasher Powder",
+          "enabled": true
         }
       ],
       "folder": "Dishwasher_Powder_1312",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Laundry sheets - 30",
@@ -1707,19 +1970,23 @@
       "images": [
         {
           "url": "assets/products/Laundry_sheets_-_30_1314/images/image_01.png",
-          "alt": "Laundry sheets - 30"
+          "alt": "Laundry sheets - 30",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_30_1314/images/image_02.png",
-          "alt": "Laundry sheets - 30"
+          "alt": "Laundry sheets - 30",
+          "enabled": true
         },
         {
           "url": "assets/products/Laundry_sheets_-_30_1314/images/image_03.png",
-          "alt": "Laundry sheets - 30"
+          "alt": "Laundry sheets - 30",
+          "enabled": true
         }
       ],
       "folder": "Laundry_sheets_-_30_1314",
-      "category": "laundry"
+      "category": "laundry",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Coco Lab - Tester",
@@ -1740,27 +2007,33 @@
       "images": [
         {
           "url": "assets/products/Coco_Lab_-_Tester_1501T/images/image_01.png",
-          "alt": "Coco Lab - Tester"
+          "alt": "Coco Lab - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Coco_Lab_-_Tester_1501T/images/image_02.png",
-          "alt": "Coco Lab - Tester"
+          "alt": "Coco Lab - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Coco_Lab_-_Tester_1501T/images/image_03.png",
-          "alt": "Coco Lab - Tester"
+          "alt": "Coco Lab - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Coco_Lab_-_Tester_1501T/images/image_04.png",
-          "alt": "Coco Lab - Tester"
+          "alt": "Coco Lab - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Coco_Lab_-_Tester_1501T/images/image_05.png",
-          "alt": "Coco Lab - Tester"
+          "alt": "Coco Lab - Tester",
+          "enabled": true
         }
       ],
       "folder": "Coco_Lab_-_Tester_1501T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Tropical soap",
@@ -1781,27 +2054,33 @@
       "images": [
         {
           "url": "assets/products/Tropical_soap_1501/images/image_01.png",
-          "alt": "Tropical soap"
+          "alt": "Tropical soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_02.png",
-          "alt": "Tropical soap"
+          "alt": "Tropical soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_03.png",
-          "alt": "Tropical soap"
+          "alt": "Tropical soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_04.png",
-          "alt": "Tropical soap"
+          "alt": "Tropical soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_05.png",
-          "alt": "Tropical soap"
+          "alt": "Tropical soap",
+          "enabled": true
         }
       ],
       "folder": "Tropical_soap_1501",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Charcoal - Rose soap",
@@ -1822,11 +2101,13 @@
       "images": [
         {
           "url": "assets/products/Charcoal_-_Rose_soap_1502/images/image_01.png",
-          "alt": "Charcoal - Rose soap"
+          "alt": "Charcoal - Rose soap",
+          "enabled": true
         }
       ],
       "folder": "Charcoal_-_Rose_soap_1502",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Milky Curcumin Soap",
@@ -1847,11 +2128,13 @@
       "images": [
         {
           "url": "assets/products/Milky_Curcumin_Soap_1503/images/image_01.png",
-          "alt": "Milky Curcumin Soap"
+          "alt": "Milky Curcumin Soap",
+          "enabled": true
         }
       ],
       "folder": "Milky_Curcumin_Soap_1503",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Lavender Soap",
@@ -1872,11 +2155,13 @@
       "images": [
         {
           "url": "assets/products/Lavender_Soap_1504/images/image_01.png",
-          "alt": "Lavender Soap"
+          "alt": "Lavender Soap",
+          "enabled": true
         }
       ],
       "folder": "Lavender_Soap_1504",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Argan Soap",
@@ -1897,27 +2182,33 @@
       "images": [
         {
           "url": "assets/products/Argan_Soap_1505/images/image_01.png",
-          "alt": "Argan Soap"
+          "alt": "Argan Soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_02.png",
-          "alt": "Argan Soap"
+          "alt": "Argan Soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_03.png",
-          "alt": "Argan Soap"
+          "alt": "Argan Soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_04.png",
-          "alt": "Argan Soap"
+          "alt": "Argan Soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_05.png",
-          "alt": "Argan Soap"
+          "alt": "Argan Soap",
+          "enabled": true
         }
       ],
       "folder": "Argan_Soap_1505",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Infinity Bath Glove",
@@ -1938,27 +2229,33 @@
       "images": [
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_01.png",
-          "alt": "Infinity Bath Glove"
+          "alt": "Infinity Bath Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_02.png",
-          "alt": "Infinity Bath Glove"
+          "alt": "Infinity Bath Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_03.png",
-          "alt": "Infinity Bath Glove"
+          "alt": "Infinity Bath Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_04.png",
-          "alt": "Infinity Bath Glove"
+          "alt": "Infinity Bath Glove",
+          "enabled": true
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_05.png",
-          "alt": "Infinity Bath Glove"
+          "alt": "Infinity Bath Glove",
+          "enabled": true
         }
       ],
       "folder": "Infinity_Bath_Glove_1139GT",
-      "category": "towel"
+      "category": "towel",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Zinc soap",
@@ -1979,27 +2276,33 @@
       "images": [
         {
           "url": "assets/products/Zinc_soap_1506/images/image_01.png",
-          "alt": "Zinc soap"
+          "alt": "Zinc soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_02.png",
-          "alt": "Zinc soap"
+          "alt": "Zinc soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_03.png",
-          "alt": "Zinc soap"
+          "alt": "Zinc soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_04.png",
-          "alt": "Zinc soap"
+          "alt": "Zinc soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_05.png",
-          "alt": "Zinc soap"
+          "alt": "Zinc soap",
+          "enabled": true
         }
       ],
       "folder": "Zinc_soap_1506",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Charcoal-Aud soap",
@@ -2020,27 +2323,33 @@
       "images": [
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_01.png",
-          "alt": "Charcoal-Aud soap"
+          "alt": "Charcoal-Aud soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_02.png",
-          "alt": "Charcoal-Aud soap"
+          "alt": "Charcoal-Aud soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_03.png",
-          "alt": "Charcoal-Aud soap"
+          "alt": "Charcoal-Aud soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_04.png",
-          "alt": "Charcoal-Aud soap"
+          "alt": "Charcoal-Aud soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_05.png",
-          "alt": "Charcoal-Aud soap"
+          "alt": "Charcoal-Aud soap",
+          "enabled": true
         }
       ],
       "folder": "Charcoal-Aud_soap_1508",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Coffee soap",
@@ -2061,27 +2370,33 @@
       "images": [
         {
           "url": "assets/products/Coffee_soap_1509/images/image_01.png",
-          "alt": "Coffee soap"
+          "alt": "Coffee soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_02.png",
-          "alt": "Coffee soap"
+          "alt": "Coffee soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_03.png",
-          "alt": "Coffee soap"
+          "alt": "Coffee soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_04.png",
-          "alt": "Coffee soap"
+          "alt": "Coffee soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_05.png",
-          "alt": "Coffee soap"
+          "alt": "Coffee soap",
+          "enabled": true
         }
       ],
       "folder": "Coffee_soap_1509",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Yasmeen soap",
@@ -2102,27 +2417,33 @@
       "images": [
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_01.png",
-          "alt": "Yasmeen soap"
+          "alt": "Yasmeen soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_02.png",
-          "alt": "Yasmeen soap"
+          "alt": "Yasmeen soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_03.png",
-          "alt": "Yasmeen soap"
+          "alt": "Yasmeen soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_04.png",
-          "alt": "Yasmeen soap"
+          "alt": "Yasmeen soap",
+          "enabled": true
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_05.png",
-          "alt": "Yasmeen soap"
+          "alt": "Yasmeen soap",
+          "enabled": true
         }
       ],
       "folder": "Yasmeen_soap_1510",
-      "category": "soap"
+      "category": "soap",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "First Scent",
@@ -2143,23 +2464,28 @@
       "images": [
         {
           "url": "assets/products/First_Scent_1601T/images/image_01.png",
-          "alt": "First Scent"
+          "alt": "First Scent",
+          "enabled": true
         },
         {
           "url": "assets/products/First_Scent_1601T/images/image_02.png",
-          "alt": "First Scent"
+          "alt": "First Scent",
+          "enabled": true
         },
         {
           "url": "assets/products/First_Scent_1601T/images/image_03.png",
-          "alt": "First Scent"
+          "alt": "First Scent",
+          "enabled": true
         },
         {
           "url": "assets/products/First_Scent_1601T/images/image_04.png",
-          "alt": "First Scent"
+          "alt": "First Scent",
+          "enabled": true
         }
       ],
       "folder": "First_Scent_1601T",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Green Mountain",
@@ -2180,19 +2506,23 @@
       "images": [
         {
           "url": "assets/products/Green_Mountain_1605/images/image_01.png",
-          "alt": "Green Mountain"
+          "alt": "Green Mountain",
+          "enabled": true
         },
         {
           "url": "assets/products/Green_Mountain_1605/images/image_02.png",
-          "alt": "Green Mountain"
+          "alt": "Green Mountain",
+          "enabled": true
         },
         {
           "url": "assets/products/Green_Mountain_1605/images/image_03.png",
-          "alt": "Green Mountain"
+          "alt": "Green Mountain",
+          "enabled": true
         }
       ],
       "folder": "Green_Mountain_1605",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Latte biscuit",
@@ -2213,23 +2543,28 @@
       "images": [
         {
           "url": "assets/products/Latte_biscuit_1607/images/image_01.png",
-          "alt": "Latte biscuit"
+          "alt": "Latte biscuit",
+          "enabled": true
         },
         {
           "url": "assets/products/Latte_biscuit_1607/images/image_02.png",
-          "alt": "Latte biscuit"
+          "alt": "Latte biscuit",
+          "enabled": true
         },
         {
           "url": "assets/products/Latte_biscuit_1607/images/image_03.png",
-          "alt": "Latte biscuit"
+          "alt": "Latte biscuit",
+          "enabled": true
         },
         {
           "url": "assets/products/Latte_biscuit_1607/images/image_04.png",
-          "alt": "Latte biscuit"
+          "alt": "Latte biscuit",
+          "enabled": true
         }
       ],
       "folder": "Latte_biscuit_1607",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Scent Teaser",
@@ -2250,23 +2585,28 @@
       "images": [
         {
           "url": "assets/products/Scent_Teaser_1607T/images/image_01.png",
-          "alt": "Scent Teaser"
+          "alt": "Scent Teaser",
+          "enabled": true
         },
         {
           "url": "assets/products/Scent_Teaser_1607T/images/image_02.png",
-          "alt": "Scent Teaser"
+          "alt": "Scent Teaser",
+          "enabled": true
         },
         {
           "url": "assets/products/Scent_Teaser_1607T/images/image_03.png",
-          "alt": "Scent Teaser"
+          "alt": "Scent Teaser",
+          "enabled": true
         },
         {
           "url": "assets/products/Scent_Teaser_1607T/images/image_04.png",
-          "alt": "Scent Teaser"
+          "alt": "Scent Teaser",
+          "enabled": true
         }
       ],
       "folder": "Scent_Teaser_1607T",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Green Horizon",
@@ -2287,23 +2627,28 @@
       "images": [
         {
           "url": "assets/products/Green_Horizon_1608/images/image_01.png",
-          "alt": "Green Horizon"
+          "alt": "Green Horizon",
+          "enabled": true
         },
         {
           "url": "assets/products/Green_Horizon_1608/images/image_02.png",
-          "alt": "Green Horizon"
+          "alt": "Green Horizon",
+          "enabled": true
         },
         {
           "url": "assets/products/Green_Horizon_1608/images/image_03.png",
-          "alt": "Green Horizon"
+          "alt": "Green Horizon",
+          "enabled": true
         },
         {
           "url": "assets/products/Green_Horizon_1608/images/image_04.png",
-          "alt": "Green Horizon"
+          "alt": "Green Horizon",
+          "enabled": true
         }
       ],
       "folder": "Green_Horizon_1608",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Magnatis - Tester",
@@ -2324,23 +2669,28 @@
       "images": [
         {
           "url": "assets/products/Magnatis_-_Tester_1610T/images/image_01.png",
-          "alt": "Magnatis - Tester"
+          "alt": "Magnatis - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_-_Tester_1610T/images/image_02.png",
-          "alt": "Magnatis - Tester"
+          "alt": "Magnatis - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_-_Tester_1610T/images/image_03.png",
-          "alt": "Magnatis - Tester"
+          "alt": "Magnatis - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_-_Tester_1610T/images/image_04.png",
-          "alt": "Magnatis - Tester"
+          "alt": "Magnatis - Tester",
+          "enabled": true
         }
       ],
       "folder": "Magnatis_-_Tester_1610T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Magnatis",
@@ -2361,35 +2711,43 @@
       "images": [
         {
           "url": "assets/products/Magnatis_1610/images/image_01.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_1610/images/image_02.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_1610/images/image_03.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_1610/images/image_04.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_1610/images/image_05.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_1610/images/image_06.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         },
         {
           "url": "assets/products/Magnatis_1610/images/image_07.png",
-          "alt": "Magnatis"
+          "alt": "Magnatis",
+          "enabled": true
         }
       ],
       "folder": "Magnatis_1610",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Black wood - Tester",
@@ -2410,23 +2768,28 @@
       "images": [
         {
           "url": "assets/products/Black_wood_-_Tester_1611T/images/image_01.png",
-          "alt": "Black wood - Tester"
+          "alt": "Black wood - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_-_Tester_1611T/images/image_02.png",
-          "alt": "Black wood - Tester"
+          "alt": "Black wood - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_-_Tester_1611T/images/image_03.png",
-          "alt": "Black wood - Tester"
+          "alt": "Black wood - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_-_Tester_1611T/images/image_04.png",
-          "alt": "Black wood - Tester"
+          "alt": "Black wood - Tester",
+          "enabled": true
         }
       ],
       "folder": "Black_wood_-_Tester_1611T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Black wood",
@@ -2447,35 +2810,43 @@
       "images": [
         {
           "url": "assets/products/Black_wood_1611/images/image_01.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_1611/images/image_02.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_1611/images/image_03.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_1611/images/image_04.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_1611/images/image_05.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_1611/images/image_06.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         },
         {
           "url": "assets/products/Black_wood_1611/images/image_07.png",
-          "alt": "Black wood"
+          "alt": "Black wood",
+          "enabled": true
         }
       ],
       "folder": "Black_wood_1611",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Striker - Tester",
@@ -2496,27 +2867,33 @@
       "images": [
         {
           "url": "assets/products/Striker_-_Tester_1612T/images/image_01.png",
-          "alt": "Striker - Tester"
+          "alt": "Striker - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_-_Tester_1612T/images/image_02.png",
-          "alt": "Striker - Tester"
+          "alt": "Striker - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_-_Tester_1612T/images/image_03.png",
-          "alt": "Striker - Tester"
+          "alt": "Striker - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_-_Tester_1612T/images/image_04.png",
-          "alt": "Striker - Tester"
+          "alt": "Striker - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_-_Tester_1612T/images/image_05.png",
-          "alt": "Striker - Tester"
+          "alt": "Striker - Tester",
+          "enabled": true
         }
       ],
       "folder": "Striker_-_Tester_1612T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Striker",
@@ -2537,27 +2914,33 @@
       "images": [
         {
           "url": "assets/products/Striker_1612/images/image_01.png",
-          "alt": "Striker"
+          "alt": "Striker",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_1612/images/image_02.png",
-          "alt": "Striker"
+          "alt": "Striker",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_1612/images/image_03.png",
-          "alt": "Striker"
+          "alt": "Striker",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_1612/images/image_04.png",
-          "alt": "Striker"
+          "alt": "Striker",
+          "enabled": true
         },
         {
           "url": "assets/products/Striker_1612/images/image_05.png",
-          "alt": "Striker"
+          "alt": "Striker",
+          "enabled": true
         }
       ],
       "folder": "Striker_1612",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Kiss & Kill - Tester",
@@ -2578,27 +2961,33 @@
       "images": [
         {
           "url": "assets/products/Kiss__Kill_-_Tester_1613T/images/image_01.png",
-          "alt": "Kiss & Kill - Tester"
+          "alt": "Kiss & Kill - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_-_Tester_1613T/images/image_02.png",
-          "alt": "Kiss & Kill - Tester"
+          "alt": "Kiss & Kill - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_-_Tester_1613T/images/image_03.png",
-          "alt": "Kiss & Kill - Tester"
+          "alt": "Kiss & Kill - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_-_Tester_1613T/images/image_04.png",
-          "alt": "Kiss & Kill - Tester"
+          "alt": "Kiss & Kill - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_-_Tester_1613T/images/image_05.png",
-          "alt": "Kiss & Kill - Tester"
+          "alt": "Kiss & Kill - Tester",
+          "enabled": true
         }
       ],
       "folder": "Kiss__Kill_-_Tester_1613T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Kiss & Kill",
@@ -2619,35 +3008,43 @@
       "images": [
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_01.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_02.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_03.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_04.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_05.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_06.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         },
         {
           "url": "assets/products/Kiss__Kill_1613/images/image_07.png",
-          "alt": "Kiss & Kill"
+          "alt": "Kiss & Kill",
+          "enabled": true
         }
       ],
       "folder": "Kiss__Kill_1613",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Floral & Fancy Collection",
@@ -2668,23 +3065,28 @@
       "images": [
         {
           "url": "assets/products/Floral__Fancy_Collection_1614T/images/image_01.png",
-          "alt": "Floral & Fancy Collection"
+          "alt": "Floral & Fancy Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Floral__Fancy_Collection_1614T/images/image_02.png",
-          "alt": "Floral & Fancy Collection"
+          "alt": "Floral & Fancy Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Floral__Fancy_Collection_1614T/images/image_03.png",
-          "alt": "Floral & Fancy Collection"
+          "alt": "Floral & Fancy Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Floral__Fancy_Collection_1614T/images/image_04.png",
-          "alt": "Floral & Fancy Collection"
+          "alt": "Floral & Fancy Collection",
+          "enabled": true
         }
       ],
       "folder": "Floral__Fancy_Collection_1614T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Miss. Zee",
@@ -2705,27 +3107,33 @@
       "images": [
         {
           "url": "assets/products/Miss_Zee_1614/images/image_01.png",
-          "alt": "Miss. Zee"
+          "alt": "Miss. Zee",
+          "enabled": true
         },
         {
           "url": "assets/products/Miss_Zee_1614/images/image_02.png",
-          "alt": "Miss. Zee"
+          "alt": "Miss. Zee",
+          "enabled": true
         },
         {
           "url": "assets/products/Miss_Zee_1614/images/image_03.png",
-          "alt": "Miss. Zee"
+          "alt": "Miss. Zee",
+          "enabled": true
         },
         {
           "url": "assets/products/Miss_Zee_1614/images/image_04.png",
-          "alt": "Miss. Zee"
+          "alt": "Miss. Zee",
+          "enabled": true
         },
         {
           "url": "assets/products/Miss_Zee_1614/images/image_05.png",
-          "alt": "Miss. Zee"
+          "alt": "Miss. Zee",
+          "enabled": true
         }
       ],
       "folder": "Miss_Zee_1614",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Solane",
@@ -2746,11 +3154,13 @@
       "images": [
         {
           "url": "assets/products/Solane_1615/images/image_01.png",
-          "alt": "Solane"
+          "alt": "Solane",
+          "enabled": true
         }
       ],
       "folder": "Solane_1615",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Alpha Collection",
@@ -2771,27 +3181,33 @@
       "images": [
         {
           "url": "assets/products/Alpha_Collection_1616T/images/image_01.png",
-          "alt": "Alpha Collection"
+          "alt": "Alpha Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Collection_1616T/images/image_02.png",
-          "alt": "Alpha Collection"
+          "alt": "Alpha Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Collection_1616T/images/image_03.png",
-          "alt": "Alpha Collection"
+          "alt": "Alpha Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Collection_1616T/images/image_04.png",
-          "alt": "Alpha Collection"
+          "alt": "Alpha Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Collection_1616T/images/image_05.png",
-          "alt": "Alpha Collection"
+          "alt": "Alpha Collection",
+          "enabled": true
         }
       ],
       "folder": "Alpha_Collection_1616T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Undefeated",
@@ -2812,39 +3228,48 @@
       "images": [
         {
           "url": "assets/products/Undefeated_1616/images/image_01.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_02.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_03.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_04.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_05.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_06.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_07.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         },
         {
           "url": "assets/products/Undefeated_1616/images/image_08.png",
-          "alt": "Undefeated"
+          "alt": "Undefeated",
+          "enabled": true
         }
       ],
       "folder": "Undefeated_1616",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Blue Legend",
@@ -2865,39 +3290,48 @@
       "images": [
         {
           "url": "assets/products/Blue_Legend_1617/images/image_01.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_02.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_03.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_04.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_05.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_06.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_07.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         },
         {
           "url": "assets/products/Blue_Legend_1617/images/image_08.png",
-          "alt": "Blue Legend"
+          "alt": "Blue Legend",
+          "enabled": true
         }
       ],
       "folder": "Blue_Legend_1617",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Alpha Code",
@@ -2918,35 +3352,43 @@
       "images": [
         {
           "url": "assets/products/Alpha_Code_1618/images/image_01.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Code_1618/images/image_02.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Code_1618/images/image_03.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Code_1618/images/image_04.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Code_1618/images/image_05.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Code_1618/images/image_06.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         },
         {
           "url": "assets/products/Alpha_Code_1618/images/image_07.png",
-          "alt": "Alpha Code"
+          "alt": "Alpha Code",
+          "enabled": true
         }
       ],
       "folder": "Alpha_Code_1618",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Al-Oud Al-Malaki",
@@ -2967,39 +3409,48 @@
       "images": [
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_01.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_02.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_03.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_04.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_05.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_06.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_07.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         },
         {
           "url": "assets/products/Al-Oud_Al-Malaki_1619/images/image_08.png",
-          "alt": "Al-Oud Al-Malaki"
+          "alt": "Al-Oud Al-Malaki",
+          "enabled": true
         }
       ],
       "folder": "Al-Oud_Al-Malaki_1619",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "The Oud Collection",
@@ -3020,27 +3471,33 @@
       "images": [
         {
           "url": "assets/products/The_Oud_Collection_1619T/images/image_01.png",
-          "alt": "The Oud Collection"
+          "alt": "The Oud Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/The_Oud_Collection_1619T/images/image_02.png",
-          "alt": "The Oud Collection"
+          "alt": "The Oud Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/The_Oud_Collection_1619T/images/image_03.png",
-          "alt": "The Oud Collection"
+          "alt": "The Oud Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/The_Oud_Collection_1619T/images/image_04.png",
-          "alt": "The Oud Collection"
+          "alt": "The Oud Collection",
+          "enabled": true
         },
         {
           "url": "assets/products/The_Oud_Collection_1619T/images/image_05.png",
-          "alt": "The Oud Collection"
+          "alt": "The Oud Collection",
+          "enabled": true
         }
       ],
       "folder": "The_Oud_Collection_1619T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Harir Al-Sharq",
@@ -3061,39 +3518,48 @@
       "images": [
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_01.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_02.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_03.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_04.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_05.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_06.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_07.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         },
         {
           "url": "assets/products/Harir_Al-Sharq_1620/images/image_08.png",
-          "alt": "Harir Al-Sharq"
+          "alt": "Harir Al-Sharq",
+          "enabled": true
         }
       ],
       "folder": "Harir_Al-Sharq_1620",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Layl Al-Mulook",
@@ -3114,39 +3580,48 @@
       "images": [
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_01.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_02.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_03.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_04.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_05.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_06.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_07.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         },
         {
           "url": "assets/products/Layl_Al-Mulook_1621/images/image_08.png",
-          "alt": "Layl Al-Mulook"
+          "alt": "Layl Al-Mulook",
+          "enabled": true
         }
       ],
       "folder": "Layl_Al-Mulook_1621",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Puff Collection - Tester",
@@ -3167,23 +3642,28 @@
       "images": [
         {
           "url": "assets/products/Puff_Collection_-_Tester_1623T/images/image_01.png",
-          "alt": "Puff Collection - Tester"
+          "alt": "Puff Collection - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Puff_Collection_-_Tester_1623T/images/image_02.png",
-          "alt": "Puff Collection - Tester"
+          "alt": "Puff Collection - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Puff_Collection_-_Tester_1623T/images/image_03.png",
-          "alt": "Puff Collection - Tester"
+          "alt": "Puff Collection - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Puff_Collection_-_Tester_1623T/images/image_04.png",
-          "alt": "Puff Collection - Tester"
+          "alt": "Puff Collection - Tester",
+          "enabled": true
         }
       ],
       "folder": "Puff_Collection_-_Tester_1623T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Rose Puff",
@@ -3204,39 +3684,48 @@
       "images": [
         {
           "url": "assets/products/Rose_Puff_1623/images/image_01.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_02.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_03.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_04.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_05.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_06.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_07.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         },
         {
           "url": "assets/products/Rose_Puff_1623/images/image_08.png",
-          "alt": "Rose Puff"
+          "alt": "Rose Puff",
+          "enabled": true
         }
       ],
       "folder": "Rose_Puff_1623",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Baby Don’t Hide",
@@ -3257,23 +3746,28 @@
       "images": [
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_01.png",
-          "alt": "Baby Don’t Hide"
+          "alt": "Baby Don’t Hide",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_02.png",
-          "alt": "Baby Don’t Hide"
+          "alt": "Baby Don’t Hide",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_03.png",
-          "alt": "Baby Don’t Hide"
+          "alt": "Baby Don’t Hide",
+          "enabled": true
         },
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_04.png",
-          "alt": "Baby Don’t Hide"
+          "alt": "Baby Don’t Hide",
+          "enabled": true
         }
       ],
       "folder": "Baby_Dont_Hide_1625",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Mountain Collection - Tester",
@@ -3294,23 +3788,28 @@
       "images": [
         {
           "url": "assets/products/Mountain_Collection_-_Tester_1625T/images/image_01.png",
-          "alt": "Mountain Collection - Tester"
+          "alt": "Mountain Collection - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Mountain_Collection_-_Tester_1625T/images/image_02.png",
-          "alt": "Mountain Collection - Tester"
+          "alt": "Mountain Collection - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Mountain_Collection_-_Tester_1625T/images/image_03.png",
-          "alt": "Mountain Collection - Tester"
+          "alt": "Mountain Collection - Tester",
+          "enabled": true
         },
         {
           "url": "assets/products/Mountain_Collection_-_Tester_1625T/images/image_04.png",
-          "alt": "Mountain Collection - Tester"
+          "alt": "Mountain Collection - Tester",
+          "enabled": true
         }
       ],
       "folder": "Mountain_Collection_-_Tester_1625T",
-      "category": "perfume"
+      "category": "perfume",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Juicy Bloom",
@@ -3331,23 +3830,28 @@
       "images": [
         {
           "url": "assets/products/Juicy_Bloom_1626/images/image_01.png",
-          "alt": "Juicy Bloom"
+          "alt": "Juicy Bloom",
+          "enabled": true
         },
         {
           "url": "assets/products/Juicy_Bloom_1626/images/image_02.png",
-          "alt": "Juicy Bloom"
+          "alt": "Juicy Bloom",
+          "enabled": true
         },
         {
           "url": "assets/products/Juicy_Bloom_1626/images/image_03.png",
-          "alt": "Juicy Bloom"
+          "alt": "Juicy Bloom",
+          "enabled": true
         },
         {
           "url": "assets/products/Juicy_Bloom_1626/images/image_04.png",
-          "alt": "Juicy Bloom"
+          "alt": "Juicy Bloom",
+          "enabled": true
         }
       ],
       "folder": "Juicy_Bloom_1626",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "BreatheBiome - Probiotic Deodorant Cream",
@@ -3368,35 +3872,43 @@
       "images": [
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_01.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_02.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_03.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_04.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_05.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_06.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_07.png",
-          "alt": "BreatheBiome - Probiotic Deodorant Cream"
+          "alt": "BreatheBiome - Probiotic Deodorant Cream",
+          "enabled": true
         }
       ],
       "folder": "BreatheBiome_-_Probiotic_Deodorant_Cream_1705C",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "BreatheBiome - Balance Shampoo",
@@ -3417,31 +3929,38 @@
       "images": [
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_01.png",
-          "alt": "BreatheBiome - Balance Shampoo"
+          "alt": "BreatheBiome - Balance Shampoo",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_02.png",
-          "alt": "BreatheBiome - Balance Shampoo"
+          "alt": "BreatheBiome - Balance Shampoo",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_03.png",
-          "alt": "BreatheBiome - Balance Shampoo"
+          "alt": "BreatheBiome - Balance Shampoo",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_04.png",
-          "alt": "BreatheBiome - Balance Shampoo"
+          "alt": "BreatheBiome - Balance Shampoo",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_05.png",
-          "alt": "BreatheBiome - Balance Shampoo"
+          "alt": "BreatheBiome - Balance Shampoo",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_06.png",
-          "alt": "BreatheBiome - Balance Shampoo"
+          "alt": "BreatheBiome - Balance Shampoo",
+          "enabled": true
         }
       ],
       "folder": "BreatheBiome_-_Balance_Shampoo_1707",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "BreatheBiome - Conditioner",
@@ -3462,31 +3981,38 @@
       "images": [
         {
           "url": "assets/products/BreatheBiome_-_Conditioner_1708/images/image_01.png",
-          "alt": "BreatheBiome - Conditioner"
+          "alt": "BreatheBiome - Conditioner",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Conditioner_1708/images/image_02.png",
-          "alt": "BreatheBiome - Conditioner"
+          "alt": "BreatheBiome - Conditioner",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Conditioner_1708/images/image_03.png",
-          "alt": "BreatheBiome - Conditioner"
+          "alt": "BreatheBiome - Conditioner",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Conditioner_1708/images/image_04.png",
-          "alt": "BreatheBiome - Conditioner"
+          "alt": "BreatheBiome - Conditioner",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Conditioner_1708/images/image_05.png",
-          "alt": "BreatheBiome - Conditioner"
+          "alt": "BreatheBiome - Conditioner",
+          "enabled": true
         },
         {
           "url": "assets/products/BreatheBiome_-_Conditioner_1708/images/image_06.png",
-          "alt": "BreatheBiome - Conditioner"
+          "alt": "BreatheBiome - Conditioner",
+          "enabled": true
         }
       ],
       "folder": "BreatheBiome_-_Conditioner_1708",
-      "category": "other"
+      "category": "other",
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Acupressure Therapy Pillow with Hot & Cold Therapy",
@@ -3507,27 +4033,33 @@
       "images": [
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_01.png",
-          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy"
+          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_02.png",
-          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy"
+          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_03.png",
-          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy"
+          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_04.png",
-          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy"
+          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_05.png",
-          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy"
+          "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
+          "enabled": true
         }
       ],
       "folder": "Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802",
-      "category": "acupressure"
+      "category": "acupressure",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "TO GO Acupressure Therapy Mat",
@@ -3548,31 +4080,38 @@
       "images": [
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_01.png",
-          "alt": "TO GO Acupressure Therapy Mat"
+          "alt": "TO GO Acupressure Therapy Mat",
+          "enabled": true
         },
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_02.png",
-          "alt": "TO GO Acupressure Therapy Mat"
+          "alt": "TO GO Acupressure Therapy Mat",
+          "enabled": true
         },
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_03.png",
-          "alt": "TO GO Acupressure Therapy Mat"
+          "alt": "TO GO Acupressure Therapy Mat",
+          "enabled": true
         },
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_04.png",
-          "alt": "TO GO Acupressure Therapy Mat"
+          "alt": "TO GO Acupressure Therapy Mat",
+          "enabled": true
         },
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_05.png",
-          "alt": "TO GO Acupressure Therapy Mat"
+          "alt": "TO GO Acupressure Therapy Mat",
+          "enabled": true
         },
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_06.png",
-          "alt": "TO GO Acupressure Therapy Mat"
+          "alt": "TO GO Acupressure Therapy Mat",
+          "enabled": true
         }
       ],
       "folder": "TO_GO_Acupressure_Therapy_Mat_1803",
-      "category": "acupressure"
+      "category": "acupressure",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Acupressure Therapy Headband",
@@ -3593,27 +4132,33 @@
       "images": [
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_01.png",
-          "alt": "Acupressure Therapy Headband"
+          "alt": "Acupressure Therapy Headband",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_02.png",
-          "alt": "Acupressure Therapy Headband"
+          "alt": "Acupressure Therapy Headband",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_03.png",
-          "alt": "Acupressure Therapy Headband"
+          "alt": "Acupressure Therapy Headband",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_04.png",
-          "alt": "Acupressure Therapy Headband"
+          "alt": "Acupressure Therapy Headband",
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_05.png",
-          "alt": "Acupressure Therapy Headband"
+          "alt": "Acupressure Therapy Headband",
+          "enabled": true
         }
       ],
       "folder": "Acupressure_Therapy_Headband_1804",
-      "category": "acupressure"
+      "category": "acupressure",
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Hajj Mabroor Cap",
@@ -3634,11 +4179,13 @@
       "images": [
         {
           "url": "assets/products/Hajj_Mabroor_Cap_22116/images/image_01.png",
-          "alt": "Hajj Mabroor Cap"
+          "alt": "Hajj Mabroor Cap",
+          "enabled": true
         }
       ],
       "folder": "Hajj_Mabroor_Cap_22116",
-      "category": "bag"
+      "category": "bag",
+      "catalogGroup": "gifts"
     }
   ]
 }
