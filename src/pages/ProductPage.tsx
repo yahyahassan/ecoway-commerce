@@ -6,6 +6,7 @@ import productsData from '../data/products.json';
 import { companyInfo } from '../types';
 import { FaWhatsapp, FaGlobe, FaArrowRight, FaCheckCircle, FaLeaf, FaShieldAlt, FaTruck } from 'react-icons/fa';
 import ProductCard from '../components/ProductCard';
+import { getCatalogGroup, getCatalogGroupLabel } from '../utils/catalog';
 
 export default function ProductPage() {
   const { t } = useLanguage();
@@ -140,7 +141,7 @@ export default function ProductPage() {
         <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }}>
           <div className="mb-4 md:mb-6">
             <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-eco-pale text-eco-main text-sm font-medium">
-              {product.category}
+              {getCatalogGroupLabel(getCatalogGroup(product), 'ar')}
             </span>
           </div>
 

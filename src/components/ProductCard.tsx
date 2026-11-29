@@ -3,10 +3,11 @@ import { useLanguage } from '../context/LanguageContext';
 import { FaWhatsapp, FaEye } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import { companyInfo } from '../types';
+import { getCatalogGroup, getCatalogGroupLabel } from '../utils/catalog';
 
 interface ProductCardProps {
   product: {
-    name_ar?: string; name_en?: string; sku?: string; price?: string; category?: string;
+    name_ar?: string; name_en?: string; sku?: string; price?: string; category?: string; catalogGroup?: string;
     isActive?: boolean; images?: Array<{ url: string; alt: string; enabled?: boolean }>;
   };
   index: number;
@@ -36,7 +37,7 @@ export default function ProductCard({ product, index }: ProductCardProps) {
       <div className="p-4 pt-0 space-y-3">
         <div className="flex items-start justify-between gap-2">
           <div className="flex-1 min-w-0"><h3 className="font-semibold text-eco-dark text-base line-clamp-1 mb-1">{product.name_ar || product.name_en || 'Product'}</h3><p className="text-xs text-gray-500">{t('SKU', 'SKU')}: {product.sku || 'N/A'}</p></div>
-          <span className="bg-eco-pale text-eco-main text-xs px-2 py-1 rounded-full font-medium whitespace-nowrap">{product.category || 'General'}</span>
+          <span className="bg-eco-pale text-eco-main text-xs px-2 py-1 rounded-full font-medium whitespace-nowrap">{getCatalogGroupLabel(getCatalogGroup(product), 'ar')}</span>
         </div>
         <div className="flex items-center justify-between pt-2 border-t border-gray-100"><span className="text-2xl font-bold text-eco-main">{formatPrice(product.price)}</span><button onClick={handleWhatsApp} className="bg-[#25D366] text-white px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-1.5 min-h-[44px] hover:bg-[#1DB954] transition-colors" title={t('Order via WhatsApp', 'اطلب عبر واتساب')}><FaWhatsapp size={16} /><span className="hidden sm:inline">{t('Order', 'اطلب')}</span></button></div>
       </div>

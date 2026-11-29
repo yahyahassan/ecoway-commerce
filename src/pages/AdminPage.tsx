@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import productsData from '../data/products.json';
+import { getCatalogGroup } from '../utils/catalog';
 
 const OWNER = 'yahyahassan';
 const REPO = 'ecoway-commerce';
@@ -34,7 +35,7 @@ export default function AdminPage() {
   const [connected, setConnected] = useState(false);
   const [products, setProducts] = useState<any[]>(productsData.products.map((p: any) => ({
     ...p,
-    catalogGroup: (p.catalogGroup || (['perfume', 'acupressure', 'device'].includes(p.category) ? 'personal-care' : p.category === 'bag' ? 'gifts' : 'general-cleaning')),
+    catalogGroup: getCatalogGroup(p),
     images: (p.images || []).map((image: any) => ({ enabled: true, ...image })),
   })));
   const [selectedSku, setSelectedSku] = useState(productsData.products[0]?.sku || '');

@@ -5,6 +5,7 @@ import productsData from '../data/products.json';
 import ProductCard from '../components/ProductCard';
 import { companyInfo } from '../types';
 import { Link } from 'react-router-dom';
+import { getCatalogGroup } from '../utils/catalog';
 
 export default function CatalogPage() {
   const { t } = useLanguage();
@@ -18,7 +19,7 @@ export default function CatalogPage() {
   const filteredProducts = useMemo(() => {
     return productsData.products.filter(p => {
       if ((p as any).isActive === false) return false;
-      const inferredGroup = (p as any).catalogGroup || (['perfume', 'acupressure', 'device'].includes(p.category) ? 'personal-care' : p.category === 'bag' ? 'gifts' : 'general-cleaning');
+      const inferredGroup = getCatalogGroup(p as any);
       const matchesCategory = selectedCategory === 'all' || inferredGroup === selectedCategory;
       const searchLower = search.toLowerCase();
       const matchesSearch = !search || 
