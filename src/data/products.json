@@ -213,27 +213,27 @@
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_02.png",
           "alt": "Nano Fiber-Double face towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_03.png",
           "alt": "Nano Fiber-Double face towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_04.png",
           "alt": "Nano Fiber-Double face towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_05.png",
           "alt": "Nano Fiber-Double face towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Double_face_towel_1121/images/image_06.png",
           "alt": "Nano Fiber-Double face towel",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Nano_Fiber-Double_face_towel_1121",
