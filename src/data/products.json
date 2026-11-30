@@ -171,12 +171,12 @@
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_05.png",
           "alt": "Kitchen Helper Set",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_06.png",
           "alt": "Kitchen Helper Set",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Kitchen_Helper_Set_1112B/images/image_07.png",
