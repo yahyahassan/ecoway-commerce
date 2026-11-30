@@ -1,20 +1,25 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import productsData from '../data/products.json';
 import { companyInfo } from '../types';
-import { FaWhatsapp, FaGlobe, FaArrowRight, FaCheckCircle, FaLeaf, FaShieldAlt, FaTruck } from 'react-icons/fa';
+import {
+  FaWhatsapp, FaGlobe, FaArrowLeft, FaArrowRight, FaCheckCircle,
+  FaLeaf, FaShieldAlt, FaTruck, FaTimes, FaExpand,
+} from 'react-icons/fa';
 import ProductCard from '../components/ProductCard';
 import { getCatalogGroup, getCatalogGroupLabel } from '../utils/catalog';
 
 export default function ProductPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const { sku } = useParams();
   const navigate = useNavigate();
   const [product, setProduct] = useState<any>(null);
   const [currentImage, setCurrentImage] = useState(0);
   const [showModal, setShowModal] = useState(false);
+  const isArabic = language === 'ar';
+  const BackArrow = isArabic ? FaArrowRight : FaArrowLeft;
 
   useEffect(() => {
     const found = productsData.products.find(p => p.sku === sku && (p as any).isActive !== false);
@@ -26,261 +31,251 @@ export default function ProductPage() {
     }
   }, [sku, navigate]);
 
+  useEffect(() => {
+    if (!showModal) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setShowModal(false);
+      if (event.key === 'ArrowRight') setCurrentImage(index => (index + 1) % images.length);
+      if (event.key === 'ArrowLeft') setCurrentImage(index => (index - 1 + images.length) % images.length);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = '';
+    };
+  });
+
   if (!product) return null;
 
   const visibleImages = (product.images || []).filter((image: any) => image.enabled !== false);
-  const images = visibleImages.length > 0 ? visibleImages : [{ url: 'https://via.placeholder.com/600x600?text=No+Image', alt: product.name_en }];
+  const images = visibleImages.length > 0
+    ? visibleImages
+    : [{ url: 'https://via.placeholder.com/600x600?text=No+Image', alt: product.name_en || 'Ecoway product' }];
 
   const formatPrice = (price: string) => {
-    if (!price || price === 'N/A') return t('at contact', 'Contact Us');
-    return `${price} ${t('EGP', 'EGP')}`;
+    if (!price || price === 'N/A') return t('السعر عند التواصل', 'Ask for price');
+    return `${price} ${t('جنيه', 'EGP')}`;
   };
 
   const handleWhatsApp = () => {
     const msg = encodeURIComponent(
       `${t('مرحباً، أود طلب', 'Hi, I want to order')}: ${product.name_ar || product.name_en} (${product.sku}) - ${t('السعر', 'Price')}: ${formatPrice(product.price)}`
     );
-    window.open(`https://wa.me/${companyInfo.whatsappPhone}?text=${msg}`, '_blank');
+    window.open(`https://wa.me/${companyInfo.whatsappPhone}?text=${msg}`, '_blank', 'noopener,noreferrer');
   };
 
-  const handleGroup = () => {
-    window.open(companyInfo.whatsappGroup, '_blank');
-  };
+  const handleGroup = () => window.open(companyInfo.whatsappGroup, '_blank', 'noopener,noreferrer');
 
   const sections = [
-    { key: 'description', icon: '📝', label: t('الوصف', 'Description'), en: product.description_en, ar: product.description_ar },
-    { key: 'areas', icon: '🎯', label: t('مناطق الاستخدام', 'Areas of Use'), en: product.areas_en, ar: product.areas_ar },
-    { key: 'details', icon: '🔬', label: t('التفاصيل والمكونات', 'Details & Composition'), en: product.details_en, ar: product.details_ar },
-    { key: 'care', icon: '🧺', label: t('تعليمات العناية', 'Care Instructions'), en: product.care_en, ar: product.care_ar },
-  ].filter(s => s.en || s.ar);
+    { key: 'description', icon: '✿', label: t('نبذة عن المنتج', 'About the Product'), en: product.description_en, ar: product.description_ar },
+    { key: 'areas', icon: '✧', label: t('مناطق الاستخدام', 'Areas of Use'), en: product.areas_en, ar: product.areas_ar },
+    { key: 'details', icon: '❀', label: t('التفاصيل والمكونات', 'Details & Composition'), en: product.details_en, ar: product.details_ar },
+    { key: 'care', icon: '♡', label: t('تعليمات العناية', 'Care Instructions'), en: product.care_en, ar: product.care_ar },
+  ].filter(section => section.en || section.ar);
+
+  const relatedProducts = productsData.products
+    .filter(p => p.category === product.category && p.sku !== product.sku && (p as any).isActive !== false)
+    .slice(0, 4);
 
   return (
-    <div className="min-h-screen bg-gray-50 px-4 md:px-6 py-8">
-      {/* Breadcrumb */}
-      <nav className="bg-white border-b border-gray-100 py-3 px-4 mb-6 md:mb-8">
-        <div className="max-w-2xl mx-auto">
-          <ol className="flex items-center gap-2 text-sm text-gray-500">
-            <li><Link to="/" className="hover:text-eco-main">{t('الرئيسية', 'Home')}</Link></li>
-            <li>/</li>
-            <li><Link to="/catalog" className="hover:text-eco-main">{t('الكتالوج', 'Catalog')}</Link></li>
-            <li>/</li>
-            <li className="text-eco-main font-medium truncate max-w-xs">{product.name_ar || product.name_en}</li>
-          </ol>
-        </div>
-      </nav>
+    <main className="product-detail-page">
+      <div className="product-detail-shell">
+        <nav className="product-breadcrumb" aria-label={t('مسار التنقل', 'Breadcrumb')}>
+          <Link to="/">{t('الرئيسية', 'Home')}</Link>
+          <span>/</span>
+          <Link to="/catalog">{t('الكتالوج', 'Catalog')}</Link>
+          <span>/</span>
+          <span className="current">{product.name_ar || product.name_en}</span>
+        </nav>
 
-      {/* Image Gallery */}
-      <div className="max-w-2xl mx-auto mb-8">
-        <div className="space-y-4">
+        <section className="product-showcase">
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            className="relative aspect-square bg-white rounded-2xl overflow-hidden shadow-lg"
+            className="product-gallery"
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: .45 }}
           >
-            <AnimatePresence mode="wait">
-              <motion.img
-                key={currentImage}
-                src={images[currentImage].url}
-                alt={images[currentImage].alt}
-                className="w-full h-full object-contain p-6"
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 1.05 }}
-                transition={{ duration: 0.3 }}
-                onClick={() => setShowModal(true)}
-              />
-            </AnimatePresence>
+            <div className="product-gallery-frame">
+              <span className="product-gallery-flower" aria-hidden="true">✿</span>
+              <span className="product-gallery-category">{getCatalogGroupLabel(getCatalogGroup(product), language)}</span>
+              <AnimatePresence mode="wait">
+                <motion.img
+                  key={currentImage + images[currentImage].url}
+                  src={images[currentImage].url}
+                  alt={images[currentImage].alt || product.name_ar || product.name_en}
+                  className="product-main-image"
+                  initial={{ opacity: 0, scale: .97 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 1.02 }}
+                  transition={{ duration: .25 }}
+                  onClick={() => setShowModal(true)}
+                />
+              </AnimatePresence>
+              <button className="product-zoom-button" type="button" onClick={() => setShowModal(true)}>
+                <FaExpand /> {t('عرض مكبّر', 'View larger')}
+              </button>
+              {images.length > 1 && (
+                <div className="product-image-counter">{currentImage + 1} / {images.length}</div>
+              )}
+            </div>
 
             {images.length > 1 && (
-              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
-                {images.map((_, i) => (
+              <div className="product-thumbnails" aria-label={t('صور المنتج', 'Product images')}>
+                {images.map((image: any, index: number) => (
                   <button
-                    key={i}
-                    onClick={() => setCurrentImage(i)}
-                    className={`w-3 h-3 rounded-full transition-all ${
-                      i === currentImage ? 'bg-white w-8' : 'bg-white/50 hover:bg-white/75'
-                    }`}
-                    aria-label={`Image ${i + 1}`}
-                  />
+                    type="button"
+                    key={`${image.url}-${index}`}
+                    onClick={() => setCurrentImage(index)}
+                    className={`product-thumbnail ${index === currentImage ? 'active' : ''}`}
+                    aria-label={t(`الصورة ${index + 1}`, `Image ${index + 1}`)}
+                    aria-pressed={index === currentImage}
+                  >
+                    <img src={image.url} alt={image.alt || ''} loading="lazy" />
+                  </button>
                 ))}
               </div>
             )}
-
-            {/* Zoom indicator */}
-            <div className="absolute top-4 right-4 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1.5 text-xs text-gray-600 flex items-center gap-1">
-              <FaArrowRight size={12} /> {t('تكبير', 'Zoom')}
-            </div>
           </motion.div>
 
-          {/* Thumbnails */}
-          {images.length > 1 && (
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="flex gap-2 overflow-x-auto pb-2"
-            >
-              {images.map((img, i) => (
-                <button
-                  key={i}
-                  onClick={() => setCurrentImage(i)}
-                  className={`flex-shrink-0 w-20 h-20 rounded-lg overflow-hidden border-2 transition-all ${
-                    i === currentImage ? 'border-eco-main' : 'border-transparent hover:border-eco-pale'
-                  }`}
-                >
-                  <img src={img.url} alt={img.alt} className="w-full h-full object-cover" />
-                </button>
-              ))}
-            </motion.div>
-          )}
-        </div>
-      </div>
-
-      {/* Main Content */}
-      <div className="max-w-2xl mx-auto">
-        <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }}>
-          <div className="mb-4 md:mb-6">
-            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-eco-pale text-eco-main text-sm font-medium">
-              {getCatalogGroupLabel(getCatalogGroup(product), 'ar')}
-            </span>
-          </div>
-
-          <h1 className="text-2xl md:text-3xl font-bold text-eco-dark mb-2">
-            {product.name_ar || product.name_en}
-          </h1>
-          {product.name_en && product.name_ar && (
-            <h2 className="text-xl text-gray-500 font-normal mb-4">
-              {product.name_en}
-            </h2>
-          )}
-
-          <div className="flex flex-wrap justify-between gap-3 mb-4 text-sm text-gray-600">
-            <span className="flex items-center gap-1">
-              <FaCheckCircle size={14} className="text-green-500" /> SKU: {product.sku}
-            </span>
-            <span className="flex items-center gap-1">
-              <FaCheckCircle size={14} className="text-green-500" />
-              {t('PV', 'PV')}: {product.pv || 'N/A'}
-            </span>
-            <span className="flex items-center gap-1">
-              <FaCheckCircle size={14} className="text-green-500" />
-              {t('CU', 'CU')}: {product.cu || 'N/A'}
-            </span>
-            <span className="flex items-center gap-1">
-              <FaCheckCircle size={14} className="text-green-500" />
-              {t('GFT', 'GFT')}: {product.gft || 'N/A'}
-            </span>
-          </div>
-
-          {/* Price */}
-          <div className="bg-white rounded-2xl p-5 md:p-6 shadow-sm border border-gray-100 mb-6">
-            <div className="flex items-baseline justify-between mb-3">
-              <span className="text-2xl font-bold text-eco-main">
-                {formatPrice(product.price)}
-              </span>
-              <span className="text-sm text-gray-500">{t('شامل الضريبة', 'Tax included')}</span>
+          <motion.div
+            className="product-summary"
+            initial={{ opacity: 0, y: 22 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: .5, delay: .08 }}
+          >
+            <span className="section-kicker"><span>✿</span> ECOWAY COLLECTION</span>
+            <span className="product-summary-category">{getCatalogGroupLabel(getCatalogGroup(product), language)}</span>
+            <h1>{isArabic ? (product.name_ar || product.name_en) : (product.name_en || product.name_ar)}</h1>
+            {product.name_ar && product.name_en && (
+              <p className="product-english-name">{isArabic ? product.name_en : product.name_ar}</p>
+            )}
+            <div className="product-reference-row">
+              <span><FaCheckCircle /> SKU: {product.sku}</span>
+              <span className="product-reference-divider" />
+              <span>{t('منتج من مجموعة Ecoway', 'An Ecoway collection product')}</span>
             </div>
 
-            {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row gap-3">
-              <button
-                onClick={handleWhatsApp}
-                className="flex-1 bg-[#25D366] text-white py-3 rounded-xl font-bold text-lg shadow-lg hover:bg-[#1DB954] transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2"
-              >
-                <FaWhatsapp size={22} /> {t('اطلب الآن عبر واتساب', 'Order Now via WhatsApp')}
-              </button>
-              <button
-                onClick={handleGroup}
-                className="flex-1 border-2 border-eco-main text-eco-main py-3 rounded-xl font-bold text-lg hover:bg-eco-main hover:text-white transition-all flex items-center justify-center gap-2"
-              >
-                <FaGlobe size={20} /> {t('انضم للمجموعة', 'Join Group')}
-              </button>
-            </div>
-          </div>
-
-          {/* Trust Badges */}
-          <div className="grid grid-cols-2 gap-3 mb-4">
-            <div className="bg-white p-3 rounded-xl border border-gray-100 text-center">
-              <FaLeaf size={20} className="text-eco-main mx-auto mb-1" />
-              <p className="text-xs font-medium text-gray-600">{t('طبيعي 100%', '100% Natural')}</p>
-            </div>
-            <div className="bg-white p-3 rounded-xl border border-gray-100 text-center">
-              <FaShieldAlt size={20} className="text-eco-main mx-auto mb-1" />
-              <p className="text-xs font-medium text-gray-600">{t('ضمان الجودة', 'Quality Guarantee')}</p>
-            </div>
-            <div className="bg-white p-3 rounded-xl border border-gray-100 text-center">
-              <FaTruck size={20} className="text-eco-main mx-auto mb-1" />
-              <p className="text-xs font-medium text-gray-600">{t('شحن سريع', 'Fast Shipping')}</p>
-            </div>
-          </div>
-
-          {/* Signature */}
-          <div className="border-t border-gray-100 pt-4">
-            <p className="text-sm text-gray-500 flex items-center justify-center gap-2">
-              <FaLeaf size={14} className="text-eco-main" />
-              <span className="font-medium">{t('مدير بواسطة', 'Managed by')}</span>
-              <span className="font-bold text-eco-main">Asmaa</span>
-              <span className="text-gray-500">{t('مديرة التسويق والمبيعات - Ecawy', 'Marketing & Sales Manager - Ecawy')}</span>
-            </p>
-          </div>
-        </motion.div>
-      </div>
-
-      {/* Details Sections */}
-      {sections.length > 0 && (
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="mt-8 md:mt-12"
-        >
-          <h2 className="text-2xl md:text-3xl font-bold text-eco-dark mb-6 flex items-center gap-2">
-            <FaLeaf size={24} /> {t('تفاصيل المنتج', 'Product Details')}
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            {sections.map((section, i) => (
-              <motion.div
-                key={section.key}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
-                className="bg-white rounded-xl p-5 md:p-6 shadow-sm border border-gray-100"
-              >
-                <h3 className="text-xl font-semibold text-eco-dark mb-3 flex items-center gap-2">
-                  <span>{section.icon}</span> {section.label}
-                </h3>
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div>
-                    <h4 className="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">{t('العربية', 'Arabic')}</h4>
-                    <p className="text-gray-700 leading-relaxed whitespace-pre-line">{section.ar || t('غير متوفر', 'Not available')}</p>
-                  </div>
-                  <div>
-                    <h4 className="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">{t('English', 'English')}</h4>
-                    <p className="text-gray-700 leading-relaxed whitespace-pre-line">{section.en || t('Not available', 'Not available')}</p>
-                  </div>
+            <div className="product-metrics">
+              {[
+                ['PV', product.pv],
+                ['CU', product.cu],
+                ['GFT', product.gft],
+              ].map(([label, value]) => (
+                <div className="product-metric" key={label}>
+                  <strong>{value || '—'}</strong>
+                  <span>{label}</span>
                 </div>
-              </motion.div>
-            ))}
-          </div>
-        </motion.div>
-      )}
+              ))}
+            </div>
 
-      {/* Related Products */}
-      <motion.section
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="mt-8 md:mt-12"
-      >
-        <h2 className="text-2xl md:text-3xl font-bold text-eco-dark mb-4 flex items-center gap-2">
-          <FaLeaf size={24} /> {t('منتجات مشابهة', 'Similar Products')}
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-          {productsData.products.filter(p => p.category === product.category && p.sku !== product.sku && (p as any).isActive !== false).slice(0, 4).map((p, i) => (
-            <ProductCard key={p.sku} product={p} index={i} />
-          ))}
-        </div>
-      </motion.section>
-    </div>
+            <div className="product-purchase-card">
+              <div className="product-price-label">{t('سعر المنتج', 'Product price')}</div>
+              <div className="product-price-value">{formatPrice(product.price)}</div>
+              <p>{t('للاستفسار عن التوافر أو تفاصيل الطلب، تواصلي معنا مباشرة.', 'Contact us directly for availability and ordering details.')}</p>
+              <button type="button" onClick={handleWhatsApp} className="product-whatsapp-button">
+                <FaWhatsapp /> {t('اطلبي هذا المنتج عبر واتساب', 'Order this product on WhatsApp')}
+              </button>
+              <button type="button" onClick={handleGroup} className="product-group-button">
+                <FaGlobe /> {t('انضمي إلى مجموعة Ecoway', 'Join the Ecoway group')}
+              </button>
+            </div>
+
+            <div className="product-service-points">
+              <div><FaLeaf /><span>{t('اختيارات للعناية اليومية', 'Everyday care essentials')}</span></div>
+              <div><FaShieldAlt /><span>{t('اهتمام بالجودة والتفاصيل', 'Quality and detail focused')}</span></div>
+              <div><FaTruck /><span>{t('تواصلي لمعرفة تفاصيل التوصيل', 'Contact us about delivery')}</span></div>
+            </div>
+
+            <div className="product-asmaa-signature">
+              <span className="product-signature-mark">A</span>
+              <span>
+                <strong>{t('بإشراف أسماء', 'Curated by Asmaa')}</strong>
+                <small>{t('مسؤولة البيع والتسويق لمنتجات Ecoway', 'Ecoway Sales & Marketing Representative')}</small>
+              </span>
+            </div>
+          </motion.div>
+        </section>
+
+        {sections.length > 0 && (
+          <section className="product-information">
+            <div className="product-section-heading">
+              <span className="section-kicker">THE DETAILS</span>
+              <h2>{t('كل ما تودين معرفته عن المنتج', 'Everything About This Product')}</h2>
+              <p>{t('تفاصيل المنتج ومعلوماته في مكان واحد.', 'Product information and useful details, all in one place.')}</p>
+            </div>
+            <div className="product-information-grid">
+              {sections.map((section, index) => (
+                <motion.article
+                  key={section.key}
+                  className="product-information-card"
+                  initial={{ opacity: 0, y: 18 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: .15 }}
+                  transition={{ duration: .35, delay: index * .06 }}
+                >
+                  <div className="product-information-title">
+                    <span>{section.icon}</span>
+                    <h3>{section.label}</h3>
+                  </div>
+                  <div className="product-bilingual-grid">
+                    <div>
+                      <span className="product-language-label">{t('بالعربية', 'Arabic')}</span>
+                      <p>{section.ar || t('غير متوفر حاليًا', 'Not available')}</p>
+                    </div>
+                    <div>
+                      <span className="product-language-label">English</span>
+                      <p dir="ltr">{section.en || t('غير متوفر حاليًا', 'Not available')}</p>
+                    </div>
+                  </div>
+                </motion.article>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {relatedProducts.length > 0 && (
+          <section className="product-related-section">
+            <div className="product-section-heading product-related-heading">
+              <span className="section-kicker">YOU MAY ALSO LOVE</span>
+              <h2>{t('قد يعجبك أيضًا', 'You May Also Like')}</h2>
+              <p>{t('اكتشفي المزيد من منتجات المجموعة.', 'Discover more products from this collection.')}</p>
+            </div>
+            <div className="product-related-grid">
+              {relatedProducts.map((item, index) => (
+                <ProductCard key={item.sku} product={item} index={index} />
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+
+      <AnimatePresence>
+        {showModal && (
+          <motion.div
+            className="product-lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label={t('عرض صورة المنتج', 'Product image viewer')}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setShowModal(false)}
+          >
+            <button type="button" className="product-lightbox-close" onClick={() => setShowModal(false)} aria-label={t('إغلاق', 'Close')}>
+              <FaTimes />
+            </button>
+            <img src={images[currentImage].url} alt={images[currentImage].alt || product.name_ar || product.name_en} onClick={event => event.stopPropagation()} />
+            {images.length > 1 && (
+              <div className="product-lightbox-controls" onClick={event => event.stopPropagation()}>
+                <button type="button" onClick={() => setCurrentImage(index => (index - 1 + images.length) % images.length)} aria-label={t('الصورة السابقة', 'Previous image')}><FaArrowRight /></button>
+                <span>{currentImage + 1} / {images.length}</span>
+                <button type="button" onClick={() => setCurrentImage(index => (index + 1) % images.length)} aria-label={t('الصورة التالية', 'Next image')}><FaArrowLeft /></button>
+              </div>
+            )}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </main>
   );
 }
-
-import ProductCard from '../components/ProductCard';
