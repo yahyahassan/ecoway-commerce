@@ -43,8 +43,10 @@ export default function AdminPage() {
   const [status, setStatus] = useState('');
   const [busy, setBusy] = useState(false);
   const [newImageUrl, setNewImageUrl] = useState('');
+  const [isCreating, setIsCreating] = useState(false);
+  const [draft, setDraft] = useState<any | null>(null);
 
-  const selected = products.find(p => p.sku === selectedSku);
+  const selected = isCreating ? draft : products.find(p => p.sku === selectedSku);
   const filtered = useMemo(() => products.filter(p =>
     (p.name_ar || '').includes(search) ||
     (p.name_en || '').toLowerCase().includes(search.toLowerCase()) ||
@@ -89,7 +91,25 @@ export default function AdminPage() {
   };
 
   const updateSelected = (patch: Record<string, any>) => {
+    if (isCreating) {
+      setDraft((current: any) => current ? { ...current, ...patch } : current);
+      return;
+    }
     setProducts(current => current.map(p => p.sku === selectedSku ? { ...p, ...patch } : p));
+  };
+
+  const startNewProduct = () => {
+    const nextDraft = {
+      name_ar: '', name_en: '', sku: '', price: '', pv: '', cu: '', gft: '',
+      description_ar: '', description_en: '', areas_ar: '', areas_en: '',
+      details_ar: '', details_en: '', care_ar: '', care_en: '',
+      images: [], folder: `Product_${Date.now()}`, category: 'other',
+      catalogGroup: 'general-cleaning', isActive: true,
+    };
+    setDraft(nextDraft);
+    setIsCreating(true);
+    setNewImageUrl('');
+    setStatus('أدخل بيانات المنتج الجديد، ويمكنك إضافة الصور قبل الحفظ.');
   };
 
   const updateImage = (index: number, patch: Record<string, any>) => {
@@ -135,14 +155,25 @@ export default function AdminPage() {
 
   const saveAll = async () => {
     if (!connected) return;
+    const productsToSave = isCreating && draft ? [...products, draft] : products;
+    if (isCreating && draft) {
+      if (!draft.name_ar?.trim() || !draft.name_en?.trim() || !String(draft.sku || '').trim() || !String(draft.price || '').trim()) {
+        setStatus('يرجى إدخال اسم المنتج بالعربية والإنجليزية وكود SKU والسعر قبل الحفظ.');
+        return;
+      }
+      if (products.some(p => String(p.sku).toLowerCase() === String(draft.sku).trim().toLowerCase())) {
+        setStatus('كود SKU مستخدم بالفعل. اختر كودًا فريدًا لهذا المنتج.');
+        return;
+      }
+    }
     setBusy(true);
     setStatus('جارٍ حفظ بيانات المنتجات في GitHub...');
     try {
       const latest = await api(`/repos/${OWNER}/${REPO}/contents/src/data/products.json?ref=${BRANCH}`);
       const payload = {
         ...productsData,
-        total: products.length,
-        products: products.map(p => ({
+        total: productsToSave.length,
+        products: productsToSave.map(p => ({
           ...p,
           images: p.images.map(({ url, alt, enabled }: any) => ({ url, alt, enabled: enabled !== false })),
         })),
@@ -156,6 +187,12 @@ export default function AdminPage() {
           content: encodeBase64(JSON.stringify(payload, null, 2)),
         }),
       });
+      setProducts(productsToSave);
+      if (isCreating && draft) {
+        setSelectedSku(String(draft.sku));
+        setDraft(null);
+        setIsCreating(false);
+      }
       setStatus('تم حفظ بيانات المنتجات والصور بنجاح في المستودع. سيبدأ GitHub Actions بناء الموقع ونشره تلقائيًا.');
     } catch (error: any) {
       setStatus(`لم يتم الحفظ: ${error.message}. لم يتم حذف بياناتك من الشاشة؛ أعد المحاولة.`);
@@ -202,7 +239,7 @@ export default function AdminPage() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 px-3 py-5 md:px-6 md:py-8" dir="rtl">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden bg-slate-50 px-3 py-5 md:px-6 md:py-8" dir="rtl">
       <div className="mx-auto max-w-7xl">
         <header className="mb-6 flex flex-col gap-4 rounded-2xl bg-white p-5 shadow-sm md:flex-row md:items-center md:justify-between">
           <div>
@@ -210,7 +247,8 @@ export default function AdminPage() {
             <h1 className="mt-1 text-2xl font-extrabold text-slate-900">إدارة الكتالوج والصور</h1>
             <p className="mt-1 text-sm text-slate-500">أسماء — مسؤولة البيع والتسويق لمنتجات Ecoway</p>
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex w-full flex-wrap gap-2 md:w-auto">
+            <button onClick={startNewProduct} disabled={busy} className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 font-bold text-rose-800 hover:bg-rose-100 disabled:opacity-50">+ إضافة منتج جديد</button>
             <button onClick={saveAll} disabled={busy} className="rounded-xl bg-emerald-700 px-5 py-3 font-bold text-white disabled:opacity-50">{busy ? 'جارٍ التنفيذ...' : 'حفظ ونشر التغييرات'}</button>
             <button onClick={() => { setConnected(false); setToken(''); }} className="rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600">إنهاء الجلسة</button>
           </div>
@@ -227,13 +265,13 @@ export default function AdminPage() {
 
         {status && <div className="mb-5 rounded-xl border border-emerald-100 bg-emerald-50 p-4 text-sm leading-6 text-emerald-900" role="status">{status}</div>}
 
-        <div className="grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
-          <aside className="h-fit rounded-2xl bg-white p-4 shadow-sm">
+        <div className="grid min-w-0 gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
+          <aside className="h-fit min-w-0 rounded-2xl bg-white p-4 shadow-sm">
             <h2 className="mb-3 font-bold text-slate-800">قائمة المنتجات</h2>
             <input value={search} onChange={e => setSearch(e.target.value)} placeholder="ابحث بالاسم أو الكود..." className="mb-3 w-full rounded-xl border border-slate-200 px-3 py-2.5" />
             <div className="max-h-[65vh] space-y-2 overflow-y-auto">
               {filtered.map(p => (
-                <button key={p.sku} onClick={() => setSelectedSku(p.sku)} className={`flex w-full items-center gap-3 rounded-xl border p-2 text-right ${selectedSku === p.sku ? 'border-emerald-600 bg-emerald-50' : 'border-slate-100 hover:bg-slate-50'}`}>
+                <button key={p.sku} onClick={() => { setIsCreating(false); setDraft(null); setSelectedSku(p.sku); }} className={`flex w-full items-center gap-3 rounded-xl border p-2 text-right ${selectedSku === p.sku ? 'border-emerald-600 bg-emerald-50' : 'border-slate-100 hover:bg-slate-50'}`}>
                   <img src={p.images.find((image: any) => image.enabled !== false)?.url || ''} alt="" className="h-12 w-12 rounded-lg bg-slate-100 object-contain" />
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-bold text-slate-800">{p.name_ar || p.name_en}</span>
@@ -246,11 +284,11 @@ export default function AdminPage() {
           </aside>
 
           {selected && (
-            <section className="space-y-5">
+            <section className="min-w-0 space-y-5">
               <div className="rounded-2xl bg-white p-5 shadow-sm">
                 <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-                  <div><h2 className="text-xl font-extrabold text-slate-900">{selected.name_ar || selected.name_en}</h2><p className="text-xs text-slate-500">SKU: {selected.sku}</p></div>
-                  <label className="flex items-center gap-2 rounded-xl bg-slate-50 px-3 py-2 text-sm font-semibold">
+                  <div className="min-w-0"><h2 className="break-words text-xl font-extrabold text-slate-900">{isCreating ? 'إضافة منتج جديد' : (selected.name_ar || selected.name_en)}</h2><p className="text-xs text-slate-500">SKU: {selected.sku || 'سيتم تحديده'}</p></div>
+                  <label className="flex max-w-full items-center gap-2 rounded-xl bg-slate-50 px-3 py-2 text-sm font-semibold">
                     <input type="checkbox" checked={selected.isActive !== false} onChange={e => updateSelected({ isActive: e.target.checked })} />
                     إظهار المنتج في المتجر
                   </label>
@@ -315,7 +353,8 @@ export default function AdminPage() {
                   <button onClick={addImageByUrl} className="rounded-xl border border-emerald-700 px-4 py-2.5 text-sm font-bold text-emerald-800">إضافة الرابط للمعرض</button>
                 </div>
               </div>
-              <div className="flex justify-end">
+              <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+                {isCreating && <button onClick={() => { setIsCreating(false); setDraft(null); setStatus('تم إلغاء إنشاء المنتج الجديد دون حفظ.'); }} className="rounded-xl border border-slate-200 px-5 py-3 font-bold text-slate-600">إلغاء</button>}
                 <button onClick={saveAll} disabled={busy} className="rounded-xl bg-emerald-700 px-7 py-3 font-bold text-white disabled:opacity-50">{busy ? 'جارٍ الحفظ...' : 'حفظ جميع التعديلات في GitHub'}</button>
               </div>
             </section>
