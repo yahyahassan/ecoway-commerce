@@ -815,17 +815,17 @@
         {
           "url": "assets/products/Baby_Glove_1136/images/image_05.png",
           "alt": "Baby Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_06.png",
           "alt": "Baby Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Baby_Glove_1136/images/image_07.png",
           "alt": "Baby Glove",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Baby_Glove_1136",
