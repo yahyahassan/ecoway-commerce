@@ -1100,17 +1100,17 @@
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_03.png",
           "alt": "Extra Car Towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_04.png",
           "alt": "Extra Car Towel",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Extra_Car_Towel_1162G/images/image_05.png",
           "alt": "Extra Car Towel",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Extra_Car_Towel_1162G",
