@@ -4054,7 +4054,7 @@
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_03.png",
           "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_04.png",
@@ -4064,7 +4064,7 @@
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_05.png",
           "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802",
