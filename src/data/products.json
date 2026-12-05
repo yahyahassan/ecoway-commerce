@@ -446,22 +446,22 @@
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_04.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_05.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Microfiber_Nano_Turban_1137GR",
@@ -486,24 +486,29 @@
       "care_ar": "=== IMAGES ===",
       "images": [
         {
-          "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_01.png",
-          "alt": "Scrub Glove - Double face Plus",
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_01.png",
+          "alt": "Microfiber Nano Turban",
           "enabled": true
         },
         {
-          "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_02.png",
-          "alt": "Scrub Glove - Double face Plus",
-          "enabled": true
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
         },
         {
-          "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_03.png",
-          "alt": "Scrub Glove - Double face Plus",
-          "enabled": true
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
         },
         {
-          "url": "assets/products/Scrub_Glove_-_Double_face_Plus_1132MT/images/image_04.png",
-          "alt": "Scrub Glove - Double face Plus",
-          "enabled": true
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_04.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
+        },
+        {
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_05.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
         }
       ],
       "folder": "Scrub_Glove_-_Double_face_Plus_1132MT",
@@ -528,24 +533,29 @@
       "care_ar": "=== IMAGES ===",
       "images": [
         {
-          "url": "assets/products/Velvet_Towel_1130B/images/image_01.png",
-          "alt": "Velvet Towel",
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_01.png",
+          "alt": "Microfiber Nano Turban",
           "enabled": true
         },
         {
-          "url": "assets/products/Velvet_Towel_1130B/images/image_02.png",
-          "alt": "Velvet Towel",
-          "enabled": true
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
         },
         {
-          "url": "assets/products/Velvet_Towel_1130B/images/image_03.png",
-          "alt": "Velvet Towel",
-          "enabled": true
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
         },
         {
-          "url": "assets/products/Velvet_Towel_1130B/images/image_04.png",
-          "alt": "Velvet Towel",
-          "enabled": true
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_04.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
+        },
+        {
+          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_05.png",
+          "alt": "Microfiber Nano Turban",
+          "enabled": false
         }
       ],
       "folder": "Velvet_Towel_1130B",
