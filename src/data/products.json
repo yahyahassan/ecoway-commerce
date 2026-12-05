@@ -3762,7 +3762,7 @@
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_02.png",
           "alt": "Baby Don’t Hide",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_03.png",
@@ -3772,7 +3772,7 @@
         {
           "url": "assets/products/Baby_Dont_Hide_1625/images/image_04.png",
           "alt": "Baby Don’t Hide",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Baby_Dont_Hide_1625",
@@ -4054,7 +4054,7 @@
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_03.png",
           "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
-          "enabled": false
+          "enabled": true
         },
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_04.png",
@@ -4064,7 +4064,7 @@
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_05.png",
           "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
-          "enabled": false
+          "enabled": true
         }
       ],
       "folder": "Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802",
