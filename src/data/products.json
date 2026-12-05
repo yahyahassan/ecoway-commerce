@@ -919,22 +919,22 @@
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_05.png",
           "alt": "Scrutch Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_06.png",
           "alt": "Scrutch Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_07.png",
           "alt": "Scrutch Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Scrutch_Glove_1141B/images/image_08.png",
           "alt": "Scrutch Glove",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Scrutch_Glove_1141B",
