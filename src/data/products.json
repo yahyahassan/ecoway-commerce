@@ -1,5 +1,5 @@
 {
-  "total": 88,
+  "total": 89,
   "company": "Ecoway",
   "company_website": "https://ecoway.group",
   "manager": "Asmaa",
@@ -4312,6 +4312,49 @@
         }
       ],
       "folder": "Product_1796641849855",
+      "category": "other",
+      "catalogGroup": "general-cleaning",
+      "isActive": true
+    },
+    {
+      "name_ar": "فوطة الزجاج",
+      "name_en": "Glass towel",
+      "sku": "1102",
+      "price": "220.00",
+      "pv": "5",
+      "cu": "12.50",
+      "gft": "10",
+      "description_ar": "تم تصميم فوطة الزجاج خصيصًا لتلميع الأسطح الزجاجية واللامعة مثل المرايا، النوافذ الأكواب الطاولات الزجاجية، والزجاج الديكوري. بفضل نسيج المايكروفايبر المتطور والكثافة العالية للألياف، تزيل الفوطة الغبار وبصمات الأصابع والدهون بسهولة - دون الحاجة إلى أي مواد كيميائية.\n\nتتكون من خيوط دقيقة جدا منسوجة بإحكام، ما يساعد على امتصاص الأوساخ والزيوت داخل الألياف دون تلطيخ أو ترك أي خطوط أو بقايا.\n\nفوطة الزجاج ليست مجرد بديل عن المنظفات الكيميائية، بل هي حل متفوق يمنحك نتائج تضاهي المنتجات الاحترافية، من دون التعرض للأبخرة أو المهيجات الضارة بالصحة. استخدامها يعني الحفاظ على صحتك، خاصة الجهاز التنفسي، والابتعاد عن المواد الكيميائية التي قد تكون سببًا في الكثير من المشكلات الصحية - وكل ذلك مع تألق مثالي للأسطح. مثالية لكل من يبحث عن اللمعان والنظافة... بطريقة طبيعية وآمنة.",
+      "description_en": "The Glass Towel is a specialized microfiber cloth created to polish and perfect all glossy and delicate surfaces. Designed with advanced weaving technology, it delivers an exceptional shine without the need for any chemical cleaners. From windows, mirrors, and ceramic surfaces to glassware and decorative objects, the Glass Towel gently lifts away dust, fingerprints, and water spots, providing a flawless, streak-free finish. Its ultra-fine fibers clean with just water, preserving the air quality in your home by eliminating chemical exposure and protecting the respiratory system. This towel is a perfect eco-friendly alternative for those who prioritize health and cleanliness.",
+      "areas_ar": "ستحبين فوطة الزجاج لأنها مثالية لكل ما يجب أن يلمع ويتألق في منزلك: النوافذ والفواصل الزجاجية، المرايا بجميع أشكالها وأحجامها، العناصر الزجاجية الزخرفية، الأسطح الخزفية اللامعة، الطاولات الزجاجية والأثاث اللامع، الأكواب، الكاسات، والأواني الزجاجية، بالإضافة إلى واجهات العرض، الأرفف، وأبواب الخزائن الزجاجية. توفّر فوطة الزجاج لمعة مثالية بدون خطوط وبدون استخدام أي مواد كيميائية — مثالية لكل من يحب أن يتألق منزله في كل تفصيلة.",
+      "areas_en": "You’ll love the Glass Towel because it transforms daily cleaning into a safe, easy, and chemical-free experience. It polishes glass, windows, mirrors, ceramics, mugs, and shiny surfaces effortlessly without scratching or leaving lint behind. Thanks to its premium microfiber technology, it saves time and enhances the brilliance of every surface in your home. Whether for quick spot cleaning or detailed polishing, it provides a visible difference you can feel and see.",
+      "details_ar": "تُصنع فوطة الزجاج من ألياف مايكروفايبر عالية الجودة بتركيبة 80٪ بوليستر و20٪ بولياميد، مما يمنحها قدرة امتصاص ممتازة وأداء مثالي في التلميع. تأتي بحجم عملي 30×40 سم، ما يجعل استخدامها مريحًا على الأسطح الكبيرة والصغيرة. بكثافة قماش 330 GSM، تجمع بين النعومة والمتانة، دون أن تترك وبرًا أو خطوطًا أو خدوشًا. وعلى الرغم من أنها لا تحتوي على أيونات الفضة، إلا أنها تتميز بعمر طويل — حيث يمكن أن تدوم حتى عامين من الاستخدام المنتظم واليومي عند العناية بها بشكل صحيح. قابلة للغسل، تجف بسرعة، وتمنحك نتائج لامعة ومتجددة في كل مرة.",
+      "details_en": "What makes the Glass Towel special is its precise structure, made of 80% polyester and 20% polyamide, combined with a fine dense weaving at 330 GSM. This ensures high absorbency, streak-free performance, and a delicate touch for even the most sensitive surfaces. Measuring 30×40 cm, it is the perfect size for versatile home use. Without the need for detergents, and with no silver ion infusion, it maintains both your surfaces and your indoor air clean and chemical-free. Its durable construction allows for long-term use while maintaining softness and efficiency.",
+      "care_ar": "للحفاظ على فوطة الزجاج نظيفة وفعالة وتدوم طويلاً، اغسليها جيداً قبل أول استخدام بالماء الدافئ وصابون طبيعي، ويفضل من مجموعة ECOTOUCH. بعد كل استخدام، اغسليها بصابون طبيعي خالٍ من المواد الكيميائية لإزالة الغبار أو الزيوت أو البقايا. تجنّبي استخدام الكلور أو المبيضات أو المنظفات القوية لأنها قد تضرّ بألياف المايكروفايبر. في حال الاستخدام المكثف أو تراكم الأوساخ، يكفي نقع الفوطة في ماء ساخن مع ECOTOUCH OXY POWDER لبضع دقائق مرة كل شهرين إلى ثلاثة أشهر. لا تستخدميها على الأسطح الساخنة، ولا تكويها، ولا تجففيها على المدافئ أو تحت أشعة الشمس المباشرة. اتركيها لتجف في مكان مظلل وجيد التهوية، واحتفظي بها وهي جافة دائماً. مع العناية المناسبة، تدوم فوطة الزجاج حتى 24 شهراً، وتبقى ناعمة وفعالة وخالية من الخطوط في كل مرة.",
+      "care_en": "To keep your Glass Towel fresh and performing at its best, rinse it thoroughly after each use with warm water and mild, natural soap, preferably from the EcoTouch line. Avoid using bleach or chemical detergents. Do not iron, do not expose it to direct sunlight for prolonged periods, and avoid drying it on heaters or hot surfaces. Always let it air dry naturally in a shaded, ventilated area. For heavy dirt, you can soak it in hot (not boiling) water for 3–5 minutes occasionally. By following these simple steps, the towel will maintain its exceptional softness, polishing power, and cleaning efficiency for a long time.",
+      "images": [
+        {
+          "url": "assets/products/Product_1796643731613/images/admin_1796644099945_17752458965QaLe.png",
+          "alt": "Glass towel",
+          "enabled": true
+        },
+        {
+          "url": "assets/products/Product_1796643731613/images/admin_1796644127549_1775246038uKLRS.png",
+          "alt": "Glass towel",
+          "enabled": true
+        },
+        {
+          "url": "assets/products/Product_1796643731613/images/admin_1796644136957_1775246523Cr6Mk.png",
+          "alt": "Glass towel",
+          "enabled": true
+        },
+        {
+          "url": "assets/products/Product_1796643731613/images/admin_1796644145917_1775246523fN2w2.png",
+          "alt": "Glass towel",
+          "enabled": true
+        }
+      ],
+      "folder": "Product_1796643731613",
       "category": "other",
       "catalogGroup": "general-cleaning",
       "isActive": true
