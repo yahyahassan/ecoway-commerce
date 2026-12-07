@@ -1,5 +1,5 @@
 {
-  "total": 87,
+  "total": 88,
   "company": "Ecoway",
   "company_website": "https://ecoway.group",
   "manager": "Asmaa",
@@ -4284,6 +4284,34 @@
         }
       ],
       "folder": "Product_1796640933700",
+      "category": "other",
+      "catalogGroup": "general-cleaning",
+      "isActive": true
+    },
+    {
+      "name_ar": "قفاز التراب",
+      "name_en": "Sweeping Glove",
+      "sku": "1109",
+      "price": "396.00",
+      "pv": "9",
+      "cu": "22.50",
+      "gft": "18",
+      "description_ar": "أداة ذكية وعملية تمنحك تنظيفًا فعّالاً مع الحفاظ التام على نظافة وراحة\n\nاليد. بتصميم يشبه القفاز المصنوع من ألياف مايكروفايبر، يمكنه امتصاص كمية كبيرة من الغبار والأوساخ بفضل تقنية الإلكتروستاتيك، مما يجعله مثاليا للأشخاص الذين يعانون من الحساسية أو يتجنبون ملامسة الغبار بشكل مباشر. بينما تبقى يدك محمية في الداخل، يعمل السطح الخارجي كالمغناطيس الذي يلتقط أدق الجزيئات دون أن يعيد نشرها في الهواء. كما يلمع الأسطح بلطف دون الحاجة لأي مواد كيميائية، مما يجمع بين النظافة والعناية وحماية البشرة في منتج واحد. قفاز التنظيف هو الحل الأمثل لكل من يهتم بالنظافة العميقة والعناية الشخصية في آن واحد.",
+      "description_en": "The Sweeping Glove is a smart and protective cleaning tool that lets you clean with confidence while keeping your hand completely clean and comfortable. Designed as a soft microfiber glove, it absorbs and traps a large amount of dust and dirt through electrostatic technology, making it especially effective for allergy-sensitive individuals or those who avoid direct contact with dust. While your hand stays protected inside, the outer surface works like a magnet, capturing even the finest particles without spreading them into the air. It gently polishes surfaces without the need for chemicals, offering an all-in-one solution for cleanliness, care, and skin protection. The Sweeping Glove is perfect for anyone who wants a deep clean and gentle care motion.",
+      "areas_ar": "ستحبين قفاز التنظيف لأنه مثالي لتنظيف الأماكن التي يصعب الوصول إليها عادة أو يصعب مسحها بشكل فعّال. سواء كان الغبار محصورًا داخل فتحات التهوية، أو في الزوايا الضيقة، أو في تفاصيل الزينة، أو على الشبكات والفتحات الصغيرة — فإن هذا القفاز ينساب مع حركة اليد ليصل إلى كل نقطة بدقة. كما أنه مثالي لمسح الثريات، والمصابيح الجدارية، والمراوح، وأجهزة التكييف دون الحاجة لفكها. ويمكن استخدامه أيضًا لمسح الستائر، والأباجورات القماشية، وحتى الأحذية، بلطف ودون ترك أي أثر أو خدش. مع قفاز التنظيف، يصبح الوصول إلى أصعب المناطق في المنزل أسهل وأسرع — وبدون أي مواد كيميائية",
+      "areas_en": "You’ll love the Sweeping Glove because it’s perfect for cleaning areas that are usually difficult to reach or wipe properly. Whether it’s dust trapped inside vents, grooves, radiator covers, grilles, or decorative moldings — this glove fits your hand and moves with precision to reach every corner. It’s also ideal for wiping chandeliers, wall lights, ceiling fans, and air conditioning units without needing to remove or disassemble anything. Its flexible shape allows you to gently clean surfaces like curtains, fabric lampshades, and even shoes without smudging or damaging them. With the Sweeping Glove, even the smallest and trickiest areas in your home become easy to clean — quickly, safely, and without chemicals.",
+      "details_ar": "يتميّز قفاز التنظيف بتصميم ذكي يجمع بين مواد عالية الجودة: 80٪ بوليستر و20٪ بولياميد على سطح التنظيف، مع بطانة داخلية مصنوعة من 100٪ بولياميد، ما يوفّر قدرة امتصاص ممتازة مع راحة في الاستخدام. يأتي بمقاس 20.6×26 سم ليناسب معظم الأيدي بشكل مثالي، بينما توفّر كثافة الألياف العالية 450 GSM أداءً فائقًا في احتجاز الغبار وتلميع الأسطح. ويتميّز القفاز بحافة مرنة مصنوعة من بوليستر ناعم، تُثبت على المعصم بإحكام وتمنع الانزلاق أثناء التنظيف، مما يجعل الاستخدام مريحًا حتى لفترات طويلة. سواء استخدم جافًا أو مبلّلاً قليلاً، فإنه يوفّر قدرة جذب إلكتروستاتيكية فعّالة تلتقط أدق الجزيئات. متين، مرن، وسهل الارتداء — قفاز يجعل من التنظيف الدقيق تجربة سهلة وآمنة على البشرة.",
+      "details_en": "The Sweeping Glove is crafted with a thoughtful combination of materials: 80% polyester and 20% polyamide on the cleaning surface, and 100% polyamide on the inner lining, ensuring both high absorbency and comfort. Its size of 20.6×26 cm fits most hands perfectly, while the dense 450 GSM microfiber offers excellent dust retention and surface polishing performance. Designed with a soft, elastic polyester band, the glove hugs the wrist securely without slipping during use, making long cleaning sessions more comfortable and efficient. Whether used dry or slightly damp, it provides excellent electrostatic attraction, capturing even the finest particles with ease. Durable, flexible, and easy to wear, the Sweeping Glove turns detailed cleaning into a smooth, skin-friendly experience.",
+      "care_ar": "للحفاظ على قفاز التنظيف نظيفًا، فعّالًا، وطويل العمر، اغسليه جيدًا بالماء الدافئ وصابون طبيعي قبل أول استخدام. بعد كل استخدام، اغسليه بصابون لطيف خالٍ من المواد الكيميائية لإزالة الغبار والأوساخ المتراكمة. تجنّبي استخدام الكلور أو المبيضات أو المنظفات القوية لأنها قد تؤثر سلبًا على ألياف المايكروفايبر وتقلل من كفاءتها. في حال الاستخدام المكثف أو عند تراكم الدهون، يُنصح بنقعه مرة واحدة شهريًا في ماء ساخن مضاف إليه ECOTOUCH OXY POWDER لتنظيف عميق. لا تكوي القفاز، ولا تجففيه على المدافئ أو الأجهزة الكهربائية، ولا تعرّضيه لأشعة الشمس المباشرة. اتركيه ليجف في مكان مظلل وجيد التهوية، واحتفظي به جافًا دائمًا. مع العناية المناسبة، يحافظ القفاز على قوته وراحته ونعومته حتى عامين من الاستخدام المنتظم.",
+      "care_en": "To keep your Sweeping Glove clean, fresh, and long-lasting, rinse it thoroughly with warm water and natural soap before the first use. After each use, wash it with mild, chemical-free soap to remove trapped dust and dirt. Avoid using bleach, chlorine, or harsh detergents, as they can damage the microfiber and reduce its effectiveness. If the glove is used heavily or collects oily residues, you can soak it once a month in hot water with ECOTOUCH OXY POWDER for deeper cleaning. Do not iron, do not dry on heaters or radiators, and do not expose to direct sunlight. Always air dry it in a shaded, well-ventilated place and store it completely dry. With proper care, the Sweeping Glove will maintain its cleaning power, fit, and softness for up to two years of regular use.",
+      "images": [
+        {
+          "url": "assets/products/Product_1796641849855/images/admin_1796642182743_1781205310OL4cD.png",
+          "alt": "Sweeping Glove",
+          "enabled": true
+        }
+      ],
+      "folder": "Product_1796641849855",
       "category": "other",
       "catalogGroup": "general-cleaning",
       "isActive": true
