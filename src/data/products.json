@@ -399,22 +399,22 @@
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_05.png",
           "alt": "Nano Fiber-Wool Sponge",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_06.png",
           "alt": "Nano Fiber-Wool Sponge",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_07.png",
           "alt": "Nano Fiber-Wool Sponge",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Nano_Fiber-Wool_Sponge_1124/images/image_08.png",
           "alt": "Nano Fiber-Wool Sponge",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Nano_Fiber-Wool_Sponge_1124",
