@@ -4064,7 +4064,7 @@
         {
           "url": "assets/products/Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802/images/image_05.png",
           "alt": "Acupressure Therapy Pillow with Hot & Cold Therapy",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Acupressure_Therapy_Pillow_with_Hot__Cold_Therapy_1802",
@@ -4111,12 +4111,12 @@
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_05.png",
           "alt": "TO GO Acupressure Therapy Mat",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/TO_GO_Acupressure_Therapy_Mat_1803/images/image_06.png",
           "alt": "TO GO Acupressure Therapy Mat",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "TO_GO_Acupressure_Therapy_Mat_1803",
