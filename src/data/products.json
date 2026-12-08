@@ -991,17 +991,17 @@
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_05.png",
           "alt": "Power Static Mop",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_06.png",
           "alt": "Power Static Mop",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Power_Static_Mop_1152/images/image_07.png",
           "alt": "Power Static Mop",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Power_Static_Mop_1152",
