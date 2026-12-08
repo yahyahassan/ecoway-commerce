@@ -3950,22 +3950,22 @@
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_03.png",
           "alt": "BreatheBiome - Balance Shampoo",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_04.png",
           "alt": "BreatheBiome - Balance Shampoo",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_05.png",
           "alt": "BreatheBiome - Balance Shampoo",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/BreatheBiome_-_Balance_Shampoo_1707/images/image_06.png",
           "alt": "BreatheBiome - Balance Shampoo",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "BreatheBiome_-_Balance_Shampoo_1707",
@@ -4153,17 +4153,17 @@
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_03.png",
           "alt": "Acupressure Therapy Headband",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_04.png",
           "alt": "Acupressure Therapy Headband",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Acupressure_Therapy_Headband_1804/images/image_05.png",
           "alt": "Acupressure Therapy Headband",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Acupressure_Therapy_Headband_1804",
