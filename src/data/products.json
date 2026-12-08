@@ -2070,17 +2070,17 @@
         {
           "url": "assets/products/Tropical_soap_1501/images/image_02.png",
           "alt": "Tropical soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_03.png",
           "alt": "Tropical soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_04.png",
           "alt": "Tropical soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Tropical_soap_1501/images/image_05.png",
