@@ -1,5 +1,5 @@
 {
-  "total": 91,
+  "total": 90,
   "company": "Ecoway",
   "company_website": "https://ecoway.group",
   "manager": "Asmaa",
@@ -512,53 +512,6 @@
         }
       ],
       "folder": "Scrub_Glove_-_Double_face_Plus_1132MT",
-      "category": "towel",
-      "catalogGroup": "general-cleaning"
-    },
-    {
-      "name_en": "Velvet Towel",
-      "name_ar": "فوطة فلفت",
-      "sku": "1130B",
-      "price": "572 EGP",
-      "pv": "13",
-      "cu": "32.50",
-      "gft": "10",
-      "description_en": "Discover a new level of everyday luxury with the Velvet Towel, a premium microfiber towel crafted for the care of your face, body, and hair, infused with double silver ion technology for natural antibacterial protection, offering incredible softness and outstanding absorbency that gently dries the skin and hair without stripping away natural moisture, making it ideal not only for post-shower body and hair drying but also for delicate face care, drying children after swimming, using it as a hygienic pillow protector, or as a personal hygiene towel in the bathroom or a hand towel in the kitchen for a healthier lifestyle, its generous size of 80×50 cm ensures full coverage while remaining lightweight, easy to handle, and exceptionally comfortable for everyday use.",
-      "description_ar": "اكتشفي مستوى جديدًا من الرفاهية اليومية مع فوطة فيلفيت المصنوعة من ألياف مايكروفايبر فاخرة للعناية بالوجه والجسم والشعر، والمُعززة بتركيز مزدوج من أيونات الفضة لتوفير حماية طبيعية مضادة للبكتيريا، حيث توفر نعومة مذهلة وقدرة امتصاص فائقة تجفف البشرة والشعر بلطف دون أن تجردهما من رطوبتهما الطبيعية، مما يجعلها مثالية ليس فقط لتجفيف الجسم والشعر بعد الاستحمام بل أيضًا للعناية اللطيفة بالوجه وتجفيف الأطفال بعد السباحة واستخدامها كواقي صحي للوسائد أو كفوطة شخصية للنظافة اليومية في الحمام أو كفوطة لليدين في المطبخ لأسلوب حياة أكثر صحة، ويضمن حجمها السخي 80×50 سم تغطية كاملة مع خفة الوزن وسهولة الاستخدام وراحة فائقة في جميع الأوقات.",
-      "areas_en": "=== AREAS OF USE (AR) ===",
-      "areas_ar": "=== DETAILS / COMPOSITION (EN) ===",
-      "details_en": "=== DETAILS / COMPOSITION (AR) ===",
-      "details_ar": "=== CARE / HOW TO USE (EN) ===",
-      "care_en": "=== CARE / HOW TO USE (AR) ===",
-      "care_ar": "=== IMAGES ===",
-      "images": [
-        {
-          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_01.png",
-          "alt": "Microfiber Nano Turban",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
-          "alt": "Microfiber Nano Turban",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
-          "alt": "Microfiber Nano Turban",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_04.png",
-          "alt": "Microfiber Nano Turban",
-          "enabled": false
-        },
-        {
-          "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_05.png",
-          "alt": "Microfiber Nano Turban",
-          "enabled": false
-        }
-      ],
-      "folder": "Velvet_Towel_1130B",
       "category": "towel",
       "catalogGroup": "general-cleaning"
     },
@@ -4390,7 +4343,7 @@
     {
       "name_ar": "فوطة فلفت",
       "name_en": "Velvet Towel  Color/ Baby Blue Watermelon",
-      "sku": "1130BB",
+      "sku": "1130B",
       "price": "572.00",
       "pv": "13",
       "cu": "32.50",
