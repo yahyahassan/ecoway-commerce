@@ -2433,22 +2433,22 @@
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_02.png",
           "alt": "Yasmeen soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_03.png",
           "alt": "Yasmeen soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_04.png",
           "alt": "Yasmeen soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Yasmeen_soap_1510/images/image_05.png",
           "alt": "Yasmeen soap",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Yasmeen_soap_1510",
