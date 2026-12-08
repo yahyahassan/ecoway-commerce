@@ -45,6 +45,7 @@ export default function AdminPage() {
   const [busy, setBusy] = useState(false);
   const [newImageUrl, setNewImageUrl] = useState('');
   const [isCreating, setIsCreating] = useState(false);
+  const [isEditing, setIsEditing] = useState(false);
   const [draft, setDraft] = useState<any | null>(null);
 
   const selected = isCreating ? draft : products.find(p => p.__adminId === selectedId);
@@ -111,6 +112,7 @@ export default function AdminPage() {
     };
     setDraft(nextDraft);
     setIsCreating(true);
+    setIsEditing(true);
     setNewImageUrl('');
     setStatus('أدخل بيانات المنتج الجديد، ويمكنك إضافة الصور قبل الحفظ.');
   };
@@ -279,14 +281,14 @@ export default function AdminPage() {
 
         {status && <div className="mb-5 rounded-xl border border-emerald-100 bg-emerald-50 p-4 text-sm leading-6 text-emerald-900" role="status">{status}</div>}
 
-        <div className="grid min-w-0 gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
-          <aside className="h-fit min-w-0 rounded-2xl bg-white p-4 shadow-sm">
+        <div className="grid min-w-0 gap-5">
+          {!isEditing && <aside className="h-fit min-w-0 rounded-2xl bg-white p-4 shadow-sm">
             <h2 className="mb-3 font-bold text-slate-800">قائمة المنتجات</h2>
             <input value={search} onChange={e => setSearch(e.target.value)} placeholder="ابحث بالاسم أو الكود..." className="mb-3 w-full rounded-xl border border-slate-200 px-3 py-2.5" />
             <div className="max-h-[65vh] space-y-2 overflow-y-auto">
               {filtered.map(p => (
                 <div key={p.__adminId} className={`flex w-full items-center gap-2 rounded-xl border p-2 ${selectedId === p.__adminId ? 'border-emerald-600 bg-emerald-50' : 'border-slate-100 bg-white hover:bg-slate-50'}`}>
-                  <button type="button" onClick={() => { setIsCreating(false); setDraft(null); setSelectedId(p.__adminId); }} className="flex min-w-0 flex-1 items-center gap-3 text-right">
+                  <button type="button" onClick={() => { setIsCreating(false); setDraft(null); setSelectedId(p.__adminId); setIsEditing(true); }} className="flex min-w-0 flex-1 items-center gap-3 text-right">
                     <img src={p.images.find((image: any) => image.enabled !== false)?.url || ''} alt="" className="h-12 w-12 shrink-0 rounded-lg bg-slate-100 object-contain" />
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-sm font-bold text-slate-800">{p.name_ar || p.name_en}</span>
@@ -299,19 +301,19 @@ export default function AdminPage() {
                     const label = p.name_ar || p.name_en || p.sku;
                     if (!window.confirm(`هل تريد إزالة المنتج «${label}» من قائمة المنتجات؟ لن يُحذف من GitHub إلا بعد الضغط على حفظ ونشر التغييرات.`)) return;
                     setProducts(current => current.filter(item => item.__adminId !== p.__adminId));
-                    if (selectedId === p.__adminId) setSelectedId('');
+                    if (selectedId === p.__adminId) { setSelectedId(''); setIsEditing(false); }
                     setStatus(`تمت إزالة «${label}» من قائمة التعديلات فقط. لن يتغير الموقع حتى تضغط حفظ ونشر التغييرات.`);
                   }} className="shrink-0 rounded-lg border border-rose-200 px-2.5 py-2 text-xs font-bold text-rose-700 hover:bg-rose-50 disabled:opacity-50">حذف</button>
                 </div>
               ))}
             </div>
-          </aside>
+          </aside>}
 
-          {selected && (
+          {isEditing && selected && (
             <section className="min-w-0 space-y-5">
               <div className="rounded-2xl bg-white p-5 shadow-sm">
                 <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-                  <div className="min-w-0"><h2 className="break-words text-xl font-extrabold text-slate-900">{isCreating ? 'إضافة منتج جديد' : (selected.name_ar || selected.name_en)}</h2><p className="text-xs text-slate-500">SKU: {selected.sku || 'سيتم تحديده'}</p></div>
+                  <div className="flex min-w-0 items-center gap-3"><button type="button" onClick={() => { setIsEditing(false); setIsCreating(false); setDraft(null); }} className="shrink-0 rounded-lg border border-slate-200 px-3 py-2 text-sm font-bold text-slate-600 hover:bg-slate-50">← قائمة المنتجات</button><div className="min-w-0"><h2 className="break-words text-xl font-extrabold text-slate-900">{isCreating ? 'إضافة منتج جديد' : (selected.name_ar || selected.name_en)}</h2><p className="text-xs text-slate-500">SKU: {selected.sku || 'سيتم تحديده'}</p></div></div>
                   <label className="flex max-w-full items-center gap-2 rounded-xl bg-slate-50 px-3 py-2 text-sm font-semibold">
                     <input type="checkbox" checked={selected.isActive !== false} onChange={e => updateSelected({ isActive: e.target.checked })} />
                     إظهار المنتج في المتجر
@@ -378,7 +380,7 @@ export default function AdminPage() {
                 </div>
               </div>
               <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
-                {isCreating && <button onClick={() => { setIsCreating(false); setDraft(null); setStatus('تم إلغاء إنشاء المنتج الجديد دون حفظ.'); }} className="rounded-xl border border-slate-200 px-5 py-3 font-bold text-slate-600">إلغاء</button>}
+                {isCreating && <button onClick={() => { setIsCreating(false); setDraft(null); setIsEditing(false); setStatus('تم إلغاء إنشاء المنتج الجديد دون حفظ.'); }} className="rounded-xl border border-slate-200 px-5 py-3 font-bold text-slate-600">إلغاء</button>}
                 <button onClick={saveAll} disabled={busy} className="rounded-xl bg-emerald-700 px-7 py-3 font-bold text-white disabled:opacity-50">{busy ? 'جارٍ الحفظ...' : 'حفظ جميع التعديلات في GitHub'}</button>
               </div>
             </section>
