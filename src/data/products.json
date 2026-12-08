@@ -3898,22 +3898,22 @@
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_04.png",
           "alt": "BreatheBiome - Probiotic Deodorant Cream",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_05.png",
           "alt": "BreatheBiome - Probiotic Deodorant Cream",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_06.png",
           "alt": "BreatheBiome - Probiotic Deodorant Cream",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/BreatheBiome_-_Probiotic_Deodorant_Cream_1705C/images/image_07.png",
           "alt": "BreatheBiome - Probiotic Deodorant Cream",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "BreatheBiome_-_Probiotic_Deodorant_Cream_1705C",
