@@ -1,5 +1,5 @@
 {
-  "total": 90,
+  "total": 91,
   "company": "Ecoway",
   "company_website": "https://ecoway.group",
   "manager": "Asmaa",
@@ -4383,6 +4383,49 @@
         }
       ],
       "folder": "Product_1796739943921",
+      "category": "other",
+      "catalogGroup": "general-cleaning",
+      "isActive": true
+    },
+    {
+      "name_ar": "فوطة فلفت",
+      "name_en": "Velvet Towel  Color/ Baby Blue Watermelon",
+      "sku": "1130BB",
+      "price": "572.00",
+      "pv": "13",
+      "cu": "32.50",
+      "gft": "26",
+      "description_ar": "اكتشفي مستوى جديدًا من الرفاهية اليومية مع فوطة فيلفيت المصنوعة من ألياف مايكروفايبر فاخرة للعناية بالوجه والجسم والشعر، والمعززة بتركيز مزدوج من أيونات الفضة لتوفير حماية طبيعية مضادة للبكتيريا،\n\nحيث توفر نعومة مذهلة وقدرة امتصاص فائقة تجفف البشرة والشعر بلطف دون أن تجردهما من رطوبتهما الطبيعية، مما يجعلها مثالية ليس فقط لتجفيف الجسم والشعر بعد الاستحمام بل أيضًا للعناية اللطيفة بالوجه وتجفيف الأطفال بعد السباحة واستخدامها كواقي صحي للوسائد أو كفوطة شخصية للنظافة اليومية في الحمام أو كفوطة لليدين في المطبخ لأسلوب حياة أكثر صحة، ويضمن حجمها السخي 80×50 سم تغطية كاملة مع خفة الوزن وسهولة الاستخدام وراحة فائقة في جميع الأوقات.",
+      "description_en": "Discover a new level of everyday luxury with the Velvet Towel, a premium microfiber towel crafted for the care of your face, body, and hair, infused with double silver ion technology for natural antibacterial protection, offering incredible softness and outstanding absorbency that gently dries the skin and hair without stripping away natural moisture, making it ideal not only for post-shower body and hair drying but also for delicate face care, drying children after swimming, using it as a hygienic pillow protector, or as a personal hygiene towel in the bathroom or a hand towel in the kitchen for a healthier lifestyle, its generous size of 80×50 cm ensures full coverage while remaining lightweight, easy to handle, and exceptionally comfortable for everyday use.",
+      "areas_ar": "ستحبين فوطة فيلفيت لأنها مثالية للعديد من الاستخدامات اليومية الضرورية، فهي مثالية لتجفيف الجسم بعد الاستحمام وتجفيف الشعر دون التسبب في تقصفه أو تلفه وللعناية اللطيفة بالبشرة بعد تنظيف الوجه وللاستخدام الصحي كغطاء وسادة لحماية البشرة من البكتيريا أو لتجفيف الأطفال بعد السباحة أو على الشاطئ وحتى لاستبدال فوط اليد التقليدية في المطبخ بفوطة أكثر صحة ومضادة للبكتيريا، ومع نعومتها الفائقة وحمايتها الذكية المضادة للبكتيريا وإحساسها الفاخر والخفيف ستصبح فوطة فيلفيت من أساسياتك اليومية التي لا غنى عنها",
+      "areas_en": "You’ll love the Velvet Towel because it is perfect for so many essential daily needs, it is ideal for body drying after showers, hair drying without causing frizz or damage, gentle face care after cleansing, hygienic use as a pillowcase cover to protect your skin from bacteria, drying children at the pool or beach, or even replacing traditional kitchen hand towels with a healthier, antibacterial alternative, with its unmatched softness, smart antibacterial protection, and lightweight luxurious feel, the Velvet Towel becomes a daily necessity you won’t want to be without.",
+      "details_ar": "ما يجعل فوطة فيلفيت مميزة هو خامتها الممتازة المصنوعة من مزيج فاخر بنسبة 70٪ بوليستر و30٪ بولياميد مع كثافة قماشية رائعة تبلغ 520 GSM مما يوفر توازنًا مثاليًا بين النعومة والامتصاص والمتانة، وقد تم تعزيزها بتقنية مزدوجة من أيونات الفضة التي تمنحها حماية قوية وطويلة الأمد ضد البكتيريا مما يحافظ على انتعاشها ونظافتها، وتدلك خامتها المخملية الغنية البشرة والشعر بلطف فائق، بينما يوفر حجمها الكبير وخفة وزنها (80×50 سم) وظيفة عملية وراحة عالية تجعل كل تجربة تجفيف أكثر نعومة وأمانًا وفخامة.",
+      "details_en": "What makes the Velvet Towel special is its premium material blend of 70% polyester and 30% polyamide combined with an impressive 520 GSM fabric density, offering an outstanding balance of softness, absorbency, and durability, enhanced by double silver ion technology for superior antibacterial protection and freshness, its rich velvety texture caresses the skin and hair with extreme gentleness while its large yet lightweight design (80×50 cm) ensures full functionality and comfort, making every drying experience smoother, safer, and significantly more luxurious.",
+      "care_ar": "للحفاظ على فوطة فيلفيت منتعشة وتعمل بكفاءتها الكاملة، احرصي على شطفها جيدًا بالماء الدافئ مع صابون طبيعي خفيف ويفضّل أن يكون من مجموعة EcoTouch. وإذا كان الاستخدام خفيفًا يكفي نقعها مع ألواح الغسيل من EcoTouch أو كمية صغيرة من صابون EcoTouch الطبيعي ثم شطفها جيدًا وعصرها برفق وتركها لتجف طبيعيًا في مكان مظلل وجيد التهوية. يُفضَّل عدم غسلها في الغسالة للحفاظ على البنية الدقيقة للألياف، ولكن إذا اضطررتِ لغسلها في الغسالة، فاحرصي على استخدام برنامج دقيق لا تتجاوز مدته 20 دقيقة، وسرعة دوران لا تزيد عن 800 دورة في الدقيقة، ودرجة حرارة لا تتجاوز 30 درجة مئوية. ومن الضروري جدًا إخراج الفوطة فور انتهاء البرنامج وعدم تركها داخل الغسالة، لأن تركها مبللة ومضغوطة لفترة طويلة قد يؤدي إلى تلف الألياف الدقيقة الكثيفة نظرًا لارتفاع كثافة القماش (GSM)،ولا تكوي الفوطة أو تجففيها على المدافئ أو تحت أشعة الشمس المباشرة، باتباعك لهذه التعليمات البسيطة، ستبقى فوطة فيلفيت ناعمة وفاخرة وتحافظ على خصائصها المضادة للبكتيريا وقدرتها العالية على الامتصاص لفترة طويلة.",
+      "care_en": "To keep your Velvet Towel fresh and performing at its best, rinse it thoroughly with warm water and mild natural soap, preferably from the EcoTouch line. If used lightly, it is enough to soak it with EcoTouch Laundry Sheets or a small amount of EcoTouch natural soap, rinse well, gently wring, and let it air dry naturally in a shaded, ventilated area. Machine washing is not recommended to preserve the delicate microfiber structure, but if you decide to wash it in the washing machine, always use the most delicate cycle not exceeding 20 minutes, a maximum spin speed of 800 rpm, and a water temperature not exceeding 30°C. It is extremely important to remove the towel immediately after the cycle ends and not to leave it inside the machine, as the dense microfiber structure with high GSM could be damaged if left wet and compressed for a long time. Never iron the towel, dry it on heaters, or expose it to direct sunlight. Following these care instructions will help maintain its luxurious softness, antibacterial protection, and excellent absorbency for an extended period.",
+      "images": [
+        {
+          "url": "assets/products/Product_1796740980025/images/admin_1796741315652_1782940440gig0D.png",
+          "alt": "Velvet Towel  Color/ Baby Blue Watermelon",
+          "enabled": true
+        },
+        {
+          "url": "assets/products/Product_1796740980025/images/admin_1796741329853_1782940758iRfZ3.png",
+          "alt": "Velvet Towel  Color/ Baby Blue Watermelon",
+          "enabled": true
+        },
+        {
+          "url": "assets/products/Product_1796740980025/images/admin_1796741346369_1782940758FUv3S.png",
+          "alt": "Velvet Towel  Color/ Baby Blue Watermelon",
+          "enabled": true
+        },
+        {
+          "url": "assets/products/Product_1796740980025/images/admin_1796741361221_1782940440QQ6z2.png",
+          "alt": "Velvet Towel  Color/ Baby Blue Watermelon",
+          "enabled": true
+        }
+      ],
+      "folder": "Product_1796740980025",
       "category": "other",
       "catalogGroup": "general-cleaning",
       "isActive": true
