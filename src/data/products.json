@@ -1,5 +1,5 @@
 {
-  "total": 89,
+  "total": 90,
   "company": "Ecoway",
   "company_website": "https://ecoway.group",
   "manager": "Asmaa",
@@ -4355,6 +4355,34 @@
         }
       ],
       "folder": "Product_1796643731613",
+      "category": "other",
+      "catalogGroup": "general-cleaning",
+      "isActive": true
+    },
+    {
+      "name_ar": "مماسح مايكروفايبر - بوبرة قصيرة وطويلة",
+      "name_en": "Microfiber pads  Short / long",
+      "sku": "1153",
+      "price": "1012.00",
+      "pv": "23",
+      "cu": "57.50",
+      "gft": "46",
+      "description_ar": "فوط المساحة المايكروفايبر Flat Mop Pads تنظيف فعال وسهل تمتص الغبار والأتربة والشوائب الدقيقة بفضل ألياف المايكروفايبر.\n\nللاستخدام الجاف أو المبلل، بدون الحاجة لمنظفات قوية مزدوجة\n\nالبقع والغبار وترك السطح لامع بدون خطوط آمنة وقابلة لإعادة\n\nالوظيفة الألياف الطويلة لامتصاص السوائل بكفاءة. الألياف القصيرة لإزالة الاستخدام: تغسل يدويًا، تُجفف في الهواء، ولا تستخدم مع المبيضات أو الأسطح الساخنة. صديقة للبيئة، تحافظ على الأرضيات وتقلل استهلاك المنظفات الكيميائية ! ملاحظة: استخدمها فقط مع المساحات\n\nالمخصصة لها.",
+      "description_en": "Microfiber Flat Mop Pads Effective and Easy\nCleaning: Absorbs dust, dirt, and fine debris thanks to its microfiber fibers. For use wet or dry, without the need for harsh detergents. Dual Function: Long fibers for efficient liquid absorption. Short fibers for removing stains and dust, leaving surfaces sparkling clean. Safe and Reusable:\nHand wash, air dry, and do not use with bleach or on hot surfaces. Eco-friendly, protects floors, and reduces the use of chemical cleaners.\nonly with the appropriate mop pads.\nNote: Use\nonly with the appropriate mop pads.",
+      "areas_ar": "ستحبينها لأنها مثالية لـ: تنظيف الأرضيات والأسطح بسرعة وسهولة. امتصاص الماء والسوائل والغبار بكفاءة عالية. نتائج نظيفة ولامعة بدون مجهود أو منظفات قوية.",
+      "areas_en": "You’ll love it because Cleaning floors and surfaces quickly and easily. Efficiently absorbing water, liquids, and dust. Sparkling clean results without effort or harsh detergents.",
+      "details_ar": "الذي يجعلها مميزة هو تصميم مزدوج الأداء: ألياف طويلة للسوائل وألياف قصيرة للبقع والغبار. تترك الأرضيات نظيفة ولامعة بدون خطوط أو خدوش. قابلة للغسل وإعادة الاستخدام، صديقة للبيئة.",
+      "details_en": "What makes microfiber mop pads special is Dual-performance design: Long fibers for liquids and short fibers for stains and dust. Leaves floors clean and shiny without streaks or scratches. Washable, reusable, and eco-friendly.",
+      "care_ar": "للحفاظ عليها كأنها جديدة اغسليها يدويًا بالماء الفاتر دون مبيضات قوية. جففيها في الهواء بعيدًا عن الحرارة العالية أو الأسطح الساخنة. لا تستخدمي مجفف الملابس للحفاظ على جودة الألياف.",
+      "care_en": "to keep it looking new: Hand wash in lukewarm water without strong bleach. Air dry away from high heat or hot surfaces. Do not use a clothes dryer to preserve the quality of the fibers.",
+      "images": [
+        {
+          "url": "assets/products/Product_1796739943921/images/admin_1796740562407_1762944770Xw5hJ.png",
+          "alt": "Microfiber pads  Short / long",
+          "enabled": true
+        }
+      ],
+      "folder": "Product_1796739943921",
       "category": "other",
       "catalogGroup": "general-cleaning",
       "isActive": true
