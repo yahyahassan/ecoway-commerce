@@ -488,12 +488,12 @@
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_01.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
