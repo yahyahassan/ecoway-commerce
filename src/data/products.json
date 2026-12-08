@@ -2198,22 +2198,22 @@
         {
           "url": "assets/products/Argan_Soap_1505/images/image_02.png",
           "alt": "Argan Soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_03.png",
           "alt": "Argan Soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_04.png",
           "alt": "Argan Soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Argan_Soap_1505/images/image_05.png",
           "alt": "Argan Soap",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Argan_Soap_1505",
@@ -2339,22 +2339,22 @@
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_02.png",
           "alt": "Charcoal-Aud soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_03.png",
           "alt": "Charcoal-Aud soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_04.png",
           "alt": "Charcoal-Aud soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Charcoal-Aud_soap_1508/images/image_05.png",
           "alt": "Charcoal-Aud soap",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Charcoal-Aud_soap_1508",
@@ -2386,22 +2386,22 @@
         {
           "url": "assets/products/Coffee_soap_1509/images/image_02.png",
           "alt": "Coffee soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_03.png",
           "alt": "Coffee soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_04.png",
           "alt": "Coffee soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Coffee_soap_1509/images/image_05.png",
           "alt": "Coffee soap",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Coffee_soap_1509",
