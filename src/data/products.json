@@ -3856,7 +3856,7 @@
         {
           "url": "assets/products/Juicy_Bloom_1626/images/image_04.png",
           "alt": "Juicy Bloom",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Juicy_Bloom_1626",
