@@ -1,5 +1,5 @@
 {
-  "total": 90,
+  "total": 88,
   "company": "Ecoway",
   "company_website": "https://ecoway.group",
   "manager": "Asmaa",
@@ -1318,58 +1318,6 @@
       "catalogGroup": "gifts"
     },
     {
-      "name_en": "Viva Bag",
-      "name_ar": "شنطة فيفا",
-      "sku": "1203",
-      "price": "880.00 EGP",
-      "pv": "20",
-      "cu": "50",
-      "gft": "40",
-      "description_en": "For Every Day, Not Just the Beach Meet Viva — the bag that redefines what a tote can be. It’s not just for summer. It’s not just for the beach. It’s your all-day, everyday, everything bag. With its clean, bold design and incredible practicality, Viva is ready for every chapter of your life — from family beach days to spontaneous road trips, from kids’ playdates to work commutes. Stylish yet sturdy, big but not bulky, Viva is the ultimate blend of fashion and function.",
-      "description_ar": "مش للبحر بس، دي لكل يومك اتعرفي على Viva — الشنطة اللي هتغيّر فكرتك عن الشنط تمامًا! مش بس للمصيف، دي شنطة لكل لحظة في يومك. بتصميمها الشيك ومواصفاتها العملية، Viva جاهزة تكون معاك في كل مشاويرك: من البحر للمشاوير اليومية، من خروجات الأولاد للدوام والسفر. شنطة كبيرة لكن مش مزعجة، عملية لكن فيها ستايل. ببساطة، هي مزيج مثالي بين الأناقة والقوة.",
-      "areas_en": "=== AREAS OF USE (AR) ===",
-      "areas_ar": "=== DETAILS / COMPOSITION (EN) ===",
-      "details_en": "=== DETAILS / COMPOSITION (AR) ===",
-      "details_ar": "=== CARE / HOW TO USE (EN) ===",
-      "care_en": "=== CARE / HOW TO USE (AR) ===",
-      "care_ar": "=== IMAGES ===",
-      "images": [
-        {
-          "url": "assets/products/Viva_Bag_1203/images/image_01.png",
-          "alt": "Viva Bag",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Viva_Bag_1203/images/image_02.png",
-          "alt": "Viva Bag",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Viva_Bag_1203/images/image_03.png",
-          "alt": "Viva Bag",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Viva_Bag_1203/images/image_04.png",
-          "alt": "Viva Bag",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Viva_Bag_1203/images/image_05.png",
-          "alt": "Viva Bag",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Viva_Bag_1203/images/image_06.png",
-          "alt": "Viva Bag",
-          "enabled": true
-        }
-      ],
-      "folder": "Viva_Bag_1203",
-      "category": "bag",
-      "catalogGroup": "gifts"
-    },
-    {
       "name_en": "Candy Bag",
       "name_ar": "شنطة كاندي",
       "sku": "1204L",
@@ -1868,53 +1816,6 @@
       "catalogGroup": "general-cleaning"
     },
     {
-      "name_en": "Dishwasher Powder",
-      "name_ar": "مسحوق لغسالة الأطباق",
-      "sku": "1312",
-      "price": "264 EGP",
-      "pv": "6",
-      "cu": "15",
-      "gft": "12",
-      "description_en": "Meet EcoTouch Dishwasher Powder, a revolutionary eco-friendly solution for sparkling clean dishes. Made with natural ingredients, this powder effectively tackles grease, grime, and stains while remaining gentle on delicate dishes and safe for your health. EcoTouch eliminates the need for harmful chemicals, offering a family-safe, toxin-free alternative to traditional dishwashing products. Its oxygen-boosted formula ensures powerful cleaning performance, leaving your dishes spotless and shiny. EcoTouch is biodegradable and environmentally conscious, making it the perfect choice for those who care about the planet. Switch to EcoTouch for clean dishes and a cleaner world.",
-      "description_ar": "تعرفوا على مسحوق غسيل الصحون EcoTouch، الحل الثوري الصديق للبيئة للحصول على أطباق نظيفة ومتألقة. مصنوع من مكونات طبيعية، يتعامل هذا المسحوق بفعالية مع الدهون والأوساخ والبقع، مع بقائه لطيفًا على الأواني الحساسة وآمنًا على صحتك. يقضي EcoTouch على الحاجة إلى المواد الكيميائية الضارة، ويقدم بديلاً آمنًا وخاليًا من السموم لجميع أفراد العائلة بدلاً من مساحيق غسيل الصحون التقليدية. تضمن تركيبته المدعمة بالأكسجين أداء تنظيف قوي، مما يترك أطباقك نظيفة ولامعة. إن EcoTouch منتج قابل للتحلل البيولوجي ومراعٍ للبيئة، مما يجعله الخيار المثالي لمن يهتمون بالكوكب. اختر EcoTouch لأطباق نظيفة وعالم أنظف.",
-      "areas_en": "Ingredients\nHow to Use\n\nEcoTouch Dishwasher Powder is perfect for washing all types of dining and kitchenware, including glass, porcelain, and metal utensils. It effectively removes grease, food residues, and stubborn stains, delivering sparkling cleanliness even with heavily soiled items. This product is safe for daily use in home dishwashers and ideal for families with children due to its toxin-free composition. In areas with hard water, it is recommended to use white vinegar additionally to achieve the best, residue-free results.",
-      "areas_ar": "=== DETAILS / COMPOSITION (EN) ===\ncomposition. In areas with hard water, it is recommended to use white vinegar additionally to achieve the best, residue-free results.",
-      "details_en": "composition. In areas with hard water, it is recommended to use white vinegar additionally to achieve the best, residue-free results.",
-      "details_ar": "طريقة الاستخدام\n\nيُصنع مسحوق غسيل الصحون EcoTouch من مكونات طبيعية وآمنة بما في ذلك سترات الصوديوم، كربونات الصوديوم، بيكربونات الصوديوم، بيربورات الصوديوم، كلوريد الصوديوم، جلوكونات الصوديوم، إنزيمات، كبريتات الصوديوم، ألكيل بولي غلوكوزيد (APG)، وبولي أسبارتات الصوديوم. التركيبة قابلة للتحلل البيولوجي وآمنة لصحة جميع أفراد الأسرة. يُنصح بتخزين المسحوق في مكان جاف بعيدًا عن متناول الأطفال.",
-      "care_en": "For the best results with EcoTouch Dishwasher Powder, start by removing food residues from dishes and properly loading them into the dishwasher according to the manufacturer's instructions. For lightly soiled dishes, use 20 grams of powder, and for medium to heavily soiled dishes, use 30 grams. It is recommended to use a measuring spoon for accurate dosing. In areas with hard water, add 1/3 cup of white vinegar to the dishwasher before starting the cycle to help balance the pH level and ensure spot-free rinsing. EcoTouch Dishwasher Powder guarantees exceptional cleanliness while protecting your family's health and the environment.",
-      "care_ar": "للحصول على أفضل النتائج مع مسحوق غسيل الصحون EcoTouch، ابدأ بإزالة بقايا الطعام من الأطباق وتحميلها بشكل صحيح في غسالة الصحون حسب تعليمات الشركة المصنعة. للأطباق خفيفة الاتساخ، استخدم 20 جرامًا من المسحوق، وللأطباق المتوسطة إلى شديدة الاتساخ، استخدم 30 جرامًا. يُنصح باستخدام ملعقة قياس للحصول على جرعة دقيقة. في المناطق ذات المياه العسرة، أضف ثلث ربع كوب من الخل الأبيض إلى غسالة الصحون قبل بدء الدورة للمساعدة في موازنة مستوى الحموضة وضمان شطف الأطباق بدون بقايا. يضمن مسحوق غسيل الصحون EcoTouch نظافة استثنائية مع حماية صحة عائلتك والبيئة.",
-      "images": [
-        {
-          "url": "assets/products/Dishwasher_Powder_1312/images/image_01.png",
-          "alt": "Dishwasher Powder",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Dishwasher_Powder_1312/images/image_02.png",
-          "alt": "Dishwasher Powder",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Dishwasher_Powder_1312/images/image_03.png",
-          "alt": "Dishwasher Powder",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Dishwasher_Powder_1312/images/image_04.png",
-          "alt": "Dishwasher Powder",
-          "enabled": true
-        },
-        {
-          "url": "assets/products/Dishwasher_Powder_1312/images/image_05.png",
-          "alt": "Dishwasher Powder",
-          "enabled": true
-        }
-      ],
-      "folder": "Dishwasher_Powder_1312",
-      "category": "other",
-      "catalogGroup": "general-cleaning"
-    },
-    {
       "name_en": "Laundry sheets - 30",
       "name_ar": "ألواح غسيل - ٣٠",
       "sku": "1314",
@@ -2245,22 +2146,22 @@
         {
           "url": "assets/products/Zinc_soap_1506/images/image_02.png",
           "alt": "Zinc soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_03.png",
           "alt": "Zinc soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_04.png",
           "alt": "Zinc soap",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Zinc_soap_1506/images/image_05.png",
           "alt": "Zinc soap",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Zinc_soap_1506",
