@@ -607,22 +607,22 @@
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_03.png",
           "alt": "Scrub Glove - Double face",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_04.png",
           "alt": "Scrub Glove - Double face",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_05.png",
           "alt": "Scrub Glove - Double face",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Scrub_Glove_-_Double_face_1132V/images/image_06.png",
           "alt": "Scrub Glove - Double face",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Scrub_Glove_-_Double_face_1132V",
