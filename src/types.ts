@@ -33,13 +33,15 @@ export interface ProductsData {
 export const companyInfo = {
   website: "https://ecoway.group",
   whatsappPhone: "201144457333",
-  whatsappGroup: "https://chat.whatsapp.com/I6emzEZSWzdKIouGepbzIL?s=cl&p=a&mlu=4&ilr=4&iam=2",
+  whatsappGroup: "https://chat.whatsapp.com/DhpKAm0L3g1LS4OxrdPLqO?s=cl&p=a&iam=2",
+  facebookGroup: "https://www.facebook.com/share/g/1Cqd3b6eEe/",
   managerName: "Asmaa",
   managerTitle: "Marketing & Sales Manager",
 };
 
 export const WHATSAPP_PHONE = companyInfo.whatsappPhone;
 export const WHATSAPP_GROUP = companyInfo.whatsappGroup;
+export const FACEBOOK_GROUP = companyInfo.facebookGroup;
 export const COMPANY_WEBSITE = companyInfo.website;
 
 export const CATEGORIES = [

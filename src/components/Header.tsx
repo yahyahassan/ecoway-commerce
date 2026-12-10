@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { FaWhatsapp, FaGlobe, FaBars, FaTimes, FaLeaf, FaArrowLeft } from 'react-icons/fa';
+import { FaWhatsapp, FaGlobe, FaBars, FaTimes, FaLeaf, FaArrowLeft, FaFacebookF } from 'react-icons/fa';
 import { Link, NavLink } from 'react-router-dom';
 import { companyInfo } from '../types';
 
@@ -23,7 +23,7 @@ export default function Header() {
           <button type="button" className="mobile-menu-toggle" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label={mobileMenuOpen ? t('إغلاق القائمة', 'Close menu') : t('فتح القائمة', 'Open menu')}>{mobileMenuOpen ? <FaTimes /> : <FaBars />}</button>
         </div>
       </div>
-      {mobileMenuOpen && <div className="mobile-nav"><NavLink to="/" end onClick={closeMenu}>{t('الرئيسية', 'Home')}</NavLink><NavLink to="/catalog" onClick={closeMenu}>{t('تصفحي الكتالوج', 'Browse catalog')}</NavLink><a href={companyInfo.whatsappGroup} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>{t('انضمي إلى مجموعة واتساب', 'Join WhatsApp group')}</a><a href={companyInfo.website} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>{t('موقع Ecoway الرسمي', 'Official Ecoway website')}</a></div>}
+      {mobileMenuOpen && <div className="mobile-nav"><NavLink to="/" end onClick={closeMenu}>{t('الرئيسية', 'Home')}</NavLink><NavLink to="/catalog" onClick={closeMenu}>{t('تصفحي الكتالوج', 'Browse catalog')}</NavLink><a href={companyInfo.whatsappGroup} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>{t('انضمي إلى مجموعة واتساب', 'Join WhatsApp group')}</a><a href={companyInfo.facebookGroup} target="_blank" rel="noopener noreferrer" onClick={closeMenu}><FaFacebookF /> {t('انضمي إلى مجموعة فيسبوك', 'Join Facebook group')}</a><a href={companyInfo.website} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>{t('موقع Ecoway الرسمي', 'Official Ecoway website')}</a></div>}
     </header>
   );
 }

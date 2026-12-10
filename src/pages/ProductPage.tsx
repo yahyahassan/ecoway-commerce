@@ -6,7 +6,7 @@ import productsData from '../data/products.json';
 import { companyInfo } from '../types';
 import {
   FaWhatsapp, FaGlobe, FaArrowLeft, FaArrowRight, FaCheckCircle,
-  FaLeaf, FaShieldAlt, FaTruck, FaTimes, FaExpand,
+  FaLeaf, FaShieldAlt, FaTruck, FaTimes, FaExpand, FaFacebookF,
 } from 'react-icons/fa';
 import ProductCard from '../components/ProductCard';
 import { getCatalogGroup, getCatalogGroupLabel } from '../utils/catalog';
@@ -66,6 +66,7 @@ export default function ProductPage() {
   };
 
   const handleGroup = () => window.open(companyInfo.whatsappGroup, '_blank', 'noopener,noreferrer');
+  const handleFacebookGroup = () => window.open(companyInfo.facebookGroup, '_blank', 'noopener,noreferrer');
 
   const sections = [
     { key: 'description', icon: '✿', label: t('نبذة عن المنتج', 'About the Product'), en: product.description_en, ar: product.description_ar },
@@ -177,7 +178,10 @@ export default function ProductPage() {
                 <FaWhatsapp /> {t('اطلبي هذا المنتج عبر واتساب', 'Order this product on WhatsApp')}
               </button>
               <button type="button" onClick={handleGroup} className="product-group-button">
-                <FaGlobe /> {t('انضمي إلى مجموعة Ecoway', 'Join the Ecoway group')}
+                <FaWhatsapp /> {t('انضمي إلى مجموعة واتساب', 'Join WhatsApp group')}
+              </button>
+              <button type="button" onClick={handleFacebookGroup} className="product-facebook-button">
+                <FaFacebookF /> {t('انضمي إلى مجموعة فيسبوك', 'Join Facebook group')}
               </button>
             </div>
 
