@@ -446,12 +446,12 @@
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_02.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_03.png",
           "alt": "Microfiber Nano Turban",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Microfiber_Nano_Turban_1137GR/images/image_04.png",
@@ -3812,7 +3812,7 @@
       ],
       "folder": "BreatheBiome_-_Probiotic_Deodorant_Cream_1705C",
       "category": "other",
-      "catalogGroup": "general-cleaning"
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "BreatheBiome - Balance Shampoo",
