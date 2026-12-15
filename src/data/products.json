@@ -1575,22 +1575,22 @@
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_05.png",
           "alt": "ECO TOUCH LAUNDRY SOAP",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_06.png",
           "alt": "ECO TOUCH LAUNDRY SOAP",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_LAUNDRY_SOAP_1305/images/image_07.png",
           "alt": "ECO TOUCH LAUNDRY SOAP",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "ECO_TOUCH_LAUNDRY_SOAP_1305",
       "category": "soap",
-      "catalogGroup": "general-cleaning"
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Laundry sheets - 60",
