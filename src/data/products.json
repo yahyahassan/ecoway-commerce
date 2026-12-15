@@ -1798,17 +1798,17 @@
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_05.png",
           "alt": "Organic Oxi Powder - L",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_06.png",
           "alt": "Organic Oxi Powder - L",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Organic_Oxi_Powder_-_L_1310/images/image_07.png",
           "alt": "Organic Oxi Powder - L",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Organic_Oxi_Powder_-_L_1310",
