@@ -2376,12 +2376,12 @@
         {
           "url": "assets/products/Green_Mountain_1605/images/image_02.png",
           "alt": "Green Mountain",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Green_Mountain_1605/images/image_03.png",
           "alt": "Green Mountain",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Green_Mountain_1605",
