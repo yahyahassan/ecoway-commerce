@@ -1162,22 +1162,22 @@
         {
           "url": "assets/products/Device_Pro_1177/images/image_04.png",
           "alt": "Device Pro",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_05.png",
           "alt": "Device Pro",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Device_Pro_1177/images/image_06.png",
           "alt": "Device Pro",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Device_Pro_1177",
       "category": "device",
-      "catalogGroup": "personal-care"
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Silicone Micro Brush",
