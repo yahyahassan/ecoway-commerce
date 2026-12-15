@@ -1840,12 +1840,12 @@
         {
           "url": "assets/products/Laundry_sheets_-_30_1314/images/image_02.png",
           "alt": "Laundry sheets - 30",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Laundry_sheets_-_30_1314/images/image_03.png",
           "alt": "Laundry sheets - 30",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Laundry_sheets_-_30_1314",
@@ -2072,7 +2072,7 @@
       ],
       "folder": "Argan_Soap_1505",
       "category": "soap",
-      "catalogGroup": "general-cleaning"
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Infinity Bath Glove",
