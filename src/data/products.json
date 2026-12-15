@@ -1451,22 +1451,22 @@
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_02.png",
           "alt": "ECO TOUCH - Tester",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_03.png",
           "alt": "ECO TOUCH - Tester",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_04.png",
           "alt": "ECO TOUCH - Tester",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_-_Tester_1304T/images/image_05.png",
           "alt": "ECO TOUCH - Tester",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "ECO_TOUCH_-_Tester_1304T",
