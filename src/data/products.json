@@ -1357,27 +1357,27 @@
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_05.png",
           "alt": "Candy Bag",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_06.png",
           "alt": "Candy Bag",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_07.png",
           "alt": "Candy Bag",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Candy_Bag_1204L/images/image_08.png",
           "alt": "Candy Bag",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Candy_Bag_1204L",
       "category": "bag",
-      "catalogGroup": "gifts"
+      "catalogGroup": "personal-care"
     },
     {
       "name_en": "Magic Paste",
