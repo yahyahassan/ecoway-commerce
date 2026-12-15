@@ -1105,17 +1105,17 @@
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_04.png",
           "alt": "Mobile Pro",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_05.png",
           "alt": "Mobile Pro",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_06.png",
           "alt": "Mobile Pro",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Mobile_Pro_1176/images/image_07.png",
