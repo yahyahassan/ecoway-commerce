@@ -1404,22 +1404,22 @@
         {
           "url": "assets/products/Magic_Paste_1302/images/image_02.png",
           "alt": "Magic Paste",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_03.png",
           "alt": "Magic Paste",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_04.png",
           "alt": "Magic Paste",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Magic_Paste_1302/images/image_05.png",
           "alt": "Magic Paste",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Magic_Paste_1302",
