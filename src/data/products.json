@@ -1674,27 +1674,27 @@
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_02.png",
           "alt": "Laundry sheets tester",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_03.png",
           "alt": "Laundry sheets tester",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_04.png",
           "alt": "Laundry sheets tester",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Laundry_sheets_tester_1308T/images/image_05.png",
           "alt": "Laundry sheets tester",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Laundry_sheets_tester_1308T",
       "category": "perfume",
-      "catalogGroup": "personal-care"
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "Organic Oxi Powder - S",
