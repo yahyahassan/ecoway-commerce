@@ -1219,17 +1219,17 @@
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_05.png",
           "alt": "Silicone Micro Brush",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_06.png",
           "alt": "Silicone Micro Brush",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Silicone_Micro_Brush_1180P/images/image_07.png",
           "alt": "Silicone Micro Brush",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Silicone_Micro_Brush_1180P",
