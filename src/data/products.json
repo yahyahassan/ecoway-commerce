@@ -2099,22 +2099,22 @@
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_02.png",
           "alt": "Infinity Bath Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_03.png",
           "alt": "Infinity Bath Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_04.png",
           "alt": "Infinity Bath Glove",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Infinity_Bath_Glove_1139GT/images/image_05.png",
           "alt": "Infinity Bath Glove",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Infinity_Bath_Glove_1139GT",
