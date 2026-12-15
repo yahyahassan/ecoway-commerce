@@ -1632,17 +1632,17 @@
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_05.png",
           "alt": "Laundry sheets - 60",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_06.png",
           "alt": "Laundry sheets - 60",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/Laundry_sheets_-_60_1308/images/image_07.png",
           "alt": "Laundry sheets - 60",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "Laundry_sheets_-_60_1308",
