@@ -1471,7 +1471,7 @@
       ],
       "folder": "ECO_TOUCH_-_Tester_1304T",
       "category": "perfume",
-      "catalogGroup": "personal-care"
+      "catalogGroup": "general-cleaning"
     },
     {
       "name_en": "ECO TOUCH WHITENING",
@@ -1513,22 +1513,22 @@
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_05.png",
           "alt": "ECO TOUCH WHITENING",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_06.png",
           "alt": "ECO TOUCH WHITENING",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_07.png",
           "alt": "ECO TOUCH WHITENING",
-          "enabled": true
+          "enabled": false
         },
         {
           "url": "assets/products/ECO_TOUCH_WHITENING_1304/images/image_08.png",
           "alt": "ECO TOUCH WHITENING",
-          "enabled": true
+          "enabled": false
         }
       ],
       "folder": "ECO_TOUCH_WHITENING_1304",
